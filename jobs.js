@@ -274,5 +274,12 @@ window.WZ_JOBS = [
     postedAt: "2026-11-27", expires: "2026-12-11",
     posted: "نزلت يوم الجمعة 27 نوفمبر 2026 على Instagram",
     cta: "كلمهم على واتساب", href: "https://wa.me/201559383480",
-    routes: [["كلمهم على واتساب","https://wa.me/201559383480"], ["الإعلان الأصلي على Instagram","https://www.instagram.com/p/DgQSuxth_Fb/"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201559383480"], ["الإعلان الأصلي على Instagram","https://www.instagram.com/p/DgQSuxth_Fb/"]] },
+  { gov: "giza", title: "أخصائي موارد بشرية وموظف خدمة عملاء", company: "Medica لمستحضرات التجميل", field: "sales", fieldLabel: "خدمة عملاء ومبيعات",
+    city: "Giza", source: ["Telegram: الاتش ار الفرفوش رزق", "https://t.me/ELHR_ElFarfosh_Rizk/7079"],
+    facts: [["المكان","المقر الرئيسي في الهرم، الجيزة"],["الوظايف","HR Specialist (خبرة 5 سنين على الأقل، قانون العمل والتأمينات، Excel قوي) وCustomer Service Representative (خبرة سابقة في خدمة العملاء، Microsoft Office، يفضل خبرة مستحضرات تجميل)"],["الراتب (حسب الإعلان)","حسب الخبرة + تأمين اجتماعي وطبي. الرقم مش مذكور"],["طريقة التقديم","الـCV على واتساب واكتب اسم الوظيفة في الرسالة"],["الواتساب المعلن","011 29991762"]],
+    postedAt: "2026-11-28", expires: "2026-12-12",
+    posted: "نزلت يوم السبت 28 نوفمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201129991762",
+    routes: [["كلمهم على واتساب","https://wa.me/201129991762"],["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7079"]] }
 ];
