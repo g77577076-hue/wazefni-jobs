@@ -281,5 +281,11 @@ window.WZ_JOBS = [
     postedAt: "2026-11-28", expires: "2026-12-12",
     posted: "نزلت يوم السبت 28 نوفمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201129991762",
-    routes: [["كلمهم على واتساب","https://wa.me/201129991762"],["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7079"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201129991762"],["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7079"]] },
+  { gov: "alex", level: "fresh", title: "Cabin Crew (مضيفة / مضيف جوي) - الإسكندرية", company: "Air Arabia", field: "hospitality", fieldLabel: "فنادق وضيافة",
+    city: "Alexandria", source: ["موقع التوظيف الرسمي لـ Air Arabia", "https://jobs.airarabiagroupcareers.com/job/Air-Arabia-Cabin-Crew-Recruitment-Alexandria%2C-Egypt/733652722/"],
+    facts: [["المكان","المتقدم لازم يكون ساكن في الإسكندرية"],["السن","من 20 لـ 30 سنة، وممكن لحد 32 لو عنده خبرة"],["المؤهل","دبلوم أو ثانوية عامة كفاية، ودبلوم سياحة ميزة"],["المطلوب","إنجليزي بطلاقة، لياقة طبية، مظهر مناسب، وشغل شيفتات وساعات طويلة"],["الخبرة","الخريجين الجداد مرحب بيهم. خبرة طيران أو خدمة عملاء ميزة"],["الراتب","مش مذكور في الإعلان الرسمي"]],
+    postedAt: "2026-11-28", expires: "2026-12-12",
+    posted: "إعلان رسمي على موقع التوظيف بتاع Air Arabia (نزل 16 نوفمبر 2026). مفيش ميعاد نهائي مذكور",
+    cta: "قدّم على موقع Air Arabia", href: "https://jobs.airarabiagroupcareers.com/job/Air-Arabia-Cabin-Crew-Recruitment-Alexandria%2C-Egypt/733652722/" }
 ];

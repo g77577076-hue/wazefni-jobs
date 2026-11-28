@@ -7,8 +7,9 @@
     var soc=/facebook|instagram|telegram/.test(s);
     if(soc){var nm=/facebook/.test(s)?'Facebook':/instagram/.test(s)?'Instagram':'Telegram';
       return {k:'warn',label:'منشور على '+nm+': اتأكد بنفسك',why:['الإعلان منشور على '+nm+' بشكل عام ومش من موقع توظيف رسمي','طريقة التواصل مكتوبة في الإعلان نفسه، ونقلناها زي ما هي من غير تعديل','لينك البوست الأصلي تحت للتأكد، والراتب بنذكره "حسب الإعلان" من غير وعود'],note:'ما تدفعش أي مبلغ ولا تبعت صورة بطاقة أو بيانات بنك. اسأل عن الشركة وعنوانها، واعمل فحص سريع من صفحة فاحص الوظايف المشبوهة.'};}
-    if(wz||li||(ml&&!rd)){
-      var why=[]; if(wz) why.push('رابط التقديم على Wuzzuf، وهو موقع توظيف معروف'); if(li) why.push('رابط التقديم على LinkedIn'); if(ml&&!wz&&!li) why.push('التقديم بإيميل معلن في إعلان الشركة نفسها');
+    var of=r.some(function(h){return /jobs\.airarabiagroupcareers\.com|hrholding\.egyptair\.com|nileair\.com/.test(h)});
+    if(wz||li||of||(ml&&!rd)){
+      var why=[]; if(wz) why.push('رابط التقديم على Wuzzuf، وهو موقع توظيف معروف'); if(li) why.push('رابط التقديم على LinkedIn'); if(of) why.push('رابط التقديم على موقع التوظيف الرسمي للشركة'); if(ml&&!wz&&!li) why.push('التقديم بإيميل معلن في إعلان الشركة نفسها');
       why.push('طريقة التقديم زي ما هي في الإعلان الأصلي، من غير تعديل'); why.push('مفيش أي رسوم على المتقدم، وبنذكر الراتب "حسب الإعلان" من غير وعود');
       return {k:'ok',label:'مصدر موثّق',why:why,note:'ده معناه إن المصدر والرابط معروفين مش إننا بنضمن الشركة. برضه ما تدفعش أي فلوس.'};
     }
