@@ -119,3 +119,9 @@ details.note summary{cursor:pointer;font-weight:700;color:var(--navy)}details.no
 .viewshare .copy-link{display:inline-flex;align-items:center;text-decoration:none}
 .viewshare .copy-link{width:auto;flex:0 0 auto;padding:0 18px}
 .chip.zero{opacity:.5}
+
+.card.wz-spot{position:relative;z-index:2;animation:wzPulse 1.4s ease-in-out 3;box-shadow:0 0 0 3px #f4a21b,0 0 28px 6px rgba(244,162,27,.55),0 12px 40px rgba(122,21,48,.28);transition:box-shadow 1.1s ease}
+.card.wz-spot.wz-fade{animation:none;box-shadow:0 8px 30px rgba(122,21,48,.12)}
+@keyframes wzPulse{0%,100%{box-shadow:0 0 0 3px #f4a21b,0 0 14px 2px rgba(244,162,27,.35),0 12px 40px rgba(122,21,48,.2)}50%{box-shadow:0 0 0 5px #7a1530,0 0 40px 12px rgba(244,162,27,.75),0 16px 48px rgba(122,21,48,.35)}}
+.wz-spot-tag{display:inline-block;margin:0 0 10px;padding:5px 12px;border-radius:999px;background:linear-gradient(90deg,#7a1530,#a52045);color:#fff;font:700 13px Cairo,sans-serif;box-shadow:0 4px 14px rgba(122,21,48,.35)}
+.card.wz-spot.wz-fade .wz-spot-tag{opacity:0;transition:opacity 1s}

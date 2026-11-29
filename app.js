@@ -134,4 +134,30 @@
   }catch(e){}
 })();
 ;(function(){var n=0,t;var f=document.querySelector(".foot>span");if(!f)return;f.addEventListener("click",function(){n++;clearTimeout(t);t=setTimeout(function(){n=0},1500);if(n>=5)location.href="admin.html"})})();
-;(function(){function go(){var h=location.hash;if(h.indexOf('#job-')!==0)return;var t=document.getElementById(h.slice(1));if(!t)return;t.classList.add('in','hl');setTimeout(function(){t.scrollIntoView({behavior:'smooth',block:'center'})},250);setTimeout(function(){t.classList.remove('hl')},4000)}if(document.readyState!=='loading')setTimeout(go,300);else addEventListener('DOMContentLoaded',function(){setTimeout(go,300)});addEventListener('hashchange',go)})();
+/* deep link #job-ID: scroll reliably + highlight */
+;(function(){
+  var done=null, stop=false, tries=0, tm=[];
+  function idFromHash(){ var h=location.hash; return /^#job-[a-z0-9]+$/i.test(h)?h.slice(1):null; }
+  function center(t){ var r=t.getBoundingClientRect(), y=window.pageYOffset+r.top-Math.max(70,(window.innerHeight-r.height)/2); window.scrollTo(0,Math.max(0,y)); }
+  function clearT(){ tm.forEach(clearTimeout); tm=[]; }
+  function spot(t){
+    t.classList.add('in','wz-spot');
+    var b=document.createElement('div'); b.className='wz-spot-tag'; b.textContent='👇 دي الوظيفة اللي فتحت لينكها'; t.insertBefore(b,t.firstChild);
+    setTimeout(function(){ t.classList.add('wz-fade'); },4200);
+    setTimeout(function(){ t.classList.remove('wz-spot','wz-fade'); if(b.parentNode) b.parentNode.removeChild(b); },5400);
+  }
+  function go(){
+    var id=idFromHash(); if(!id) return; clearT(); stop=false; done=null; tries=0;
+    (function look(){
+      var t=document.getElementById(id);
+      if(!t){ if(++tries<60) tm.push(setTimeout(look,150)); return; }
+      done=t; t.classList.add('in'); center(t); spot(t);
+      [120,350,700,1200,2000,3200].forEach(function(ms){ tm.push(setTimeout(function(){ if(!stop&&done===t) center(t); },ms)); });
+    })();
+  }
+  ['touchstart','wheel','keydown','mousedown'].forEach(function(e){ addEventListener(e,function(){ stop=true; },{passive:true}); });
+  addEventListener('load',function(){ if(done&&!stop) center(done); });
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){ if(done&&!stop) center(done); });
+  addEventListener('hashchange',go);
+  if(document.readyState!=='loading') go(); else addEventListener('DOMContentLoaded',go);
+})();
