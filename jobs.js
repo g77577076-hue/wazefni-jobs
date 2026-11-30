@@ -2,7 +2,7 @@
 // routes: [["كلمهم على واتساب","https://wa.me/20XXXXXXXXXX"],["ابعت إيميل","mailto:hr@example.com?subject=Job"],["قدّم من الموقع","https://..."]]
 // واتساب = wa.me ، إيميل = mailto ، لينك = رابط مباشر ، Reddit = لينك البوست. من غير routes بيتعمل زر واحد من cta وhref.
 // حقول اختيارية بتتحكم في العروض: gov = cairo | giza | alex | gharbia | dakahlia | sinai | remote (المحافظة أو remote)، level: "fresh" بس لو الإعلان نفسه بيقول بدون خبرة / مبتدئين / حديثي التخرج.
-window.WZ_UPDATED = "الأحد 29 نوفمبر 2026";
+window.WZ_UPDATED = "الاثنين 30 نوفمبر 2026";
 window.WZ_JOBS = [
   { gov: "remote", title: "Appointment Setter / Cold Caller", company: "فريق مبيعات لشركات أونلاين أمريكية (نشر u/Big_Potential_1213)", field: "sales", fieldLabel: "مبيعات وكول سنتر",
     remote: "only", source: ["Reddit", "https://www.reddit.com/r/EgyptCareers/comments/1y3jads/"],
@@ -255,5 +255,12 @@ window.WZ_JOBS = [
     postedAt: "2026-11-29", expires: "2026-12-13",
     posted: "نزلت على قناة Telegram عامة (أحدث إعلان وقت المراجعة)",
     cta: "كلمهم على واتساب", href: "https://wa.me/201103738538",
-    routes: [["كلمهم على واتساب","https://wa.me/201103738538"], ["الإعلان الأصلي على Telegram","https://t.me/jobs233/4716"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201103738538"], ["الإعلان الأصلي على Telegram","https://t.me/jobs233/4716"]] },
+  { gov: "cairo", title: "Sales في فروع دبي فون (المنصورة والقاهرة)", company: "دبي فون (فروع المنصورة والقاهرة)", field: "sales", fieldLabel: "خدمة عملاء ومبيعات",
+    city: "Cairo", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7082"],
+    facts: [["المكان","فروع المنصورة والقاهرة"], ["الراتب (حسب الإعلان)","9000 جنيه + كومشن مفتوح"], ["المطلوب","ذكور فقط، خريجين تعليم عالي، خبرة في السيلز (ويفضل في الموبايلات)"], ["طريقة التقديم","املأ الفورم وهيتواصلوا معاك للانترفيو"]],
+    postedAt: "2026-11-29", expires: "2026-12-13",
+    posted: "نزلت يوم الأحد 29 نوفمبر 2026 على قناة Telegram عامة",
+    cta: "املأ فورم التقديم", href: "https://forms.gle/xQzFwxtJ9m7qgiKS6",
+    routes: [["املأ فورم التقديم","https://forms.gle/xQzFwxtJ9m7qgiKS6"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7082"]] }
 ];
