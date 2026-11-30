@@ -94,6 +94,7 @@ textarea{min-height:84px;resize:vertical}
 .t-sales{--acc:#b45309}.t-hospitality{--acc:#7c2d12}.t-admin{--acc:#1d4ed8}.t-tech{--acc:#0f766e}.t-grad{--acc:#6d28d9}.t-cs,.t-general{--acc:#7a1530}.t-retail{--acc:#be185d}.t-acct{--acc:#166534}.t-it{--acc:#0369a1}.t-eng{--acc:#475569}.t-health{--acc:#0e7490}.t-edu{--acc:#a16207}.t-driver{--acc:#334155}.t-factory{--acc:#525252}.t-security{--acc:#1e293b}.t-construction{--acc:#9a3412}.t-design{--acc:#c026d3}.t-marketing{--acc:#e11d48}
 .faq{margin-top:30px}.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin-bottom:8px}.faq summary{font-weight:700;cursor:pointer}
 footer{padding:20px;text-align:center;color:var(--mut);font-size:14px}
+[hidden]{display:none!important}
 @page{size:A4;margin:0}
 @media print{
   html,body{background:#fff}
@@ -107,6 +108,7 @@ footer{padding:20px;text-align:center;color:var(--mut);font-size:14px}
 </style>
 </head>
 <body>
+<div id="wvModal" hidden style="position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:99999;display:flex;align-items:center;justify-content:center;padding:16px" onclick="if(event.target===this)this.hidden=true"><div style="background:#fff;border-radius:16px;max-width:420px;width:100%;padding:20px;direction:rtl;text-align:right;font-family:inherit"><h3 style="margin:0 0 8px;color:#7a1530">تحميل الـ CV</h3><p style="margin:0 0 12px;line-height:1.7">المتصفح اللي جوه فيسبوك وانستجرام مش بيسمح بالطباعة والتحميل. أضمن حل إنك تفتح الصفحة في المتصفح العادي. أو نزّل نسخة PDF دلوقتي من هنا.</p><a class="btn" id="wvChrome" href="#" hidden style="display:block;text-align:center;margin-bottom:8px">افتح في Chrome</a><p id="wvIos" hidden style="margin:0 0 8px;line-height:1.7;background:#fbf3e4;padding:8px;border-radius:8px">من القايمة (⋯ أو أيقونة المشاركة) اختار "افتح في Safari" أو "Open in browser".</p><button type="button" class="btn ghost" id="wvCopy" style="width:100%;margin-bottom:8px">انسخ لينك الصفحة</button><button type="button" class="btn amber" id="wvPdf" style="width:100%;margin-bottom:8px">نزّل PDF دلوقتي (نسخة صورة)</button><p id="wvMsgBox" style="margin:6px 0;color:#7a1530"><span id="wvMsg"></span> <a id="wvOpen" href="#" hidden target="_blank" rel="noopener" style="font-weight:700">افتح الملف</a></p><button type="button" id="wvClose" class="btn ghost" style="width:100%">إغلاق</button></div></div>
 <header class="top"><a class="brand" href="./">وظ<span>فني</span></a><a class="back" href="./#jobs">الوظايف المفتوحة ←</a></header>
 <div class="wrap">
 <div class="head">
@@ -291,7 +293,56 @@ footer{padding:20px;text-align:center;color:var(--mut);font-size:14px}
   tpls.onclick=function(e){ var b=e.target.closest('button'); if(!b) return; S.tpl=b.dataset.k; applyTpl(); start(); ev('cv-template-'+S.tpl); render(); };
   $('langSeg').onclick=function(e){ var b=e.target.closest('button'); if(!b) return; S.lang=b.dataset.l; [].forEach.call($('langSeg').children,function(x){x.classList.toggle('on',x===b)}); applyTpl(); start(); ev('cv-lang-'+S.lang); render(); };
   ['name','role','phone','email','city','link','summary','skills','extra','certs','credit'].forEach(function(i){ $(i).addEventListener('input',function(){start();render();}); $(i).addEventListener('change',render); });
-  $('dl').onclick=function(){ ev('cv-download '+S.tpl+' '+S.lang); render(); setTimeout(function(){ window.print(); },60); };
+  /* تحميل PDF: الطباعة في المتصفح العادي، وبديل جاهز جوه فيسبوك/انستجرام وأي WebView */
+  var UA=navigator.userAgent||'';
+  var WV=/FBAN|FBAV|FB_IAB|FBIOS|Instagram|Messenger|Line\/|Snapchat|TikTok|Twitter|MicroMessenger|; wv\)|WebView/i.test(UA);
+  function toast(t){ var e=$('wvMsg'); if(e) e.textContent=t; }
+  function loadH2C(){ return new Promise(function(res,rej){ if(window.html2canvas) return res(); var s=document.createElement('script'); s.src='html2canvas.min.js?v=1'; s.onload=res; s.onerror=function(){rej(new Error('load'))}; document.head.appendChild(s); }); }
+  function b64bytes(d){ var b=atob(d.split(',')[1]), a=new Uint8Array(b.length); for(var i=0;i<b.length;i++) a[i]=b.charCodeAt(i); return a; }
+  function buildPdf(pages){ /* pages: [{w,h,jpg:Uint8Array}] صفحات A4 بصورة JPEG */
+    var enc=new TextEncoder(), parts=[], offs=[], len=0;
+    function add(x){ var u=typeof x==='string'?enc.encode(x):x; parts.push(u); len+=u.length; }
+    function obj(n,body){ offs[n]=len; add(n+' 0 obj\n'); add(body); add('\nendobj\n'); }
+    add('%PDF-1.4\n'); var n=pages.length, kids=[];
+    for(var i=0;i<n;i++) kids.push((4+i*3)+' 0 R');
+    obj(1,'<< /Type /Catalog /Pages 2 0 R >>');
+    obj(2,'<< /Type /Pages /Kids ['+kids.join(' ')+'] /Count '+n+' >>');
+    for(var i=0;i<n;i++){
+      var p=pages[i], pg=4+i*3, im=5+i*3, ct=6+i*3, cs='q 595.28 0 0 841.89 0 0 cm /Im0 Do Q';
+      obj(pg,'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /XObject << /Im0 '+im+' 0 R >> >> /Contents '+ct+' 0 R >>');
+      offs[im]=len; add(im+' 0 obj\n<< /Type /XObject /Subtype /Image /Width '+p.w+' /Height '+p.h+' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length '+p.jpg.length+' >>\nstream\n'); add(p.jpg); add('\nendstream\nendobj\n');
+      obj(ct,'<< /Length '+cs.length+' >>\nstream\n'+cs+'\nendstream');
+    }
+    var total=4+n*3, x=len; add('xref\n0 '+total+'\n0000000000 65535 f \n');
+    for(var k=1;k<total;k++){ if(k===3){ add('0000000000 65535 f \n'); continue; } add(('0000000000'+offs[k]).slice(-10)+' 00000 n \n'); }
+    add('trailer\n<< /Size '+total+' /Root 1 0 R >>\nstartxref\n'+x+'\n%%EOF');
+    var out=new Uint8Array(len), o=0; parts.forEach(function(u){ out.set(u,o); o+=u.length; }); return out;
+  }
+  function makePdf(){
+    return loadH2C().then(function(){
+      return html2canvas($('paper'),{scale:2,backgroundColor:'#ffffff',useCORS:true,onclone:function(d){ var s=d.getElementById('pvscale'); if(s){ s.style.transform='none'; s.style.width='794px'; } var h=d.getElementById('pvhost'); if(h){ h.style.height='auto'; h.style.overflow='visible'; } }});
+    }).then(function(cv){
+      var W=cv.width, H=Math.round(W*297/210), pages=[], y=0;
+      do{ var c=document.createElement('canvas'); c.width=W; c.height=H; var x=c.getContext('2d'); x.fillStyle='#fff'; x.fillRect(0,0,W,H); x.drawImage(cv,0,y,W,Math.min(H,cv.height-y),0,0,W,Math.min(H,cv.height-y)); pages.push({w:W,h:H,jpg:b64bytes(c.toDataURL('image/jpeg',0.92))}); y+=H; }while(y<cv.height-5);
+      return new Blob([buildPdf(pages)],{type:'application/pdf'});
+    });
+  }
+  function nm(){ var n=($('name').value||'CV').trim().replace(/[^\w\u0600-\u06FF ]+/g,'').replace(/\s+/g,'_'); return (n||'CV')+'_CV.pdf'; }
+  function deliver(blob){
+    var f=nm(), file; try{ file=new File([blob],f,{type:'application/pdf'}); }catch(e){}
+    if(file&&navigator.canShare&&navigator.canShare({files:[file]})&&navigator.share){ return navigator.share({files:[file],title:'CV'}).catch(function(){ return dlSave(blob,f); }); }
+    return dlSave(blob,f);
+  }
+  function dlSave(blob,f){
+    var u=URL.createObjectURL(blob), a=document.createElement('a'); a.href=u; a.download=f; a.rel='noopener'; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ toast('لو التحميل ما بدأش، دوس هنا: '); var l=$('wvOpen'); l.href=u; l.download=f; l.hidden=false; },800);
+  }
+  function openWv(){ var m=$('wvModal'); m.hidden=false; $('wvOpen').hidden=true; toast(''); var isA=/Android/i.test(UA);
+    $('wvChrome').hidden=!isA; $('wvIos').hidden=isA; $('wvChrome').href='intent://'+location.host+location.pathname+'#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(location.href)+';end'; }
+  $('wvClose').onclick=function(){ $('wvModal').hidden=true; };
+  $('wvCopy').onclick=function(){ var u=location.href.split('#')[0]; function ok(){ toast('اتنسخ اللينك. الصقه في Chrome أو Safari'); } if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(u).then(ok,function(){ prompt('انسخ اللينك',u); }); else { prompt('انسخ اللينك',u); } };
+  $('wvPdf').onclick=function(){ var b=this; b.disabled=true; toast('بجهز الملف...'); makePdf().then(deliver).then(function(){ ev('cv-pdf-fallback'); }).catch(function(){ toast('حصلت مشكلة. افتح الصفحة في المتصفح العادي وجرب تاني'); }).then(function(){ b.disabled=false; }); };
+  $('dl').onclick=function(){ ev('cv-download '+S.tpl+' '+S.lang+(WV?' wv':'')); render(); if(WV){ openWv(); return; } setTimeout(function(){ try{ window.print(); }catch(e){ openWv(); } },60); };
   $('tplSearch').addEventListener('input',function(){ var q=this.value.trim().toLowerCase(),n=0; [].forEach.call(tpls.children,function(b){ var ok=!q||b.dataset.q.indexOf(q)>-1; b.style.display=ok?'':'none'; if(ok) n++; }); $('tplNone').hidden=n>0; });
   var KEY='wzcv_saved_v1', IDS=['name','role','phone','email','city','link','summary','skills','extra','certs'];
   function stMsg(t){ var e=$('saveSt'); if(e){ e.textContent=t; clearTimeout(stMsg.t); stMsg.t=setTimeout(function(){e.textContent='';},2500); } }
