@@ -2,7 +2,7 @@
 // routes: [["كلمهم على واتساب","https://wa.me/20XXXXXXXXXX"],["ابعت إيميل","mailto:hr@example.com?subject=Job"],["قدّم من الموقع","https://..."]]
 // واتساب = wa.me ، إيميل = mailto ، لينك = رابط مباشر ، Reddit = لينك البوست. من غير routes بيتعمل زر واحد من cta وhref.
 // حقول اختيارية بتتحكم في العروض: gov = cairo | giza | alex | gharbia | dakahlia | sinai | remote (المحافظة أو remote)، level: "fresh" بس لو الإعلان نفسه بيقول بدون خبرة / مبتدئين / حديثي التخرج.
-window.WZ_UPDATED = "الأربعاء 2 ديسمبر 2026";
+window.WZ_UPDATED = "الخميس 3 ديسمبر 2026";
 window.WZ_JOBS = [
   { gov: "cairo", title: "Social Media & Community Executive", company: "BasharSoft", field: "social", fieldLabel: "سوشيال ميديا",
     facts: [["المكان","القاهرة، هايبرد"],["النوع","عقد 4 شهور (تغطية إجازة أمومة)"],["الخبرة","من سنة لتلات سنين"],["المطلوب","Meta Business Suite، CapCut، Reels"]],
@@ -209,13 +209,6 @@ window.WZ_JOBS = [
     posted: "نزلت على LinkedIn يوم 17 نوفمبر 2026 (إعادة نشر). مش مؤكد إن باب التقديم لسه مفتوح",
     cta: "املأ فورم التقديم", href: "https://forms.cloud.microsoft/r/Ns8BRSu4dr",
     routes: [["املأ فورم التقديم","https://forms.cloud.microsoft/r/Ns8BRSu4dr"], ["الإعلان الأصلي","https://www.linkedin.com/posts/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF-%D9%85%D8%AD%D9%85%D8%AF-62b041209_fill-job-application-form-activity-7528321000279539712-pMES"]] },
-  { gov: "cairo", title: "سيلز / كول سنتر / خدمة عملاء", company: "شركة جيت ترافيل للسياحة، مدينة نصر", field: "sales", fieldLabel: "خدمة عملاء ومبيعات",
-    city: "Cairo", source: ["Telegram: قناة وظائف (jobs233)", "https://t.me/jobs233/4718"],
-    facts: [["المكان","مدينة نصر، 53 شارع الدكتور حسن الشريف امتداد حسن المأمون، بجوار أبو شامة للأثاث وصيدلية العزبي، الدور 6"], ["الراتب (حسب الإعلان)","10,000 جنيه شهريًا"], ["المطلوب","بنات فقط، طلاب أو خريجين"], ["المقابلات","الخميس 3 ديسمبر من 10 ص لـ 4 عصرًا في العنوان"], ["للاستفسار","01080893557 / 01105384841 / 01117444368"]],
-    postedAt: "2026-12-01", expires: "2026-12-03",
-    posted: "نزلت يوم الثلاثاء 1 ديسمبر 2026 على قناة Telegram عامة",
-    cta: "كلمهم على واتساب", href: "https://wa.me/201080893557",
-    routes: [["واتساب 01080893557","https://wa.me/201080893557"], ["واتساب 01105384841","https://wa.me/201105384841"], ["الإعلان الأصلي على Telegram","https://t.me/jobs233/4718"]] },
   { gov: "cairo", title: "Customer Service (Raya) - شات إنجليزي", company: "Raya Contact Center، المعادي (كريستال بلازا)", field: "sales", fieldLabel: "خدمة عملاء ومبيعات",
     city: "Cairo", source: ["Telegram: قناة وظائف (jobs233)", "https://t.me/jobs233/4720"],
     facts: [["المكان","المعادي، كريستال بلازا (باص من مترو ثكنات)"], ["الراتب (حسب الإعلان)","لحد 11,500 جنيه"], ["المطلوب","إنجليزي B1، طلبة أو خريجين، شغل شات"], ["الشغل","8 ساعات ويومين إجازة (Rotational)"], ["طريقة التقديم","واتساب وابعت كلمة (Keeta) مع فويس بتعرف نفسك بالإنجليزي"]],
