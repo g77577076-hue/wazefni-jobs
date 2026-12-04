@@ -2,7 +2,7 @@
 // routes: [["كلمهم على واتساب","https://wa.me/20XXXXXXXXXX"],["ابعت إيميل","mailto:hr@example.com?subject=Job"],["قدّم من الموقع","https://..."]]
 // واتساب = wa.me ، إيميل = mailto ، لينك = رابط مباشر ، Reddit = لينك البوست. من غير routes بيتعمل زر واحد من cta وhref.
 // حقول اختيارية بتتحكم في العروض: gov = cairo | giza | alex | gharbia | dakahlia | sinai | remote (المحافظة أو remote)، level: "fresh" بس لو الإعلان نفسه بيقول بدون خبرة / مبتدئين / حديثي التخرج.
-window.WZ_UPDATED = "الخميس 3 ديسمبر 2026";
+window.WZ_UPDATED = "الجمعة 4 ديسمبر 2026";
 window.WZ_JOBS = [
   { gov: "cairo", title: "Social Media & Community Executive", company: "BasharSoft", field: "social", fieldLabel: "سوشيال ميديا",
     facts: [["المكان","القاهرة، هايبرد"],["النوع","عقد 4 شهور (تغطية إجازة أمومة)"],["الخبرة","من سنة لتلات سنين"],["المطلوب","Meta Business Suite، CapCut، Reels"]],
@@ -243,5 +243,12 @@ window.WZ_JOBS = [
     postedAt: "2026-12-02", expires: "2026-12-16",
     posted: "نزلت يوم الأربعاء 2 ديسمبر 2026 على قناة Telegram عامة",
     cta: "ابعت إيميل", href: "mailto:hr@mmt-marketingagency.com?subject=Senior%20Content%20Creator",
-    routes: [["ابعت إيميل","mailto:hr@mmt-marketingagency.com?subject=Senior%20Content%20Creator"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7104"]] }
+    routes: [["ابعت إيميل","mailto:hr@mmt-marketingagency.com?subject=Senior%20Content%20Creator"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7104"]] },
+  { gov: "cairo", title: "محاسب مخزن ومحاسب خزينة (Inventory & Treasury Accountant)", company: "KAYAN للاستيراد والتصدير", field: "accounting", fieldLabel: "محاسبة",
+    city: "Cairo", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7114"],
+    facts: [["المكان","العبور، مقابل جولف سيتي مول (محافظة القليوبية)"], ["الراتب (حسب الإعلان)","12,000 جنيه"], ["المطلوب","خبرة 3 سنين على الأقل في نفس الوظيفة، وخبرة في شركات الاستيراد والتصدير أو المواد الغذائية أو التجارية، وإجادة Excel وأنظمة ERP، والسن من 26 لـ 30 سنة، ومن سكان القاهرة أو الجيزة فقط"], ["الشغل","من 10 صباحًا لـ 8 مساءً، 6 أيام عمل والجمعة إجازة"], ["طريقة التقديم","ابعت CV على واتساب 01091661283 واكتب اسم الوظيفة في الرسالة"]],
+    postedAt: "2026-12-04", expires: "2026-12-18",
+    posted: "نزلت يوم الجمعة 4 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201091661283",
+    routes: [["كلمهم على واتساب","https://wa.me/201091661283"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7114"]] }
 ];
