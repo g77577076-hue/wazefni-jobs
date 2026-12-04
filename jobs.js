@@ -250,5 +250,12 @@ window.WZ_JOBS = [
     postedAt: "2026-12-04", expires: "2026-12-18",
     posted: "نزلت يوم الجمعة 4 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201091661283",
-    routes: [["كلمهم على واتساب","https://wa.me/201091661283"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7114"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201091661283"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7114"]] },
+  { gov: "cairo", title: "Chief Accountant (مدير حسابات)", company: "KAYAN للاستيراد والتصدير", field: "accounting", fieldLabel: "محاسبة",
+    city: "Cairo", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7116"],
+    facts: [["المكان","مصر الجديدة، مساكن شيراتون، بجوار صن سيتي"], ["الراتب (حسب الإعلان)","25,000 جنيه"], ["المطلوب","خبرة 6 سنين على الأقل في الحسابات منها 3 سنين في منصب إداري، وخبرة في شركات الاستيراد والتصدير أو المواد الغذائية، وإجادة Excel وأنظمة ERP، والسن من 37 لـ 42 سنة"], ["الشغل","من 10 صباحًا لـ 7 مساءً، 6 أيام عمل والجمعة إجازة، مع تأمين طبي واجتماعي"], ["طريقة التقديم","ابعت CV على واتساب 01091661283 واكتب اسم الوظيفة (Chief Accountant) في الرسالة"]],
+    postedAt: "2026-12-04", expires: "2026-12-18",
+    posted: "نزلت يوم الجمعة 4 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201091661283",
+    routes: [["كلمهم على واتساب","https://wa.me/201091661283"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7116"]] }
 ];
