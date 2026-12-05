@@ -1,7 +1,7 @@
 (function(){
   var jobs=window.WZ_JOBS||[], grid=document.getElementById('grid'), filters=document.getElementById('filters'); if(!grid||!filters) return;
   function el(t,c,x){var e=document.createElement(t); if(c)e.className=c; if(x!=null)e.textContent=x; return e;}
-  var GOV=[['cairo','القاهرة'],['giza','الجيزة'],['alex','الإسكندرية'],['gharbia','الغربية'],['dakahlia','الدقهلية'],['sinai','جنوب سيناء'],['redsea','البحر الأحمر'],['remote','عن بعد (ريموت)']];
+  var GOV=[['cairo','القاهرة'],['giza','الجيزة'],['alex','الإسكندرية'],['qalyubia','القليوبية'],['gharbia','الغربية'],['menoufia','المنوفية'],['dakahlia','الدقهلية'],['sharqia','الشرقية'],['beheira','البحيرة'],['kafrelsheikh','كفر الشيخ'],['damietta','دمياط'],['portsaid','بورسعيد'],['ismailia','الإسماعيلية'],['suez','السويس'],['northsinai','شمال سيناء'],['sinai','جنوب سيناء'],['redsea','البحر الأحمر'],['fayoum','الفيوم'],['benisuef','بني سويف'],['minya','المنيا'],['asyut','أسيوط'],['sohag','سوهاج'],['qena','قنا'],['luxor','الأقصر'],['aswan','أسوان'],['newvalley','الوادي الجديد'],['matrouh','مطروح'],['remote','عن بعد (ريموت)']];
   var today=new Date().toISOString().slice(0,10);
   function place(j){ var f=(j.facts||[]).filter(function(p){return /المكان/.test(p[0])})[0], s=f?f[1]:'';
     var g=j.gov||(/القاهرة|المعادي|دجلة|الزهراء|الزمالك|مدينة نصر|مصر الجديدة/.test(s)?'cairo':/الجيزة|زايد|أكتوبر|العمرانية|المهندسين/.test(s)?'giza':/الإسكندرية/.test(s)?'alex':/الغربية|طنطا/.test(s)?'gharbia':/الدقهلية|المنصورة/.test(s)?'dakahlia':'');

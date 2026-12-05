@@ -5,6 +5,8 @@
     var r=(j.routes||[[j.cta,j.href]]).map(function(x){return x[1]}), s=(j.source&&j.source[0]||'').toLowerCase();
     var wz=r.some(function(h){return /wuzzuf\.net/.test(h)}), li=r.some(function(h){return /linkedin\.com/.test(h)}), ml=r.some(function(h){return /^mailto:/.test(h)}), rd=/reddit/.test(s)||r.some(function(h){return /reddit\.com/.test(h)});
     var soc=/facebook|instagram|telegram/.test(s);
+    var min=r.some(function(h){return /manpower\.gov\.eg/.test(h)});
+    if(min) return {k:'ok',label:'نشرة وزارة العمل: التقديم عن طريق مكتب العمل',why:['الإعلان صادر في نشرة وزارة العمل الرسمية (العدد 37، 25 نوفمبر 2026)، مش إعلان شركة على سوشيال ميديا','التقديم عن طريق مقر الوزارة في 3 شارع يوسف عباس، مدينة نصر، أو مديرية العمل في محافظتك، أو التسجيل على موقع الوزارة','لو الشركة عندها رقم معلن في الإعلان بننقله زي ما هو، والوظيفة دي مش تقديم مباشر للشركة'],note:'ما تدفعش أي مبلغ ولا تبعت صورة بطاقة أو بيانات بنك. اسأل عن الشركة وعنوانها، واعمل فحص سريع من صفحة فاحص الوظايف المشبوهة.'};
     if(soc){var nm=/facebook/.test(s)?'Facebook':/instagram/.test(s)?'Instagram':'Telegram';
       return {k:'warn',label:'منشور على '+nm+': اتأكد بنفسك',why:['الإعلان منشور على '+nm+' بشكل عام ومش من موقع توظيف رسمي','طريقة التواصل مكتوبة في الإعلان نفسه، ونقلناها زي ما هي من غير تعديل','لينك البوست الأصلي تحت للتأكد، والراتب بنذكره "حسب الإعلان" من غير وعود'],note:'ما تدفعش أي مبلغ ولا تبعت صورة بطاقة أو بيانات بنك. اسأل عن الشركة وعنوانها، واعمل فحص سريع من صفحة فاحص الوظايف المشبوهة.'};}
     var of=r.some(function(h){return /jobs\.airarabiagroupcareers\.com|hrholding\.egyptair\.com|nileair\.com/.test(h)});
