@@ -2,7 +2,7 @@
 // routes: [["كلمهم على واتساب","https://wa.me/20XXXXXXXXXX"],["ابعت إيميل","mailto:hr@example.com?subject=Job"],["قدّم من الموقع","https://..."]]
 // واتساب = wa.me ، إيميل = mailto ، لينك = رابط مباشر ، Reddit = لينك البوست. من غير routes بيتعمل زر واحد من cta وhref.
 // حقول اختيارية بتتحكم في العروض: gov = cairo | giza | alex | gharbia | dakahlia | sinai | remote (المحافظة أو remote)، level: "fresh" بس لو الإعلان نفسه بيقول بدون خبرة / مبتدئين / حديثي التخرج.
-window.WZ_UPDATED = "الجمعة 4 ديسمبر 2026";
+window.WZ_UPDATED = "السبت 5 ديسمبر 2026";
 window.WZ_JOBS = [
   { gov: "cairo", title: "Social Media & Community Executive", company: "BasharSoft", field: "social", fieldLabel: "سوشيال ميديا",
     facts: [["المكان","القاهرة، هايبرد"],["النوع","عقد 4 شهور (تغطية إجازة أمومة)"],["الخبرة","من سنة لتلات سنين"],["المطلوب","Meta Business Suite، CapCut، Reels"]],
@@ -15,12 +15,6 @@ window.WZ_JOBS = [
     postedAt: "2026-11-24", expires: "2026-12-08",
     posted: "نزلت يوم الثلاثاء 24 نوفمبر 2026 على Mustakbil",
     cta: "قدّم على Mustakbil", href: "https://eg.mustakbil.com/jobs/job/1438375" },
-  { gov: "cairo", level: "fresh", title: "Reception Agent (موظف استقبال فندق)", company: "Accor (فندق من شبكة Accor)", field: "hospitality", fieldLabel: "فنادق وضيافة",
-    city: "Cairo", source: ["صفحة التوظيف الرسمية لـ Accor", "https://jobs.smartrecruiters.com/accorhotel/744000161675799"],
-    facts: [["المكان","القاهرة"],["المطلوب","شخصية مهتمة بخدمة الضيوف، وإنجليزي بطلاقة. الخبرة ميزة مش شرط، وخبرة نظام Opera ميزة"],["المهام","استقبال الضيوف وتسجيل الدخول والمغادرة والرد على الطلبات وتسوية الحسابات"],["مميزات (حسب الإعلان)","كارت خصومات على فنادق Accor حول العالم وبرامج تدريب"]],
-    postedAt: "2026-11-15", expires: "2026-12-05",
-    posted: "نزلت يوم الأحد 15 نوفمبر 2026 على صفحة التوظيف الرسمية لـ Accor",
-    cta: "قدّم على صفحة Accor الرسمية", href: "https://jobs.smartrecruiters.com/accorhotel/744000161675799" },
   { gov: "cairo", title: "Receptionist (استقبال وخط ساخن)", company: "Hilton Cairo Zamalek Residences (عبر TourismEGY)", field: "hospitality", fieldLabel: "فنادق وضيافة",
     city: "Cairo", source: ["TourismEGY (بوابة وظائف الفنادق)", "https://career.tourismegy.com/job_view.php?id=153"],
     facts: [["المكان","هيلتون الزمالك ريزيدنس، القاهرة"],["النوع","عقد (Contract)"],["المهام","استقبال وخط ساخن للضيوف (التفاصيل الكاملة في صفحة الإعلان)"]],
