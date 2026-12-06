@@ -2,13 +2,8 @@
 // routes: [["كلمهم على واتساب","https://wa.me/20XXXXXXXXXX"],["ابعت إيميل","mailto:hr@example.com?subject=Job"],["قدّم من الموقع","https://..."]]
 // واتساب = wa.me ، إيميل = mailto ، لينك = رابط مباشر ، Reddit = لينك البوست. من غير routes بيتعمل زر واحد من cta وhref.
 // حقول اختيارية بتتحكم في العروض: gov = cairo | giza | alex | gharbia | dakahlia | sinai | remote (المحافظة أو remote)، level: "fresh" بس لو الإعلان نفسه بيقول بدون خبرة / مبتدئين / حديثي التخرج.
-window.WZ_UPDATED = "السبت 5 ديسمبر 2026";
+window.WZ_UPDATED = "الأحد 6 ديسمبر 2026";
 window.WZ_JOBS = [
-  { gov: "cairo", title: "Social Media & Community Executive", company: "BasharSoft", field: "social", fieldLabel: "سوشيال ميديا",
-    facts: [["المكان","القاهرة، هايبرد"],["النوع","عقد 4 شهور (تغطية إجازة أمومة)"],["الخبرة","من سنة لتلات سنين"],["المطلوب","Meta Business Suite، CapCut، Reels"]],
-    postedAt: "2026-11-22", expires: "2026-12-06",
-    posted: "نزلت يوم الأحد 22 نوفمبر 2026",
-    cta: "التقديم على Wuzzuf", href: "https://wuzzuf.net/jobs/p/gccgvbueaaed-social-media-community-executive-4-month-project-based-maternity-cover-basharsoft-cairo-egypt" },
   { gov: "cairo", title: "Reservation Agents (موظف حجوزات)", company: "Royal Regency Hotel", field: "sales", fieldLabel: "خدمة عملاء ومبيعات",
     city: "Cairo", source: ["Mustakbil", "https://eg.mustakbil.com/jobs/job/1438375"],
     facts: [["المكان","فندق رويال ريجينسي، التجمع الخامس، القاهرة"],["المطلوب","سنة خبرة في خدمة العملاء، وإنجليزي كويس تحدث وكتابة"],["الراتب (حسب الإعلان)","من 12,000 لـ 18,000 جنيه في الشهر حسب مستوى الإنجليزي"],["النوع","دوام كامل، شيفتات متغيرة، 3 أماكن. مفيش سكن للمغتربين"]],
@@ -302,5 +297,19 @@ window.WZ_JOBS = [
     postedAt: "2026-12-05", expires: "2026-12-19",
     posted: "نزلت يوم السبت 5 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201097418409",
-    routes: [["كلمهم على واتساب","https://wa.me/201097418409"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7123"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201097418409"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7123"]] },
+  { gov: "cairo", title: "Pre-Sales (مبيعات ميدانية)", company: "Luvina (لوفينا)، مصر الجديدة", field: "sales", fieldLabel: "مبيعات",
+    city: "Cairo", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7128"],
+    facts: [["المكان","مصر الجديدة"], ["الراتب (حسب الإعلان)","6,000 جنيه أساسي + 2,000 بدل انتقال + عمولة 3% وحوافز على التارجت"], ["المطلوب","خريجين مؤهل جامعي وخبرة سنة على الأقل في المبيعات، حسن المظهر، وشغل ميداني بزيارات للعملاء"], ["المواعيد","من 11 صباحًا لـ 7 مساءً، والجمعة إجازة"], ["واتساب","01299941984 (ابعت السي في وصورة شخصية) أو info@luvinatex.com"], ["الموقع","luvinatex.com"]],
+    postedAt: "2026-12-05", expires: "2026-12-19",
+    posted: "نزلت يوم السبت 5 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201299941984",
+    routes: [["كلمهم على واتساب","https://wa.me/201299941984"], ["ابعت على الإيميل","mailto:info@luvinatex.com"], ["موقع الشركة","https://luvinatex.com"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7128"]] },
+  { gov: "qalyubia", title: "مناديب مبيعات Outdoor", company: "KAYAN للاستيراد والتصدير المواد الغذائية، العبور", field: "sales", fieldLabel: "مبيعات",
+    city: "Obour", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7130"],
+    facts: [["المكان","العبور، مقابل جولف سيتي"], ["الراتب (حسب الإعلان)","8,000 جنيه + كوميشن على المبيعات"], ["المطلوب","خبرة 6 شهور في البيع المباشر، مؤهل عالي ذو صلة، من سكان القاهرة أو الجيزة، والسن من 24 لـ 26 سنة"], ["المميزات","تدريب مدفوع الأجر، تأمين طبي واجتماعي، أجازات سنوية ورسمية، وزيادات وترقيات سنوية، وشريحة موبايل"], ["المواعيد","6 أيام في الأسبوع والجمعة إجازة، 10 ساعات شامل ساعة راحة"], ["واتساب","01118877201 (اكتب اسم الوظيفة وابعت السي في)"]],
+    postedAt: "2026-12-05", expires: "2026-12-19",
+    posted: "نزلت يوم السبت 5 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201118877201",
+    routes: [["كلمهم على واتساب","https://wa.me/201118877201"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7130"]] }
 ];
