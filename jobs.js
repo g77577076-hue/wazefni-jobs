@@ -311,5 +311,19 @@ window.WZ_JOBS = [
     postedAt: "2026-12-05", expires: "2026-12-19",
     posted: "نزلت يوم السبت 5 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201118877201",
-    routes: [["كلمهم على واتساب","https://wa.me/201118877201"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7130"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201118877201"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7130"]] },
+  { gov: "cairo", level: "fresh", title: "مبيعات داخل الفرع (دوام جزئي 5 ساعات)", company: "شركة المصريين للسياحة، مدينة نصر", field: "sales", fieldLabel: "مبيعات",
+    city: "Cairo", source: ["Telegram: Jobs233", "https://t.me/jobs233/4725"],
+    facts: [["المكان","مدينة نصر، 1 شارع عبد الحميد لطفي، امتداد مكرم عبيد، فوق توكيل راية، الدور السادس"], ["الراتب (حسب الإعلان)","راتب ثابت + حوافز تتخطى 8,000 جنيه"], ["المطلوب","مؤهل عالي أو فوق متوسط أو دبلوم، وبدون اشتراط خبرة أو لغة، وللسكان في القاهرة والجيزة"], ["الدوام","5 ساعات في اليوم، ويوجد سكن للمغتربين"], ["المقابلات","الثلاثاء 8 ديسمبر من 12 لـ 3:30 عصرًا"], ["واتساب","01010000986"], ["اللوكيشن","https://maps.app.goo.gl/nuskqzfGgDrJUpEE9"]],
+    postedAt: "2026-12-06", expires: "2026-12-20",
+    posted: "نزلت يوم الأحد 6 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201010000986",
+    routes: [["كلمهم على واتساب","https://wa.me/201010000986"], ["اللوكيشن على الخريطة","https://maps.app.goo.gl/nuskqzfGgDrJUpEE9"], ["الإعلان الأصلي على Telegram","https://t.me/jobs233/4725"]] },
+  { gov: "cairo", title: "وظائف مطاعم (كرو، دليفري، شيفات)", company: "La Pizza Alforno وTAKOSAN، سيتي ستارز", field: "hospitality", fieldLabel: "مطاعم وفنادق",
+    city: "Cairo", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7133"],
+    facts: [["المكان","TAKOSAN ومطعم La Pizza Alforno فرع سيتي ستارز"], ["الوظائف","TAKOSAN: كرو، ديسباتشر، دليفري، وشيفات ومساعدين سوشي"], ["وظائف المطبخ","La Pizza Alforno: Demi Chef de Partie (3)، First Commis (3)، Chef de Partie (1)، Pizzaiolo (1)"], ["الراتب","مش مذكور في الإعلان، اتفق عليه في المقابلة"], ["التقديم","01554366588 أو 01105017994"]],
+    postedAt: "2026-12-06", expires: "2026-12-20",
+    posted: "نزلت يوم الأحد 6 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم", href: "tel:01554366588",
+    routes: [["اتصل: 01554366588","tel:01554366588"], ["اتصل: 01105017994","tel:01105017994"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7133"]] }
 ];
