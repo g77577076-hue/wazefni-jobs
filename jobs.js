@@ -324,3 +324,4 @@ window.WZ_JOBS = [
     routes: [["كلمهم على واتساب","https://wa.me/201026664534"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7142"]] }
 
 ];
+
