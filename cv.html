@@ -146,7 +146,7 @@ footer{padding:20px;text-align:center;color:var(--mut);font-size:14px}
     <p class="hint">دوس على اقتراح بس لو فعلاً بتعرفه. الاقتراحات مش بتتضاف لوحدها.</p>
   </div>
   <div class="panel"><h2>اللغات</h2><div id="langList"></div><button type="button" class="add" id="addLang">+ ضيف لغة</button></div>
-  <div class="panel"><h2 id="extraTitleF">إضافي</h2><textarea id="extra"></textarea><p class="hint" id="extraHint"></p></div>
+  <div class="panel"><h2 id="extraTitleF">إضافي</h2><textarea id="extra"></textarea><p class="hint" id="extraHint"></p><p class="hint" id="extraNote">أي كلام تكتبه هنا هيظهر في السي في زي ما هو.</p></div>
   <div class="panel"><h2>كورسات وشهادات (اختياري)</h2><textarea id="certs" placeholder="كل شهادة في سطر. مثال: كورس خدمة عملاء، اسم الجهة، 2025"></textarea></div>
   <label class="chk"><input type="checkbox" id="credit" checked> اعرض سطر "اتعمل بواسطة وظفني" صغير في آخر الـ CV</label>
 </div>
@@ -180,7 +180,7 @@ footer{padding:20px;text-align:center;color:var(--mut);font-size:14px}
           en:{summary:'Professional Summary',experience:'Work Experience',education:'Education',skills:'Skills',languages:'Languages',certs:'Courses & Certifications',present:'Present',credit:'Created with Wazefni',empty:'Fill in your details to see your CV here'}};
   var T={
     cs:{n:'خدمة عملاء',kw:'كول سنتر call center customer service support سابورت',s:'كول سنتر وسابورت',order:['summary','skills','experience','education','languages','extra','certs'],
-      x:{ar:'اللغات والمواعيد',en:'Availability & Shifts'},xh:'مثال: متاح شيفتات ليلية، أو إنجليزي B2. اكتب اللي ينطبق عليك بس.',
+      x:{ar:'اللغات والمواعيد',en:'Availability & Shifts'},xh:'اكتب مواعيدك الحقيقية لو عايز.',
       chips:{ar:['خدمة عملاء','التعامل مع الشكاوى','التواصل الفعال','الكتابة السريعة','Microsoft Office','CRM','حل المشكلات'],en:['Customer Service','Complaint Handling','Communication','Fast Typing','Microsoft Office','CRM','Problem Solving']}},
     sales:{n:'مبيعات',kw:'مبيعات تيليسيلز sales telesales closer',s:'تيليسيلز وإنجاز',order:['summary','experience','skills','education','extra','languages','certs'],
       x:{ar:'إنجازات',en:'Achievements'},xh:'اكتب أرقامك الحقيقية بس (مثلاً: نسبة تارجت حققتها). لو معندكش، سيبه فاضي.',
