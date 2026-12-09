@@ -269,6 +269,27 @@ window.WZ_JOBS = [
     postedAt: "2026-12-09", expires: "2026-12-30",
     posted: "إعلان رسمي من EGYPTAIR Holding نزل الأربعاء 9 ديسمبر 2026، والتقديم بيقفل 30 ديسمبر 2026",
     cta: "قدّم على موقع مصر للطيران", href: "https://hrholding.egyptair.com/job_details.aspx?ref=A-46/2026",
-    routes: [["قدّم على موقع مصر للطيران","https://hrholding.egyptair.com/job_details.aspx?ref=A-46/2026"]] }
+    routes: [["قدّم على موقع مصر للطيران","https://hrholding.egyptair.com/job_details.aspx?ref=A-46/2026"]] },
+  { gov: "giza", title: "Real Estate Senior Sales / Sales Manager / Civil Engineer", company: "Cedar Hills Development (سيدار هيلز للتطوير العقاري)، الشيخ زايد", field: "sales", fieldLabel: "مبيعات",
+    city: "Sheikh Zayed", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7156"],
+    facts: [["المكان","الشيخ زايد، الجيزة"], ["الوظائف","Real Estate Senior Sales، Sales Manager، Civil Engineer"], ["المطلوب","خبرة لا تقل عن 3 سنوات في نفس المجال (ويفضل في قطاع التطوير العقاري)، ومهارات تواصل وتفاوض، والالتزام وتحقيق الأهداف"], ["الراتب (حسب الإعلان)","رواتب مجزية تتحدد حسب الخبرة + عمولات وحوافز لوظائف المبيعات"], ["التقديم","ابعت السي في على واتساب 01064153244 واكتب المسمى الوظيفي في عنوان الرسالة"]],
+    postedAt: "2026-12-09", expires: "2026-12-23",
+    posted: "نزلت يوم الأربعاء 9 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201064153244",
+    routes: [["كلمهم على واتساب","https://wa.me/201064153244"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7156"]] },
+  { gov: "cairo", title: "كول سنتر (شركة فوري)", company: "فوري — برج التطبيقين، العباسية", field: "sales", fieldLabel: "خدمة عملاء ومبيعات",
+    city: "Cairo", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7157"],
+    facts: [["المكان","برج التطبيقين، العباسية"], ["الراتب (حسب الإعلان)","9,000 جنيه: 7,200 ثابت + 1,800 KPI"], ["المطلوب","شباب فقط، إنجليزي جيد، والسن حتى 29 سنة، وخريجي مؤهلات عليا أو طلبة الفرقة الثالثة والرابعة"], ["الشغل","شيفت 8 ساعات منهم ساعة إلا ربع بريك، شيفتات متغيرة آخرها بينتهي 12، ويومين إجازة متغيرين، وتدريب مدفوع"], ["واتساب","01280732094"]],
+    postedAt: "2026-12-09", expires: "2026-12-23",
+    posted: "نزلت يوم الأربعاء 9 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201280732094",
+    routes: [["كلمهم على واتساب","https://wa.me/201280732094"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7157"]] },
+  { gov: "cairo", title: "Part-Time Secretary (سكرتيرة دوام جزئي)", company: "Luvina (لوفينا)، مصر الجديدة", field: "admin", fieldLabel: "إداري وسكرتارية",
+    city: "Cairo", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7159"],
+    facts: [["المكان","مصر الجديدة، القاهرة"], ["نوع العمل","دوام جزئي / On-Call حسب احتياج الشركة وبمواعيد مرنة، ومؤقت لحد نهاية فبراير مع إمكانية الاستمرار"], ["المقابل المادي","بيتفق عليه حسب أيام وساعات العمل"], ["المطلوب","حسن المظهر واللباقة، مهارات تنظيمية وإدارية، وإجادة الكمبيوتر وMicrosoft Office، وشرط ألا تكون المتقدمة طالبة"], ["واتساب","01299941984 (ابعت السي في وصورة شخصية حديثة)"]],
+    postedAt: "2026-12-09", expires: "2026-12-23",
+    posted: "نزلت يوم الأربعاء 9 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201299941984",
+    routes: [["كلمهم على واتساب","https://wa.me/201299941984"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7159"]] }
 
 ];
