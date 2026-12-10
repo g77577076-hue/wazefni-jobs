@@ -2,7 +2,7 @@
 // routes: [["كلمهم على واتساب","https://wa.me/20XXXXXXXXXX"],["ابعت إيميل","mailto:hr@example.com?subject=Job"],["قدّم من الموقع","https://..."]]
 // واتساب = wa.me ، إيميل = mailto ، لينك = رابط مباشر ، Reddit = لينك البوست. من غير routes بيتعمل زر واحد من cta وhref.
 // حقول اختيارية بتتحكم في العروض: gov = cairo | giza | alex | gharbia | dakahlia | sinai | remote (المحافظة أو remote)، level: "fresh" بس لو الإعلان نفسه بيقول بدون خبرة / مبتدئين / حديثي التخرج.
-window.WZ_UPDATED = "الأربعاء 9 ديسمبر 2026";
+window.WZ_UPDATED = "الخميس 10 ديسمبر 2026";
 window.WZ_JOBS = [
   { gov: "cairo", title: "Receptionist (استقبال وخط ساخن)", company: "Hilton Cairo Zamalek Residences (عبر TourismEGY)", field: "hospitality", fieldLabel: "فنادق وضيافة",
     city: "Cairo", source: ["TourismEGY (بوابة وظائف الفنادق)", "https://career.tourismegy.com/job_view.php?id=153"],
@@ -24,13 +24,6 @@ window.WZ_JOBS = [
     posted: "لقيناها يوم السبت 28 نوفمبر 2026 على Facebook",
     cta: "ابعت إيميل", href: "mailto:hr@ayady4040.org?subject=Accounts%20Supervisor",
     routes: [["ابعت إيميل","mailto:hr@ayady4040.org?subject=Accounts%20Supervisor"], ["الإعلان الأصلي على Facebook","https://www.facebook.com/will.help.you.to.work/posts/-%D9%81%D8%B1%D8%B5%D8%A9-%D9%88%D8%B8%D9%8A%D9%81%D9%8A%D8%A9-%D9%85%D9%85%D9%8A%D8%B2%D8%A9-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%85%D8%B4%D8%B1%D9%81-%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-accounts-supervisor-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%B4%D8%B1%D9%83%D8%A9-%D8%B9%D9%86/1807648534700793/"], ["صفحة وظايف الجمعية الرسمية","https://www.ayady4040.org/ar/jobs"]] },
-  { level: "fresh", title: "فني إنتاج حديث التخرج (دبلوم صنايع)", company: "شركة صناعية في العاشر من رمضان (الاسم مش مذكور في الإعلان)", field: "factory", fieldLabel: "مصانع وإنتاج",
-    city: "10th of Ramadan", source: ["Facebook: جروب «وظائف الشركات»", "https://www.facebook.com/groups/312505019762677/posts/1892709241742239/"],
-    facts: [["المكان","العاشر من رمضان"], ["المطلوب","حديثي التخرج بدون خبرة، دبلوم صنايع"], ["الواتساب المعلن","010 08478553"], ["تنبيه","اسم الشركة مش مذكور، اتأكد منها قبل ما تروح ومتدفعش أي فلوس"]],
-    postedAt: "2026-11-26", expires: "2026-12-10",
-    posted: "نزلت من يومين على جروب عام على Facebook",
-    cta: "كلمهم على واتساب", href: "https://wa.me/201008478553",
-    routes: [["كلمهم على واتساب","https://wa.me/201008478553"], ["الإعلان الأصلي على Facebook","https://www.facebook.com/groups/312505019762677/posts/1892709241742239/"]] },
   { title: "موظفات استقبال (3) وعاملة نظافة", company: "قدح كلينيك (Kadah Clinic)، فرع بنها", field: "admin", fieldLabel: "إدارة وسكرتارية",
     city: "Benha", source: ["Instagram: kadah_clinic", "https://www.instagram.com/p/DgQY9CiBfgZ/"],
     facts: [["المكان","فرع بنها"], ["المطلوب","3 موظفات استقبال (Receptionists) وعاملة نظافة (Housekeeping)"], ["طريقة التقديم","ابعتي الـ CV على الخاص أو واتساب 010 22886037 واذكري الوظيفة"], ["تنبيه","التفاصيل الباقية (الراتب والمواعيد) في البوست الأصلي"]],
@@ -291,5 +284,4 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الأربعاء 9 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201299941984",
     routes: [["كلمهم على واتساب","https://wa.me/201299941984"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7159"]] }
-
 ];
