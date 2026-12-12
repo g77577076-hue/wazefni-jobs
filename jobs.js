@@ -2,28 +2,8 @@
 // routes: [["كلمهم على واتساب","https://wa.me/20XXXXXXXXXX"],["ابعت إيميل","mailto:hr@example.com?subject=Job"],["قدّم من الموقع","https://..."]]
 // واتساب = wa.me ، إيميل = mailto ، لينك = رابط مباشر ، Reddit = لينك البوست. من غير routes بيتعمل زر واحد من cta وhref.
 // حقول اختيارية بتتحكم في العروض: gov = cairo | giza | alex | gharbia | dakahlia | sinai | remote (المحافظة أو remote)، level: "fresh" بس لو الإعلان نفسه بيقول بدون خبرة / مبتدئين / حديثي التخرج.
-window.WZ_UPDATED = "الجمعة 11 ديسمبر 2026";
+window.WZ_UPDATED = "السبت 12 ديسمبر 2026";
 window.WZ_JOBS = [
-  { gov: "alex", level: "fresh", title: "مشرف حسابات (Accounts Supervisor)", company: "جمعية ومستشفى أيادي 4040", field: "accounting", fieldLabel: "محاسبة",
-    city: "Alexandria", source: ["Facebook: صفحة «هنساعدك تشتغل مجانا»", "https://www.facebook.com/will.help.you.to.work/posts/-%D9%81%D8%B1%D8%B5%D8%A9-%D9%88%D8%B8%D9%8A%D9%81%D9%8A%D8%A9-%D9%85%D9%85%D9%8A%D8%B2%D8%A9-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%85%D8%B4%D8%B1%D9%81-%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-accounts-supervisor-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%B4%D8%B1%D9%83%D8%A9-%D8%B9%D9%86/1807648534700793/"],
-    facts: [["المكان","الإسكندرية، محرم بك، شارع أكاسيا، خلف الحديقة الدولية"], ["المطلوب","حديثي التخرج أو خبرة"], ["المواعيد","مرونة في المواعيد، شيفتات متغيرة 6 ساعات"], ["طريقة التقديم","إيميل hr@ayady4040.org وتكتب المسمى الوظيفي في عنوان الرسالة"], ["تأكيد","الجمعية موقعها الرسمي ayady4040.org وبتنشر وظايفها على صفحة الوظايف فيه"]],
-    postedAt: "2026-11-28", expires: "2026-12-12",
-    posted: "لقيناها يوم السبت 28 نوفمبر 2026 على Facebook",
-    cta: "ابعت إيميل", href: "mailto:hr@ayady4040.org?subject=Accounts%20Supervisor",
-    routes: [["ابعت إيميل","mailto:hr@ayady4040.org?subject=Accounts%20Supervisor"], ["الإعلان الأصلي على Facebook","https://www.facebook.com/will.help.you.to.work/posts/-%D9%81%D8%B1%D8%B5%D8%A9-%D9%88%D8%B8%D9%8A%D9%81%D9%8A%D8%A9-%D9%85%D9%85%D9%8A%D8%B2%D8%A9-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%85%D8%B4%D8%B1%D9%81-%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-accounts-supervisor-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%B4%D8%B1%D9%83%D8%A9-%D8%B9%D9%86/1807648534700793/"], ["صفحة وظايف الجمعية الرسمية","https://www.ayady4040.org/ar/jobs"]] },
-  { gov: "giza", title: "أخصائي موارد بشرية وموظف خدمة عملاء", company: "Medica لمستحضرات التجميل", field: "sales", fieldLabel: "خدمة عملاء ومبيعات",
-    city: "Giza", source: ["Telegram: الاتش ار الفرفوش رزق", "https://t.me/ELHR_ElFarfosh_Rizk/7079"],
-    facts: [["المكان","المقر الرئيسي في الهرم، الجيزة"],["الوظايف","HR Specialist (خبرة 5 سنين على الأقل، قانون العمل والتأمينات، Excel قوي) وCustomer Service Representative (خبرة سابقة في خدمة العملاء، Microsoft Office، يفضل خبرة مستحضرات تجميل)"],["الراتب (حسب الإعلان)","حسب الخبرة + تأمين اجتماعي وطبي. الرقم مش مذكور"],["طريقة التقديم","الـCV على واتساب واكتب اسم الوظيفة في الرسالة"],["الواتساب المعلن","011 29991762"]],
-    postedAt: "2026-11-28", expires: "2026-12-12",
-    posted: "نزلت يوم السبت 28 نوفمبر 2026 على قناة Telegram عامة",
-    cta: "كلمهم على واتساب", href: "https://wa.me/201129991762",
-    routes: [["كلمهم على واتساب","https://wa.me/201129991762"],["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7079"]] },
-  { gov: "alex", level: "fresh", title: "Cabin Crew (مضيفة / مضيف جوي) - الإسكندرية", company: "Air Arabia", field: "hospitality", fieldLabel: "فنادق وضيافة",
-    city: "Alexandria", source: ["موقع التوظيف الرسمي لـ Air Arabia", "https://jobs.airarabiagroupcareers.com/job/Air-Arabia-Cabin-Crew-Recruitment-Alexandria%2C-Egypt/733652722/"],
-    facts: [["المكان","المتقدم لازم يكون ساكن في الإسكندرية"],["السن","من 20 لـ 30 سنة، وممكن لحد 32 لو عنده خبرة"],["المؤهل","دبلوم أو ثانوية عامة كفاية، ودبلوم سياحة ميزة"],["المطلوب","إنجليزي بطلاقة، لياقة طبية، مظهر مناسب، وشغل شيفتات وساعات طويلة"],["الخبرة","الخريجين الجداد مرحب بيهم. خبرة طيران أو خدمة عملاء ميزة"],["الراتب","مش مذكور في الإعلان الرسمي"]],
-    postedAt: "2026-11-28", expires: "2026-12-12",
-    posted: "إعلان رسمي على موقع التوظيف بتاع Air Arabia (نزل 16 نوفمبر 2026). مفيش ميعاد نهائي مذكور",
-    cta: "قدّم على موقع Air Arabia", href: "https://jobs.airarabiagroupcareers.com/job/Air-Arabia-Cabin-Crew-Recruitment-Alexandria%2C-Egypt/733652722/" },
   { gov: "giza", title: "سائق خاص برخصة خاصة", company: "شركة المراكبي للصلب، أكتوبر", field: "drivers", fieldLabel: "سواقين ونقل",
     city: "6th of October", source: ["Telegram: قناة وظائف (jobs233)", "https://t.me/jobs233/4716"],
     facts: [["المكان","6 أكتوبر (لسكان أكتوبر فقط)"], ["المطلوب","رخصة خاصة، لحد 40 سنة، خبرة سابقة كسائق خاص، موقف نهائي من الجيش"], ["الشغل","8 ساعات صباحي، الجمعة إجازة"], ["طريقة التقديم","واتساب وابعت كلمة «سائق»"], ["الواتساب المعلن","011 03738538"]],
@@ -58,13 +38,6 @@ window.WZ_JOBS = [
     posted: "نزلت على بوابة TourismEGY يوم 21 نوفمبر 2026",
     cta: "ابعت إيميل", href: "mailto:hatem.mahmoud@skylinktraveleg.com?subject=Luxury%20Travel%20Consultant%20-%20Application",
     routes: [["ابعت إيميل","mailto:hatem.mahmoud@skylinktraveleg.com?subject=Luxury%20Travel%20Consultant%20-%20Application"], ["الإعلان على TourismEGY","https://career.tourismegy.com/job_view.php?id=128"]] },
-  { gov: "redsea", title: "Guest Relations Officer", company: "Amarina Abu Soma Resort، سوما باي", field: "hospitality", fieldLabel: "فنادق وضيافة",
-    city: "Soma Bay", source: ["TourismEGY", "https://career.tourismegy.com/job_view.php?id=143"],
-    facts: [["المكان","سوما باي، البحر الأحمر"], ["الوظيفة","Guest Relations Officer"], ["طريقة التقديم","ابعت إيميل للتوظيف المعلن"]],
-    postedAt: "2026-11-25", expires: "2026-12-12",
-    posted: "نزلت على بوابة TourismEGY يوم 25 نوفمبر 2026. الإعلان ما ذكرش شروط خبرة أو راتب",
-    cta: "ابعت إيميل", href: "mailto:recruitment.Abusoma@amarinahotelsegypt.com?subject=Guest%20Relations%20Officer",
-    routes: [["ابعت إيميل","mailto:recruitment.Abusoma@amarinahotelsegypt.com?subject=Guest%20Relations%20Officer"], ["الإعلان على TourismEGY","https://career.tourismegy.com/job_view.php?id=143"]] },
   { gov: "cairo", level: "fresh", title: "Guest Relations Officer (مطار القاهرة)", company: "جهة غير مسماة في الإعلان (خدمات ركاب في مطار القاهرة الدولي)", field: "hospitality", fieldLabel: "فنادق وضيافة",
     city: "Cairo", source: ["LinkedIn: إعادة نشر من مسؤول توظيف", "https://www.linkedin.com/posts/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF-%D9%85%D8%AD%D9%85%D8%AF-62b041209_fill-job-application-form-activity-7528321000279539712-pMES"],
     facts: [["المكان","مطار القاهرة الدولي، شيفتات بالتناوب 24/7 ويوم إجازة"], ["الوظيفة","استقبال الركاب وتشغيل كشك الفيزا الإلكترونية عند الوصول والتنسيق مع الجوازات والجمارك"], ["المطلوب","بكالوريوس أي تخصص، من 0 لسنة خبرة، وحديثي التخرج مرحب بيهم"], ["تنبيه","الإعلان ما ذكرش اسم الشركة. اتأكد من الجهة قبل ما تدخل بياناتك"], ["طريقة التقديم","فورم تقديم من الإعلان"]],
