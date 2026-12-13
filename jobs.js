@@ -264,6 +264,27 @@ window.WZ_JOBS = [
     postedAt: "2026-12-13", expires: "2026-12-27",
     posted: "نزلت على Wuzzuf يوم الأحد 13 ديسمبر 2026",
     cta: "قدّم على Wuzzuf", href: "https://wuzzuf.net/jobs/p/6t4thotylds8-site-engineer-elv-low-current-systems-eco-intelligent-systems-giza-egypt",
-    routes: [["قدّم على Wuzzuf","https://wuzzuf.net/jobs/p/6t4thotylds8-site-engineer-elv-low-current-systems-eco-intelligent-systems-giza-egypt"]] }
+    routes: [["قدّم على Wuzzuf","https://wuzzuf.net/jobs/p/6t4thotylds8-site-engineer-elv-low-current-systems-eco-intelligent-systems-giza-egypt"]] },
+  { gov: "cairo", title: "Tele Sales (شركة تقسيط وأجهزة كهربائية) — يوم مفتوح", company: "Raya CX، برج التطبيقين، العباسية", field: "sales", fieldLabel: "خدمة عملاء ومبيعات",
+    city: "Cairo", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7175"],
+    facts: [["المكان","العباسية، برج التطبيقين، الدور 12"], ["اليوم المفتوح","الاثنين 14 ديسمبر من 12 لـ 3، واسأل على HR هاجر ايهاب"], ["الراتب (حسب الإعلان)","5,500 جنيه + كوميشن يوصل لـ 15,000"], ["المطلوب","طلبة ولاد من جميع الفرق، ومتاح التقديم للطلبة"], ["الشغل","9 ساعات منهم ساعة بريك، ويومين إجازة أسبوعيًا متغيرة، وتدريب مدفوع الأجر"], ["واتساب","01027779545"]],
+    postedAt: "2026-12-13", expires: "2026-12-27",
+    posted: "نزلت يوم الأحد 13 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201027779545",
+    routes: [["كلمهم على واتساب","https://wa.me/201027779545"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7175"]] },
+  { gov: "giza", title: "Technical Support – FinTech (كول سنتر عربي)", company: "iSON Xperiences، القرية الذكية، 6 أكتوبر", field: "sales", fieldLabel: "خدمة عملاء ومبيعات",
+    city: "6 October", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7177"],
+    facts: [["المكان","القرية الذكية، 6 أكتوبر (والمقابلات في iSON الكوربة، مصر الجديدة)"], ["الراتب (حسب الإعلان)","7,380 جنيه"], ["المطلوب","شباب وبنات، طلبة وخريجين مؤهلات عليا، والسن لحد 30 سنة، وموقف واضح من الجيش"], ["الشغل","7 ساعات متغيرة + ساعة بريك، ويومين إجازة متغيرين، وآخر شيفت للشباب 12 وللبنات 9، وتأمين طبي واجتماعي"], ["اليوم المفتوح","الاثنين والثلاثاء 14 و15 ديسمبر من 10 ص لـ 2 ظهرًا"], ["واتساب","01026664534 (واكتب Technical Support)، واسأل على HR مهند صلاح"]],
+    postedAt: "2026-12-13", expires: "2026-12-27",
+    posted: "نزلت يوم الأحد 13 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201026664534",
+    routes: [["كلمهم على واتساب","https://wa.me/201026664534"], ["اللوكيشن على الخريطة","https://g.co/kgs/C6pRSn"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7177"]] },
+  { gov: "giza", title: "سواق رخصة تانية (توصيل موظفين بباص الشركة)", company: "شركة أحمد السلاب، صفط اللبن", field: "drivers", fieldLabel: "سواقين ونقل",
+    city: "Giza", source: ["Telegram: Jobs233", "https://t.me/jobs233/4732"],
+    facts: [["المكان","بياخد العربية من صفط اللبن"], ["الراتب (حسب الإعلان)","12,000 جنيه، وتأمين طبي واجتماعي على حساب الشركة، وحوافز سنوية"], ["المطلوب","رخصة تانية"], ["الشغل","10 ساعات في اليوم، وإجازة يوم في الأسبوع، ومفيش سكن للمغتربين"], ["واتساب","01033314043 (واتساب فقط)"]],
+    postedAt: "2026-12-13", expires: "2026-12-27",
+    posted: "نزلت يوم الأحد 13 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201033314043",
+    routes: [["كلمهم على واتساب","https://wa.me/201033314043"], ["الإعلان الأصلي على Telegram","https://t.me/jobs233/4732"]] }
 
 ];
