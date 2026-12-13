@@ -2,22 +2,8 @@
 // routes: [["كلمهم على واتساب","https://wa.me/20XXXXXXXXXX"],["ابعت إيميل","mailto:hr@example.com?subject=Job"],["قدّم من الموقع","https://..."]]
 // واتساب = wa.me ، إيميل = mailto ، لينك = رابط مباشر ، Reddit = لينك البوست. من غير routes بيتعمل زر واحد من cta وhref.
 // حقول اختيارية بتتحكم في العروض: gov = cairo | giza | alex | gharbia | dakahlia | sinai | remote (المحافظة أو remote)، level: "fresh" بس لو الإعلان نفسه بيقول بدون خبرة / مبتدئين / حديثي التخرج.
-window.WZ_UPDATED = "السبت 12 ديسمبر 2026";
+window.WZ_UPDATED = "الأحد 13 ديسمبر 2026";
 window.WZ_JOBS = [
-  { gov: "giza", title: "سائق خاص برخصة خاصة", company: "شركة المراكبي للصلب، أكتوبر", field: "drivers", fieldLabel: "سواقين ونقل",
-    city: "6th of October", source: ["Telegram: قناة وظائف (jobs233)", "https://t.me/jobs233/4716"],
-    facts: [["المكان","6 أكتوبر (لسكان أكتوبر فقط)"], ["المطلوب","رخصة خاصة، لحد 40 سنة، خبرة سابقة كسائق خاص، موقف نهائي من الجيش"], ["الشغل","8 ساعات صباحي، الجمعة إجازة"], ["طريقة التقديم","واتساب وابعت كلمة «سائق»"], ["الواتساب المعلن","011 03738538"]],
-    postedAt: "2026-11-29", expires: "2026-12-13",
-    posted: "نزلت على قناة Telegram عامة (أحدث إعلان وقت المراجعة)",
-    cta: "كلمهم على واتساب", href: "https://wa.me/201103738538",
-    routes: [["كلمهم على واتساب","https://wa.me/201103738538"], ["الإعلان الأصلي على Telegram","https://t.me/jobs233/4716"]] },
-  { gov: "cairo", title: "Sales في فروع دبي فون (المنصورة والقاهرة)", company: "دبي فون (فروع المنصورة والقاهرة)", field: "sales", fieldLabel: "خدمة عملاء ومبيعات",
-    city: "Cairo", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7082"],
-    facts: [["المكان","فروع المنصورة والقاهرة"], ["الراتب (حسب الإعلان)","9000 جنيه + كومشن مفتوح"], ["المطلوب","ذكور فقط، خريجين تعليم عالي، خبرة في السيلز (ويفضل في الموبايلات)"], ["طريقة التقديم","املأ الفورم وهيتواصلوا معاك للانترفيو"]],
-    postedAt: "2026-11-29", expires: "2026-12-13",
-    posted: "نزلت يوم الأحد 29 نوفمبر 2026 على قناة Telegram عامة",
-    cta: "املأ فورم التقديم", href: "https://forms.gle/xQzFwxtJ9m7qgiKS6",
-    routes: [["املأ فورم التقديم","https://forms.gle/xQzFwxtJ9m7qgiKS6"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7082"]] },
   { gov: "cairo", title: "موظف Operations / Receptionist / Flight Officer", company: "شركة توريزيانا للسياحة", field: "hospitality", fieldLabel: "فنادق وضيافة",
     city: "Cairo", source: ["LinkedIn: شركة توريزيانا للسياحة", "https://ae.linkedin.com/posts/%D9%85%D8%B5%D8%B7%D9%81%D9%89-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF-%D9%85%D8%AD%D9%85%D8%AF-62b041209_%D8%AA%D8%B9%D9%84%D9%86-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D9%88%D8%B1%D9%8A%D8%B2%D9%8A%D8%A7%D9%86%D8%A7-%D9%84%D9%84%D8%B3%D9%8A%D8%A7%D8%AD%D8%A9-%D8%B9%D9%86-%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-activity-7525497486577242112-uCy6"],
     facts: [["المكان","القاهرة (يفضل سكان مصر الجديدة أو مدينة نصر)"], ["الوظائف","Operations، Receptionist، Flight Officer"], ["المطلوب","خبرة وإنجليزي كويس"], ["طريقة التقديم","كلمهم على الأرقام المعلنة: 01009508010 / 01010699908 / 01151295300"]],
@@ -250,6 +236,13 @@ window.WZ_JOBS = [
     postedAt: "2026-12-12", expires: "2026-12-26",
     posted: "نزلت يوم السبت 12 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201500803150",
-    routes: [["كلمهم على واتساب","https://wa.me/201500803150"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7172"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201500803150"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7172"]] },
+  { gov: "giza", title: "محاسب (خبرة 3-5 سنين)", company: "تكنو هيلث Techno Health (أجهزة طبية وتجميلية)، المهندسين", field: "accounting", fieldLabel: "محاسبة",
+    city: "Mohandessin", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7173"],
+    facts: [["المكان","10 شارع جامعة الدول العربية، المهندسين"], ["الراتب (حسب الإعلان)","من 12,000 لـ 15,000 جنيه حسب الخبرة"], ["المطلوب","خبرة من 3 لـ 5 سنين في المحاسبة"], ["المواعيد","من السبت للخميس، من 10 صباحًا لـ 6 مساءً"], ["التقديم","واتساب 01229245876 واكتب «محاسب – تكنو هيلث» في الرسالة"]],
+    postedAt: "2026-12-12", expires: "2026-12-26",
+    posted: "نزلت يوم السبت 12 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201229245876",
+    routes: [["كلمهم على واتساب","https://wa.me/201229245876"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7173"]] }
 
 ];
