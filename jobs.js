@@ -18,13 +18,6 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الثلاثاء 1 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201006820130",
     routes: [["كلمهم على واتساب","https://wa.me/201006820130"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7095"]] },
-  { gov: "cairo", title: "Business Development Specialist (مقاولات، شد لاحق)", company: "Pillar for Construction Technology (من شركات Dorra Group)", field: "admin", fieldLabel: "إدارة وسكرتارية",
-    city: "Cairo", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7101"],
-    facts: [["المكان","القاهرة"], ["المطلوب","خبرة 3 إلى 5 سنين في المقاولات، تفاوض وإدارة علاقات عملاء، Excel، ويفضل خبرة في مشروعات الشد اللاحق (Post-Tensioning)"], ["الشغل","تطوير فرص جديدة، مراجعة جداول الكميات (BOQs) ومتابعة التسعير وتجهيز العروض"], ["طريقة التقديم","ابعت CV على hrassistant@pillars-egypt.com"]],
-    postedAt: "2026-12-02", expires: "2026-12-16",
-    posted: "نزلت يوم الأربعاء 2 ديسمبر 2026 على قناة Telegram عامة",
-    cta: "ابعت إيميل", href: "mailto:hrassistant@pillars-egypt.com?subject=Business%20Development%20Specialist",
-    routes: [["ابعت إيميل","mailto:hrassistant@pillars-egypt.com?subject=Business%20Development%20Specialist"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7101"]] },
   { gov: "cairo", title: "Senior Content Creator", company: "MMT Marketing Agency، مصر الجديدة", field: "social", fieldLabel: "سوشيال ميديا",
     city: "Cairo", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7104"],
     facts: [["المكان","مصر الجديدة"], ["المطلوب","خبرة 2 إلى 5 سنين في صناعة المحتوى، خريج إعلام أو تسويق أو كورسات تسويق رقمي، إنجليزي كويس، تصوير Reels"], ["طريقة التقديم","ابعت CV وبورتفوليو على hr@mmt-marketingagency.com"]],
@@ -286,6 +279,13 @@ window.WZ_JOBS = [
     postedAt: "2026-12-14", expires: "2026-12-28",
     posted: "نزلت على Wuzzuf يوم الاثنين 14 ديسمبر 2026",
     cta: "قدّم على Wuzzuf", href: "https://wuzzuf.net/jobs/p/zkqo5wx829t6-quality-specialist-te-oro-logistics-giza-egypt",
-    routes: [["قدّم على Wuzzuf","https://wuzzuf.net/jobs/p/zkqo5wx829t6-quality-specialist-te-oro-logistics-giza-egypt"]] }
+    routes: [["قدّم على Wuzzuf","https://wuzzuf.net/jobs/p/zkqo5wx829t6-quality-specialist-te-oro-logistics-giza-egypt"]] },
+  { gov: "qalyubia", title: "مدير مخازن وأمين مخازن (Warehouse Manager / Store Keeper)", company: "شركة استيراد وتوزيع خامات الحلويات والمكسرات، العبور — بوابة الجمرك", field: "factory", fieldLabel: "مخازن ولوجستيات",
+    city: "Obour", source: ["Telegram: وظائف مصر (jobsmasr)", "https://t.me/jobsmasr/11112"],
+    facts: [["المكان","العبور، بوابة الجمرك (سكان القاهرة والجيزة، مفيش سكن)"], ["الوظائف","مدير مخازن: 20,000–22,000 جنيه، خبرة 7 سنين، السن 35–45. أمين مخازن: 12,000 جنيه + بونص شهري، خبرة 4 سنين، السن 30–35"], ["المطلوب","مؤهل عالي، وإجادة Excel وERP، وخبرة بمخازن المواد الغذائية أو الهايبر ماركت أو مصانع FMCG"], ["المميزات","تأمين طبي واجتماعي، مقابل للعمل الإضافي، إجازات رسمية وسنوية، زيادات وترقيات سنوية"], ["المواعيد","9 ساعات عمل + ساعة راحة، والجمعة إجازة"], ["واتساب","01118877201 (ابعت الـCV واكتب المسمى الوظيفي)"], ["English","Warehouse Manager (EGP 20,000–22,000, 7+ years) and Store Keeper (EGP 12,000 + monthly bonus, 4+ years) at a food raw materials and nuts import/distribution company in Obour, Qalyubia. Requirements: bachelor degree, Excel and ERP, FMCG or hypermarket warehouse experience. Benefits: medical and social insurance, paid overtime, annual leave, yearly increases. Apply on WhatsApp 01118877201."]],
+    postedAt: "2026-12-14", expires: "2026-12-28",
+    posted: "نزلت يوم الاثنين 14 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201118877201",
+    routes: [["كلمهم على واتساب","https://wa.me/201118877201"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11112"]] }
 
 ];
