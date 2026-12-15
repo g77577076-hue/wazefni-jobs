@@ -271,5 +271,13 @@ window.WZ_JOBS = [
     postedAt: "2026-12-14", expires: "2026-12-28",
     posted: "نزلت يوم الاثنين 14 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201102554341",
-    routes: [["كلمهم على واتساب","https://wa.me/201102554341"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11118"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201102554341"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11118"]] },
+  { gov: "cairo", title: "شيفات بقّالة ومساعدين (فرع المقطم)", company: "الفتح (سلسلة فروع)، المقطم، القاهرة", field: "hospitality", fieldLabel: "مطاعم وفنادق",
+    city: "Cairo", source: ["Telegram: وظايف يوميا بدون مقابل (jobsforegyptian)", "https://t.me/jobsforegyptian/23695"],
+    facts: [["المكان","المقطم، القاهرة (الفرع التاني في القاهرة بعد الإسكندرية)"], ["الوظائف","شيفات بقّالة متخصصين ألبان وجبن، ومساعدين شيف بقّالة"], ["الراتب","مرتب مجزي + حوافز شهرية، والمبلغ مش مذكور في الإعلان"], ["المميزات","تأمينات اجتماعية، إجازات سنوية ورسمية، وترقيات سريعة"], ["واتساب","01103855211 (واتساب فقط وممنوع الاتصال)، وابعت الاسم والسن والعنوان والوظيفة والخبرة"], ["English","Deli chefs (dairy and cheese specialists) and deli chef assistants for El Fath supermarket chain's new Mokattam branch in Cairo. Competitive salary plus monthly incentives, social insurance, annual and public holidays, fast promotion. Apply by WhatsApp only on 01103855211 with your name, age, address, job and experience."]],
+    postedAt: "2026-12-15", expires: "2026-12-29",
+    posted: "نزلت يوم الثلاثاء 15 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201103855211",
+    routes: [["كلمهم على واتساب","https://wa.me/201103855211"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23695"]] }
+
 ];
