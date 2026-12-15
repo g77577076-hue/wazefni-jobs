@@ -166,13 +166,6 @@ window.WZ_JOBS = [
     posted: "نزلت يوم السبت 12 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201229245876",
     routes: [["كلمهم على واتساب","https://wa.me/201229245876"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7173"]] },
-  { gov: "cairo", title: "Customer Care & After-Sales Specialist", company: "New Star (أجهزة منزلية وماكينات قهوة)، مصر الجديدة", field: "sales", fieldLabel: "خدمة عملاء ومبيعات",
-    city: "Heliopolis", source: ["Wuzzuf", "https://wuzzuf.net/jobs/p/vrmj1m1argec-customer-care-after-sales-service-specialist-new-star-cairo-egypt"],
-    facts: [["المكان","مصر الجديدة، القاهرة (شغل من الموقع)"], ["الراتب","مش مذكور في الإعلان"], ["المطلوب","بكالوريوس في تخصص مناسب، وخبرة من سنة لسنتين في خدمة العملاء أو خدمة ما بعد البيع، ومهارات تواصل وحل مشاكل، وإجادة الكمبيوتر وMicrosoft Office"], ["الشغل","دوام كامل: متابعة استفسارات العملاء وطلبات الصيانة، والتنسيق مع الفرق الفنية وشركات الشحن، ومتابعة الطلبات"], ["ملاحظة","الإعلان طالب إناث (Female) بس"], ["التقديم","من صفحة الوظيفة على Wuzzuf واضغط Apply For Job"]],
-    postedAt: "2026-12-13", expires: "2026-12-27",
-    posted: "نزلت على Wuzzuf يوم الأحد 13 ديسمبر 2026",
-    cta: "قدّم على Wuzzuf", href: "https://wuzzuf.net/jobs/p/vrmj1m1argec-customer-care-after-sales-service-specialist-new-star-cairo-egypt",
-    routes: [["قدّم على Wuzzuf","https://wuzzuf.net/jobs/p/vrmj1m1argec-customer-care-after-sales-service-specialist-new-star-cairo-egypt"]] },
   { gov: "cairo", level: "fresh", title: "Outdoor Sales Representative (أجهزة طبية)", company: "Ali Ben Ali (ULTRA MEDICA)، السيدة زينب، القاهرة", field: "sales", fieldLabel: "مبيعات",
     city: "Cairo", source: ["Wuzzuf", "https://wuzzuf.net/jobs/p/iigdahupx1bs-outdoor-medical-equipment-sales-representative-cairo-ali-ben-ali-cairo-egypt"],
     facts: [["المكان","السيدة زينب، القاهرة، وزيارات ميدانية للمستشفيات والعيادات"], ["الراتب (حسب الإعلان)","من 9,000 لـ 14,000 جنيه إجمالي في الشهر، غير شاملة عمولة التحصيل"], ["المطلوب","بكالوريوس (يفضل هندسة طبية، ومقبول تجارة أو إدارة أعمال أو علوم أو صيدلة أو علاج طبيعي)، وخبرة من 0 لـ 3 سنين ميزة، وساكن في القاهرة أو قريب منها"], ["الشغل","ميداني: زيارات وعروض أسعار وتسجيل على CRM وتحصيل وتقرير أسبوعي"], ["التقديم","من صفحة الوظيفة على Wuzzuf واضغط Apply For Job"]],
@@ -291,6 +284,13 @@ window.WZ_JOBS = [
     postedAt: "2026-12-15", expires: "2026-12-29",
     posted: "نزلت يوم الثلاثاء 15 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201098048245",
-    routes: [["كلمهم على واتساب","https://wa.me/201098048245"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7187"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201098048245"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7187"]] },
+  { gov: "giza", level: "fresh", title: "خدمة عملاء عربي — iSON Xperiences (Open Day 6 أكتوبر)", company: "iSON Xperiences، مبنى فودافون، ميدان فودافون، 6 أكتوبر", field: "admin", fieldLabel: "خدمة عملاء",
+    city: "Giza", source: ["Telegram: ELHR — الفرفوش رزق", "https://t.me/ELHR_ElFarfosh_Rizk/7188"],
+    facts: [["المكان","مبنى فودافون، بوابة 1، ميدان فودافون – 6 أكتوبر"], ["الراتب (حسب الإعلان)","9,500 جنيه عند بداية التعيين، 10,500 بعد 4 شهور، 12,000 بعد 10 شهور"], ["المطلوب","مؤهلات عليا، شباب خريجين، السن حتى 35 سنة"], ["الشغل","9 ساعات في اليوم، 6 أيام عمل + يومين إجازة، شيفتات متغيرة"], ["ملاحظة","18 يوم تدريب بدون أجر، وبداية التدريب الخميس 17 ديسمبر"], ["واتساب","01026664534 — ابعت اسمك الثلاثي وكلمة (خدمة عملاء أكتوبر) وتعالى الإنترفيو على طول، واسأل على HR مهند صلاح"], ["English","Arabic customer service agents at iSON Xperiences, Vodafone building, 6 October City. Salary 9,500 EGP at hiring, 10,500 after four months and 12,000 after ten months. University graduates up to age 35, 9-hour shifts, 6 working days plus 2 days off. Note: 18 days of unpaid training starting Thursday 17 December. Send your full name and the phrase (خدمة عملاء أكتوبر) on WhatsApp to 01026664534 and attend the interview."]],
+    postedAt: "2026-12-15", expires: "2026-12-29",
+    posted: "نزلت يوم الثلاثاء 15 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201026664534",
+    routes: [["كلمهم على واتساب","https://wa.me/201026664534"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7188"]] }
 
 ];
