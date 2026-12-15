@@ -285,6 +285,13 @@ window.WZ_JOBS = [
     postedAt: "2026-12-15", expires: "2026-12-29",
     posted: "نزلت يوم الثلاثاء 15 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201068816758",
-    routes: [["كلمهم على واتساب","https://wa.me/201068816758"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11119"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201068816758"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11119"]] },
+  { gov: "giza", title: "موظفي خدمة عملاء (كول سنتر) — تاج مصر للتطوير العقاري", company: "تاج مصر للتطوير العقاري (TAJ MISR DEVELOPMENTS)، المهندسين، الجيزة", field: "admin", fieldLabel: "إداري وخدمة عملاء",
+    city: "Giza", source: ["Telegram: وظائف مصر (jobsmasr)", "https://t.me/jobsmasr/11120"],
+    facts: [["المكان","المهندسين، الجيزة"], ["الشروط","يفضل خبرة سابقة في الكول سنتر أو خدمة العملاء في المجال الطبي، إجادة جيدة للإنجليزية، ومهارات تواصل عالية"], ["التقديم","ابعت السيرة الذاتية مع كتابة المسمى الوظيفي في عنوان الرسالة على 01149404071"], ["English","Call center / customer service agents at Taj Misr Developments, a real estate developer in Mohandessin, Giza. Previous call center or medical customer service experience preferred, good English, strong communication skills. Send your CV with the job title in the message subject to 01149404071."]],
+    postedAt: "2026-12-15", expires: "2026-12-29",
+    posted: "نزلت يوم الثلاثاء 15 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201149404071",
+    routes: [["كلمهم على واتساب","https://wa.me/201149404071"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11120"]] }
 
 ];
