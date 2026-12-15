@@ -278,6 +278,13 @@ window.WZ_JOBS = [
     postedAt: "2026-12-15", expires: "2026-12-29",
     posted: "نزلت يوم الثلاثاء 15 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201103855211",
-    routes: [["كلمهم على واتساب","https://wa.me/201103855211"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23695"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201103855211"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23695"]] },
+  { gov: "giza", title: "محاسب عام — شركة أدوية", company: "شركة أدوية (الاسم مش مذكور في الإعلان)، ترسا، الهرم، الجيزة", field: "accounting", fieldLabel: "محاسبة ومالية",
+    city: "Giza", source: ["Telegram: وظائف مصر (jobsmasr)", "https://t.me/jobsmasr/11119"],
+    facts: [["المكان","ترسا، الهرم، الجيزة — مكتب الإدارة الرئيسي (يفضل من سكان الهرم والجيزة)"], ["المواعيد","من السبت للأربعاء، ١٠ صباحًا لـ ٥ مساءً"], ["الشروط","خبرة سنة على الأقل في المحاسبة + إجادة برامج المحاسبة وإكسل"], ["المهام","الحركات اليومية للخزينة والمبيعات والمشتريات، متابعة تكلفة الأصناف، مراجعة وجرد المخازن، إعداد التقارير المحاسبية"], ["ملاحظة","اسم الشركة مش مذكور في الإعلان، والمكان والعنوان مذكورين"], ["واتساب","01068816758 — أو ابعت السيرة الذاتية على Mohamed.a.naggar@gmail.com"], ["English","General accountant for a pharmaceutical company's main administration office in Tersa, Haram, Giza. Saturday to Wednesday, 10am-5pm. One year of accounting experience minimum, accounting software and Excel. Daily treasury, sales and purchasing entries, item costing, stock audits, accounting reports. Apply by WhatsApp on 01068816758 or email your CV to Mohamed.a.naggar@gmail.com."]],
+    postedAt: "2026-12-15", expires: "2026-12-29",
+    posted: "نزلت يوم الثلاثاء 15 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201068816758",
+    routes: [["كلمهم على واتساب","https://wa.me/201068816758"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11119"]] }
 
 ];
