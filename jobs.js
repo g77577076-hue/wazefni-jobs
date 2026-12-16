@@ -180,13 +180,6 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الأحد 13 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201033304636",
     routes: [["كلمهم على واتساب","https://wa.me/201033304636"], ["اللوكيشن على الخريطة","https://share.google/TTaJwzCxnfP3TGPJz"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7179"]] },
-  { gov: "alex", title: "Executive Assistant (سكرتير تنفيذي)", company: "United Arrow، الإبراهيمية، الإسكندرية", field: "admin", fieldLabel: "إداري وسكرتارية",
-    city: "Alexandria", source: ["Wuzzuf", "https://wuzzuf.net/jobs/p/rqrqwxqdopn2-executive-assistant-united-arrow-alexandria-egypt"],
-    facts: [["المكان","الإبراهيمية، الإسكندرية (شغل من الموقع)"], ["الراتب (حسب الإعلان)","من 10,000 لـ 15,000 جنيه حسب الخبرة والمؤهلات"], ["المطلوب","بكالوريوس، وخبرة من 3 لـ 7 سنين في Executive Assistant أو تنسيق إداري، وإدارة فرق وتوزيع مهام، وإنجليزي تحدثًا وكتابة، وإجادة Excel وWord"], ["ملاحظة","الإعلان طالب إناث (Female)"], ["التقديم","من صفحة الوظيفة على Wuzzuf واضغط Apply For Job"]],
-    postedAt: "2026-12-14", expires: "2026-12-28",
-    posted: "نزلت على Wuzzuf يوم الاثنين 14 ديسمبر 2026",
-    cta: "قدّم على Wuzzuf", href: "https://wuzzuf.net/jobs/p/rqrqwxqdopn2-executive-assistant-united-arrow-alexandria-egypt",
-    routes: [["قدّم على Wuzzuf","https://wuzzuf.net/jobs/p/rqrqwxqdopn2-executive-assistant-united-arrow-alexandria-egypt"]] },
   { gov: "giza", title: "Quality Specialist (سلامة غذائية)", company: "Te Oro Logistics، المنطقة الصناعية، 6 أكتوبر", field: "factory", fieldLabel: "جودة وإنتاج",
     city: "6 October", source: ["Wuzzuf", "https://wuzzuf.net/jobs/p/zkqo5wx829t6-quality-specialist-te-oro-logistics-giza-egypt"],
     facts: [["المكان","المنطقة الصناعية، 6 أكتوبر، الجيزة (شغل من الموقع)"], ["الراتب","مش مذكور في الإعلان"], ["المطلوب","خبرة سنة على الأقل (والإعلان كاتب في خانة الخبرة من 3 لـ 7 سنين)، ومعرفة بسلامة الغذاء وExcel"], ["الشغل","متابعة تطبيق SOP وسلامة الغذاء في المخازن، وقياس الحرارة والرطوبة، وفحص البضاعة الداخلة والخارجة، ودعم التدقيق الداخلي وتقارير الجودة"], ["التقديم","من صفحة الوظيفة على Wuzzuf واضغط Apply For Job"]],
@@ -291,6 +284,13 @@ window.WZ_JOBS = [
     postedAt: "2026-12-16", expires: "2026-12-30",
     posted: "نزلت يوم الأربعاء 16 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201030068832",
-    routes: [["كلمهم على واتساب","https://wa.me/201030068832"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21212"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201030068832"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21212"]] },
+  { gov: "giza", title: "مساعد موارد بشرية (HR Assistant) — الاتحاد الوطني (نيسان)", company: "شركة الاتحاد الوطني (نيسان)، المقر الرئيسي، الشيخ زايد، الجيزة", field: "admin", fieldLabel: "إداري وموارد بشرية",
+    city: "Sheikh Zayed", source: ["Telegram: وظائف مصر (jobsmasr)", "https://t.me/jobsmasr/11129"],
+    facts: [["المكان","المقر الرئيسي — الشيخ زايد، الجيزة"], ["الخبرة","من 6 شهور لسنة في الموارد البشرية"], ["المؤهل","مؤهل عالي، ويفضل تجارة أو حقوق، وإجادة Excel وMicrosoft Office"], ["المهام","متابعة إجراءات التعيين وملفات العاملين والتأمينات والحضور والانصراف والإجازات، ودعم فريق HR في المهام اليومية"], ["واتساب","01110184287 — واكتب في الرسالة (HR Assistant – المقر الرئيسي الشيخ زايد). وفيه إيميل: omay.sherif@msamygroup.com"], ["English","HR Assistant at Al Etehad Al Watany (Nissan), head office in Sheikh Zayed, Giza. Six months to one year of HR experience, bachelor's degree preferably in commerce or law, good Excel and Microsoft Office. Handling hiring procedures, employee files, social insurance, attendance, leaves and daily HR support. Send your CV on WhatsApp to 01110184287 mentioning (HR Assistant – Head Office Sheikh Zayed) or email omay.sherif@msamygroup.com."]],
+    postedAt: "2026-12-16", expires: "2026-12-30",
+    posted: "نزلت يوم الأربعاء 16 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201110184287",
+    routes: [["كلمهم على واتساب","https://wa.me/201110184287"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11129"]] }
 
 ];
