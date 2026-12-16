@@ -180,13 +180,6 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الأحد 13 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201033304636",
     routes: [["كلمهم على واتساب","https://wa.me/201033304636"], ["اللوكيشن على الخريطة","https://share.google/TTaJwzCxnfP3TGPJz"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7179"]] },
-  { gov: "cairo", level: "fresh", title: "Call Center Agent (إنجليزي B1+/B2)", company: "Etisalat Egypt (e&)، المعادي", field: "sales", fieldLabel: "خدمة عملاء ومبيعات",
-    city: "Cairo", source: ["Wuzzuf", "https://wuzzuf.net/jobs/p/crc8wagcugxq-call-center-agent-b1-b2-english-etisalat-egypt-cairo-egypt"],
-    facts: [["المكان","المعادي، القاهرة (شغل من الموقع)"], ["الراتب (حسب الإعلان)","من 10,000 لـ 15,000 جنيه في الشهر، مع تدريب مدفوع وتأمين اجتماعي وطبي وVPN"], ["المطلوب","بكالوريوس، وإنجليزي B1+ أو B2، وخبرة من 0 لـ 6 سنين (مستوى حديث تخرج)"], ["الشغل","دعم عملاء اتصالات الإمارات بالمكالمات، دوام كامل"], ["التقديم","من صفحة الوظيفة على Wuzzuf واضغط Apply For Job"]],
-    postedAt: "2026-12-14", expires: "2026-12-28",
-    posted: "نزلت على Wuzzuf يوم الاثنين 14 ديسمبر 2026",
-    cta: "قدّم على Wuzzuf", href: "https://wuzzuf.net/jobs/p/crc8wagcugxq-call-center-agent-b1-b2-english-etisalat-egypt-cairo-egypt",
-    routes: [["قدّم على Wuzzuf","https://wuzzuf.net/jobs/p/crc8wagcugxq-call-center-agent-b1-b2-english-etisalat-egypt-cairo-egypt"]] },
   { gov: "alex", title: "Executive Assistant (سكرتير تنفيذي)", company: "United Arrow، الإبراهيمية، الإسكندرية", field: "admin", fieldLabel: "إداري وسكرتارية",
     city: "Alexandria", source: ["Wuzzuf", "https://wuzzuf.net/jobs/p/rqrqwxqdopn2-executive-assistant-united-arrow-alexandria-egypt"],
     facts: [["المكان","الإبراهيمية، الإسكندرية (شغل من الموقع)"], ["الراتب (حسب الإعلان)","من 10,000 لـ 15,000 جنيه حسب الخبرة والمؤهلات"], ["المطلوب","بكالوريوس، وخبرة من 3 لـ 7 سنين في Executive Assistant أو تنسيق إداري، وإدارة فرق وتوزيع مهام، وإنجليزي تحدثًا وكتابة، وإجادة Excel وWord"], ["ملاحظة","الإعلان طالب إناث (Female)"], ["التقديم","من صفحة الوظيفة على Wuzzuf واضغط Apply For Job"]],
@@ -291,6 +284,13 @@ window.WZ_JOBS = [
     postedAt: "2026-12-16", expires: "2026-12-30",
     posted: "نزلت يوم الأربعاء 16 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201094803480",
-    routes: [["كلمهم على واتساب","https://wa.me/201094803480"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11127"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201094803480"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11127"]] },
+  { gov: "cairo", title: "رئيسة عاملات نظافة وعاملات نظافة — مدرسة دالاس", company: "مدرسة دالاس (Dallas School)، التجمع الخامس، القاهرة الجديدة", field: "admin", fieldLabel: "خدمات وإدارة",
+    city: "New Cairo", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21212"],
+    facts: [["المكان","التجمع الخامس، القاهرة الجديدة"], ["الوظائف","رئيسة عاملات نظافة، وعاملات نظافة"], ["المميزات","مرتب مجزي، وباص مجاني من المعادي للتجمع والعودة"], ["واتساب","01030068832 — للتواصل وتحديد موعد المقابلة"], ["English","Cleaning supervisor (head of the cleaning team) and cleaning staff at Dallas School, Fifth Settlement, New Cairo. Decent salary and a free bus from Maadi to the Fifth Settlement and back. Contact 01030068832 on WhatsApp to arrange an interview."]],
+    postedAt: "2026-12-16", expires: "2026-12-30",
+    posted: "نزلت يوم الأربعاء 16 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201030068832",
+    routes: [["كلمهم على واتساب","https://wa.me/201030068832"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21212"]] }
 
 ];
