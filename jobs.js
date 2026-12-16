@@ -152,13 +152,6 @@ window.WZ_JOBS = [
     posted: "نزلت يوم السبت 12 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201229245876",
     routes: [["كلمهم على واتساب","https://wa.me/201229245876"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7173"]] },
-  { gov: "giza", title: "Site Engineer – ELV / Low Current Systems", company: "ECO Intelligent Systems (ECO-IS)، الشيخ زايد", field: "engineering", fieldLabel: "هندسة وتقنية",
-    city: "Sheikh Zayed", source: ["Wuzzuf", "https://wuzzuf.net/jobs/p/6t4thotylds8-site-engineer-elv-low-current-systems-eco-intelligent-systems-giza-egypt"],
-    facts: [["المكان","الشيخ زايد / 6 أكتوبر، الجيزة (شغل من الموقع)"], ["الراتب","مش مذكور في الإعلان"], ["المطلوب","بكالوريوس هندسة كهرباء أو اتصالات أو إلكترونيات، وخبرة سنتين على الأقل في مواقع أنظمة ELV والتيار الخفيف، وقدرة على قراءة الرسومات على AutoCAD وشغل Excel"], ["الشغل","مسؤول عن الموقع من أول التسليم: CCTV وإنذار حريق وشبكات وداتا وأنظمة صوت وإنتركم، مع متابعة الفريق والمستخلصات"], ["ملاحظة","مطلوب ساكن قريب من الشيخ زايد أو 6 أكتوبر، ومؤدى الخدمة العسكرية أو معافى للذكور"], ["التقديم","من صفحة الوظيفة على Wuzzuf واضغط Apply For Job"]],
-    postedAt: "2026-12-13", expires: "2026-12-27",
-    posted: "نزلت على Wuzzuf يوم الأحد 13 ديسمبر 2026",
-    cta: "قدّم على Wuzzuf", href: "https://wuzzuf.net/jobs/p/6t4thotylds8-site-engineer-elv-low-current-systems-eco-intelligent-systems-giza-egypt",
-    routes: [["قدّم على Wuzzuf","https://wuzzuf.net/jobs/p/6t4thotylds8-site-engineer-elv-low-current-systems-eco-intelligent-systems-giza-egypt"]] },
   { gov: "cairo", title: "Tele Sales (شركة تقسيط وأجهزة كهربائية) — يوم مفتوح", company: "Raya CX، برج التطبيقين، العباسية", field: "sales", fieldLabel: "خدمة عملاء ومبيعات",
     city: "Cairo", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7175"],
     facts: [["المكان","العباسية، برج التطبيقين، الدور 12"], ["اليوم المفتوح","الاثنين 14 ديسمبر من 12 لـ 3، واسأل على HR هاجر ايهاب"], ["الراتب (حسب الإعلان)","5,500 جنيه + كوميشن يوصل لـ 15,000"], ["المطلوب","طلبة ولاد من جميع الفرق، ومتاح التقديم للطلبة"], ["الشغل","9 ساعات منهم ساعة بريك، ويومين إجازة أسبوعيًا متغيرة، وتدريب مدفوع الأجر"], ["واتساب","01027779545"]],
@@ -291,6 +284,13 @@ window.WZ_JOBS = [
     postedAt: "2026-12-16", expires: "2026-12-30",
     posted: "نزلت يوم الأربعاء 16 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201144418231",
-    routes: [["كلمهم على واتساب","https://wa.me/201144418231"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21211"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201144418231"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21211"]] },
+  { gov: "cairo", title: "مهندس تنفيذ خرسانات وتشطيبات — Axis Home", company: "Axis Home، القاهرة الجديدة", field: "engineering", fieldLabel: "هندسة",
+    city: "New Cairo", source: ["Telegram: وظائف مصر (jobsmasr)", "https://t.me/jobsmasr/11127"],
+    facts: [["المكان","القاهرة الجديدة"], ["الخبرة","سنتان على الأقل، والخبرة في الخرسانات والتشطيبات مع بعض شرط أساسي"], ["المهام","تنفيذ الأعمال الخرسانية وبنود التشطيبات الداخلية والخارجية"], ["المهارات","إجادة AutoCAD وExcel"], ["واتساب","01094803480 — ابعت السيرة الذاتية واكتب «مهندس تنفيذ خرسانات وتشطيبات» في بداية الرسالة"], ["English","Concrete and finishing site engineer at Axis Home, New Cairo. Minimum two years of experience with hands-on concrete works and both interior and exterior finishing items (experience in both is mandatory), AutoCAD and Excel. Send your CV on WhatsApp to 01094803480 starting the message with the job title."]],
+    postedAt: "2026-12-16", expires: "2026-12-30",
+    posted: "نزلت يوم الأربعاء 16 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201094803480",
+    routes: [["كلمهم على واتساب","https://wa.me/201094803480"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11127"]] }
 
 ];
