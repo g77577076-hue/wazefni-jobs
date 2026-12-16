@@ -152,13 +152,6 @@ window.WZ_JOBS = [
     posted: "نزلت يوم السبت 12 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201229245876",
     routes: [["كلمهم على واتساب","https://wa.me/201229245876"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7173"]] },
-  { gov: "cairo", level: "fresh", title: "Outdoor Sales Representative (أجهزة طبية)", company: "Ali Ben Ali (ULTRA MEDICA)، السيدة زينب، القاهرة", field: "sales", fieldLabel: "مبيعات",
-    city: "Cairo", source: ["Wuzzuf", "https://wuzzuf.net/jobs/p/iigdahupx1bs-outdoor-medical-equipment-sales-representative-cairo-ali-ben-ali-cairo-egypt"],
-    facts: [["المكان","السيدة زينب، القاهرة، وزيارات ميدانية للمستشفيات والعيادات"], ["الراتب (حسب الإعلان)","من 9,000 لـ 14,000 جنيه إجمالي في الشهر، غير شاملة عمولة التحصيل"], ["المطلوب","بكالوريوس (يفضل هندسة طبية، ومقبول تجارة أو إدارة أعمال أو علوم أو صيدلة أو علاج طبيعي)، وخبرة من 0 لـ 3 سنين ميزة، وساكن في القاهرة أو قريب منها"], ["الشغل","ميداني: زيارات وعروض أسعار وتسجيل على CRM وتحصيل وتقرير أسبوعي"], ["التقديم","من صفحة الوظيفة على Wuzzuf واضغط Apply For Job"]],
-    postedAt: "2026-12-13", expires: "2026-12-27",
-    posted: "نزلت على Wuzzuf يوم الأحد 13 ديسمبر 2026، وحديثي التخرج مرحب بيهم",
-    cta: "قدّم على Wuzzuf", href: "https://wuzzuf.net/jobs/p/iigdahupx1bs-outdoor-medical-equipment-sales-representative-cairo-ali-ben-ali-cairo-egypt",
-    routes: [["قدّم على Wuzzuf","https://wuzzuf.net/jobs/p/iigdahupx1bs-outdoor-medical-equipment-sales-representative-cairo-ali-ben-ali-cairo-egypt"]] },
   { gov: "giza", title: "Site Engineer – ELV / Low Current Systems", company: "ECO Intelligent Systems (ECO-IS)، الشيخ زايد", field: "engineering", fieldLabel: "هندسة وتقنية",
     city: "Sheikh Zayed", source: ["Wuzzuf", "https://wuzzuf.net/jobs/p/6t4thotylds8-site-engineer-elv-low-current-systems-eco-intelligent-systems-giza-egypt"],
     facts: [["المكان","الشيخ زايد / 6 أكتوبر، الجيزة (شغل من الموقع)"], ["الراتب","مش مذكور في الإعلان"], ["المطلوب","بكالوريوس هندسة كهرباء أو اتصالات أو إلكترونيات، وخبرة سنتين على الأقل في مواقع أنظمة ELV والتيار الخفيف، وقدرة على قراءة الرسومات على AutoCAD وشغل Excel"], ["الشغل","مسؤول عن الموقع من أول التسليم: CCTV وإنذار حريق وشبكات وداتا وأنظمة صوت وإنتركم، مع متابعة الفريق والمستخلصات"], ["ملاحظة","مطلوب ساكن قريب من الشيخ زايد أو 6 أكتوبر، ومؤدى الخدمة العسكرية أو معافى للذكور"], ["التقديم","من صفحة الوظيفة على Wuzzuf واضغط Apply For Job"]],
@@ -291,6 +284,13 @@ window.WZ_JOBS = [
     postedAt: "2026-12-16", expires: "2026-12-30",
     posted: "نزلت يوم الأربعاء 16 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201205963713",
-    routes: [["كلمهم على واتساب","https://wa.me/201205963713"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21210"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201205963713"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21210"]] },
+  { gov: "cairo", level: "fresh", title: "Telesales Representative — CIB Bank", company: "CIB — البنك التجاري الدولي، وسط البلد، القاهرة", field: "sales", fieldLabel: "مبيعات وخدمة عملاء",
+    city: "Cairo", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21211"],
+    facts: [["المكان","وسط البلد، القاهرة"], ["الراتب (حسب الإعلان)","10,500 جنيه + عمولات تصل إلى 35,000 جنيه + أرباح (Profit Share)"], ["المواعيد","9 ص لـ 5 م، الجمعة والسبت إجازة"], ["الشروط","خريجين جداد من جامعات حكومية أو خاصة، السن من 21 لـ 27 سنة، إنجليزي B1 أو أعلى، ومن سكان القاهرة أو الجيزة"], ["واتساب","01144418231 — ابعت السيرة الذاتية + فويس نوت بالإنجليزي تعرّف بنفسك، أو املأ الفورم في الإعلان"], ["English","Telesales Representative at CIB, one of Egypt's leading banks, Downtown Cairo. Salary 10,500 EGP plus commission up to 35,000 EGP and profit share. Fresh graduates from public or private universities, age 21-27, English B1 or above, residents of Cairo or Giza. 9am to 5pm, Friday and Saturday off. Send your CV plus an English voice note introducing yourself on WhatsApp to 01144418231, or apply through the form in the post."]],
+    postedAt: "2026-12-16", expires: "2026-12-30",
+    posted: "نزلت يوم الأربعاء 16 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201144418231",
+    routes: [["كلمهم على واتساب","https://wa.me/201144418231"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21211"]] }
 
 ];
