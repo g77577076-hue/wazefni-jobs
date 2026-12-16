@@ -2,7 +2,7 @@
 // routes: [["كلمهم على واتساب","https://wa.me/20XXXXXXXXXX"],["ابعت إيميل","mailto:hr@example.com?subject=Job"],["قدّم من الموقع","https://..."]]
 // واتساب = wa.me ، إيميل = mailto ، لينك = رابط مباشر ، Reddit = لينك البوست. من غير routes بيتعمل زر واحد من cta وhref.
 // حقول اختيارية بتتحكم في العروض: gov = cairo | giza | alex | gharbia | dakahlia | sinai | remote (المحافظة أو remote)، level: "fresh" بس لو الإعلان نفسه بيقول بدون خبرة / مبتدئين / حديثي التخرج.
-window.WZ_UPDATED = "الثلاثاء 15 ديسمبر 2026";
+window.WZ_UPDATED = "الأربعاء 16 ديسمبر 2026";
 window.WZ_JOBS = [
   { gov: "portsaid", title: "كيميائي وخدمة عملاء — معامل ميترا للتحاليل الطبية", company: "معامل ميترا للتحاليل الطبية، بور فؤاد، بورسعيد", field: "healthcare", fieldLabel: "رعاية صحية",
     city: "Port Said", source: ["نشرة وزارة العمل (العدد 37 — 25 نوفمبر 2026) — تغطية بوابة الوفد", "https://www.alwafd.news/6011679"],
@@ -301,3 +301,17 @@ window.WZ_JOBS = [
     routes: [["كلمهم على واتساب","https://wa.me/201028840059"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23702"]] }
 
 ];
+
+// ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
+(function(){
+  try{
+    var WD=["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+    var MD=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
+    var max=null;
+    (window.WZ_JOBS||[]).forEach(function(j){ if(j.postedAt && (!max || j.postedAt>max)) max=j.postedAt; });
+    if(max){
+      var d=new Date(max+"T12:00:00");
+      if(!isNaN(d.getTime())) window.WZ_UPDATED = WD[d.getDay()]+" "+d.getDate()+" "+MD[d.getMonth()]+" "+d.getFullYear();
+    }
+  }catch(e){}
+})();
