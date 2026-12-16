@@ -4,20 +4,6 @@
 // حقول اختيارية بتتحكم في العروض: gov = cairo | giza | alex | gharbia | dakahlia | sinai | remote (المحافظة أو remote)، level: "fresh" بس لو الإعلان نفسه بيقول بدون خبرة / مبتدئين / حديثي التخرج.
 window.WZ_UPDATED = "الثلاثاء 15 ديسمبر 2026";
 window.WZ_JOBS = [
-  { gov: "cairo", title: "محاسب مخزن ومحاسب خزينة (Inventory & Treasury Accountant)", company: "KAYAN للاستيراد والتصدير", field: "accounting", fieldLabel: "محاسبة",
-    city: "Cairo", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7114"],
-    facts: [["المكان","العبور، مقابل جولف سيتي مول (محافظة القليوبية)"], ["الراتب (حسب الإعلان)","12,000 جنيه"], ["المطلوب","خبرة 3 سنين على الأقل في نفس الوظيفة، وخبرة في شركات الاستيراد والتصدير أو المواد الغذائية أو التجارية، وإجادة Excel وأنظمة ERP، والسن من 26 لـ 30 سنة، ومن سكان القاهرة أو الجيزة فقط"], ["الشغل","من 10 صباحًا لـ 8 مساءً، 6 أيام عمل والجمعة إجازة"], ["طريقة التقديم","ابعت CV على واتساب 01091661283 واكتب اسم الوظيفة في الرسالة"]],
-    postedAt: "2026-12-04", expires: "2026-12-18",
-    posted: "نزلت يوم الجمعة 4 ديسمبر 2026 على قناة Telegram عامة",
-    cta: "كلمهم على واتساب", href: "https://wa.me/201091661283",
-    routes: [["كلمهم على واتساب","https://wa.me/201091661283"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7114"]] },
-  { gov: "cairo", title: "Chief Accountant (مدير حسابات)", company: "KAYAN للاستيراد والتصدير", field: "accounting", fieldLabel: "محاسبة",
-    city: "Cairo", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7116"],
-    facts: [["المكان","مصر الجديدة، مساكن شيراتون، بجوار صن سيتي"], ["الراتب (حسب الإعلان)","25,000 جنيه"], ["المطلوب","خبرة 6 سنين على الأقل في الحسابات منها 3 سنين في منصب إداري، وخبرة في شركات الاستيراد والتصدير أو المواد الغذائية، وإجادة Excel وأنظمة ERP، والسن من 37 لـ 42 سنة"], ["الشغل","من 10 صباحًا لـ 7 مساءً، 6 أيام عمل والجمعة إجازة، مع تأمين طبي واجتماعي"], ["طريقة التقديم","ابعت CV على واتساب 01091661283 واكتب اسم الوظيفة (Chief Accountant) في الرسالة"]],
-    postedAt: "2026-12-04", expires: "2026-12-18",
-    posted: "نزلت يوم الجمعة 4 ديسمبر 2026 على قناة Telegram عامة",
-    cta: "كلمهم على واتساب", href: "https://wa.me/201091661283",
-    routes: [["كلمهم على واتساب","https://wa.me/201091661283"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7116"]] },
   { gov: "portsaid", title: "كيميائي وخدمة عملاء — معامل ميترا للتحاليل الطبية", company: "معامل ميترا للتحاليل الطبية، بور فؤاد، بورسعيد", field: "healthcare", fieldLabel: "رعاية صحية",
     city: "Port Said", source: ["نشرة وزارة العمل (العدد 37 — 25 نوفمبر 2026) — تغطية بوابة الوفد", "https://www.alwafd.news/6011679"],
     facts: [["المكان","بور فؤاد، بورسعيد"], ["الوظائف","كيميائي (وظيفة واحدة) وخدمة عملاء (وظيفة واحدة)"], ["المطلوب","مؤهل عالي مناسب للوظيفة"], ["الراتب (حسب الإعلان)","الحد الأدنى للأجور، وزيادة حسب الخبرة والكفاءة"], ["طريقة التقديم","اتصل بالمعامل على 01090012765، أو قدّم عن طريق مكتب العمل"]],
@@ -291,6 +277,20 @@ window.WZ_JOBS = [
     postedAt: "2026-12-15", expires: "2026-12-29",
     posted: "نزلت يوم الثلاثاء 15 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201026664534",
-    routes: [["كلمهم على واتساب","https://wa.me/201026664534"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7188"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201026664534"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7188"]] },
+  { gov: "cairo", title: "Quality Supervisor — زادنا للتمور والصناعات الغذائية", company: "زادنا للتمور والصناعات الغذائية والتجارية، القاهرة الجديدة", field: "factory", fieldLabel: "مصانع وإنتاج",
+    city: "New Cairo", source: ["Telegram: وظائف مصر (jobsmasr)", "https://t.me/jobsmasr/11126"],
+    facts: [["المكان","القاهرة الجديدة"], ["الشروط","خبرة عملية في الصناعات الغذائية، وخبرة سابقة في جودة وتصنيع التمور والقهوة (شرط أساسي)، وإلمام بمعايير الجودة وسلامة الغذاء"], ["الشغل","متابعة عمليات الإنتاج وضمان تطبيق معايير الجودة، وقيادة فريق ومتابعته وحل المشكلات"], ["واتساب","01040269801 — ابعت السيرة الذاتية على واتساب"], ["English","Quality Supervisor at Zadna for dates, food industries and trading, New Cairo. Practical experience in food industries and prior quality and manufacturing experience with dates and coffee (mandatory), knowledge of quality and food safety standards, ability to monitor production and lead a team. Send your CV on WhatsApp to 01040269801."]],
+    postedAt: "2026-12-16", expires: "2026-12-30",
+    posted: "نزلت يوم الأربعاء 16 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201040269801",
+    routes: [["كلمهم على واتساب","https://wa.me/201040269801"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11126"]] },
+  { gov: "cairo", title: "Sales Consultant — Creative Mark", company: "Creative Mark (عقارات)، عمارات العبور، مدينة نصر، القاهرة", field: "sales", fieldLabel: "مبيعات",
+    city: "Nasr City", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21210"],
+    facts: [["المكان","24G، عمارات العبور، شارع صلاح سالم، مدينة نصر"], ["البدء","الأسبوع الجاي"], ["الشروط","خبرة في العقارات إلزامية (Real estate experience is a MUST)"], ["الشغل","مبيعات خارجية (Outbound sales) لعملاء مصر والخليج"], ["واتساب","01205963713 — ابعت السيرة الذاتية. التوظيف عن طريق Sourcia"], ["English","Sales Consultant at Creative Mark, 24G Obour Buildings, Salah Salem St, Nasr City, starting next week. Real estate experience is a MUST. Outbound sales for Egypt and GCC clients. Send your CV to 01205963713. Recruitment by Sourcia."]],
+    postedAt: "2026-12-16", expires: "2026-12-30",
+    posted: "نزلت يوم الأربعاء 16 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201205963713",
+    routes: [["كلمهم على واتساب","https://wa.me/201205963713"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21210"]] }
 
 ];
