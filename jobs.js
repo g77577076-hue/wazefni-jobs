@@ -180,13 +180,6 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الأحد 13 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201033304636",
     routes: [["كلمهم على واتساب","https://wa.me/201033304636"], ["اللوكيشن على الخريطة","https://share.google/TTaJwzCxnfP3TGPJz"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7179"]] },
-  { gov: "giza", title: "Quality Specialist (سلامة غذائية)", company: "Te Oro Logistics، المنطقة الصناعية، 6 أكتوبر", field: "factory", fieldLabel: "جودة وإنتاج",
-    city: "6 October", source: ["Wuzzuf", "https://wuzzuf.net/jobs/p/zkqo5wx829t6-quality-specialist-te-oro-logistics-giza-egypt"],
-    facts: [["المكان","المنطقة الصناعية، 6 أكتوبر، الجيزة (شغل من الموقع)"], ["الراتب","مش مذكور في الإعلان"], ["المطلوب","خبرة سنة على الأقل (والإعلان كاتب في خانة الخبرة من 3 لـ 7 سنين)، ومعرفة بسلامة الغذاء وExcel"], ["الشغل","متابعة تطبيق SOP وسلامة الغذاء في المخازن، وقياس الحرارة والرطوبة، وفحص البضاعة الداخلة والخارجة، ودعم التدقيق الداخلي وتقارير الجودة"], ["التقديم","من صفحة الوظيفة على Wuzzuf واضغط Apply For Job"]],
-    postedAt: "2026-12-14", expires: "2026-12-28",
-    posted: "نزلت على Wuzzuf يوم الاثنين 14 ديسمبر 2026",
-    cta: "قدّم على Wuzzuf", href: "https://wuzzuf.net/jobs/p/zkqo5wx829t6-quality-specialist-te-oro-logistics-giza-egypt",
-    routes: [["قدّم على Wuzzuf","https://wuzzuf.net/jobs/p/zkqo5wx829t6-quality-specialist-te-oro-logistics-giza-egypt"]] },
   { gov: "qalyubia", title: "مدير مخازن وأمين مخازن (Warehouse Manager / Store Keeper)", company: "شركة استيراد وتوزيع خامات الحلويات والمكسرات، العبور — بوابة الجمرك", field: "factory", fieldLabel: "مخازن ولوجستيات",
     city: "Obour", source: ["Telegram: وظائف مصر (jobsmasr)", "https://t.me/jobsmasr/11112"],
     facts: [["المكان","العبور، بوابة الجمرك (سكان القاهرة والجيزة، مفيش سكن)"], ["الوظائف","مدير مخازن: 20,000–22,000 جنيه، خبرة 7 سنين، السن 35–45. أمين مخازن: 12,000 جنيه + بونص شهري، خبرة 4 سنين، السن 30–35"], ["المطلوب","مؤهل عالي، وإجادة Excel وERP، وخبرة بمخازن المواد الغذائية أو الهايبر ماركت أو مصانع FMCG"], ["المميزات","تأمين طبي واجتماعي، مقابل للعمل الإضافي، إجازات رسمية وسنوية، زيادات وترقيات سنوية"], ["المواعيد","9 ساعات عمل + ساعة راحة، والجمعة إجازة"], ["واتساب","01118877201 (ابعت الـCV واكتب المسمى الوظيفي)"], ["English","Warehouse Manager (EGP 20,000–22,000, 7+ years) and Store Keeper (EGP 12,000 + monthly bonus, 4+ years) at a food raw materials and nuts import/distribution company in Obour, Qalyubia. Requirements: bachelor degree, Excel and ERP, FMCG or hypermarket warehouse experience. Benefits: medical and social insurance, paid overtime, annual leave, yearly increases. Apply on WhatsApp 01118877201."]],
@@ -291,6 +284,13 @@ window.WZ_JOBS = [
     postedAt: "2026-12-16", expires: "2026-12-30",
     posted: "نزلت يوم الأربعاء 16 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201110184287",
-    routes: [["كلمهم على واتساب","https://wa.me/201110184287"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11129"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201110184287"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11129"]] },
+  { gov: "cairo", level: "fresh", title: "Junior Data Analyst — PDC", company: "PDC، المعادي، القاهرة", field: "admin", fieldLabel: "تحليل بيانات وإدارة",
+    city: "Maadi", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21215"],
+    facts: [["المكان","المعادي، القاهرة"], ["الشروط","بكالوريوس في تخصص مناسب، والخريجين الجداد مرحب بهم، ومعرفة جيدة بـ Excel وفهم أساسي لتحليل البيانات والتقارير"], ["المهام","تجميع وتنظيم وتحليل البيانات، إعداد تقارير دورية، واستخراج الأنماط والاتجاهات ودعم الإدارة بالرؤى"], ["واتساب","01102001986 — أو ابعت السيرة الذاتية على mahitab.magdy@pdc-eg.com"], ["English","Junior Data Analyst at PDC, Maadi, Cairo. Bachelor's degree in a relevant field, fresh graduates welcome, good Microsoft Excel, basic understanding of data analysis and reporting. Collecting, organizing and analyzing data, preparing periodic reports and supporting management with insights. Send your CV to mahitab.magdy@pdc-eg.com or WhatsApp 01102001986."]],
+    postedAt: "2026-12-16", expires: "2026-12-30",
+    posted: "نزلت يوم الأربعاء 16 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201102001986",
+    routes: [["كلمهم على واتساب","https://wa.me/201102001986"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21215"]] }
 
 ];
