@@ -323,6 +323,14 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الخميس 17 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201028609536",
     routes: [["كلمهم على واتساب","https://wa.me/201028609536"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21229"]] }
+,
+  { gov: "remote", title: "Sales Specialist (شغل من البيت) — Guide Marketing Agency", company: "Guide Marketing Agency (GUIDE)، شغل من البيت", field: "sales", fieldLabel: "مبيعات",
+    city: "Remote", source: ["Telegram: ELHR — الفرفوش رزق", "https://t.me/ELHR_ElFarfosh_Rizk/7204"],
+    facts: [["المكان","شغل من البيت (Remote)"], ["المهام","البحث عن عملاء جدد والتواصل معهم، عرض خدمات الشركة التسويقية، التفاوض وإتمام التعاقدات، وبناء علاقات مستدامة مع العملاء"], ["المتطلبات","مهارات تواصل وإقناع وتفاوض قوية، ويُفضّل خبرة في المبيعات أو تطوير الأعمال، ومعرفة أساسية بالخدمات التسويقية ميزة إضافية"], ["الراتب","مش مذكور في الإعلان"], ["واتساب","01016431377 — ابعت السيرة الذاتية على واتساب"], ["English","Sales Specialist at Guide Marketing Agency (GUIDE), working from home. Finding and contacting new clients, presenting the agency's marketing services, negotiating and closing contracts, and building lasting client relationships. Strong communication, persuasion and negotiation skills; sales or business development experience preferred; basic knowledge of marketing services is a plus. Salary not stated in the ad. Send your CV on WhatsApp to 01016431377."]],
+    postedAt: "2026-12-17", expires: "2026-12-31",
+    posted: "نزلت يوم الخميس 17 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201016431377",
+    routes: [["كلمهم على واتساب","https://wa.me/201016431377"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7204"]] }
 
 ];
 
