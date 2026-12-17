@@ -315,6 +315,14 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الخميس 17 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201223910536",
     routes: [["كلمهم على واتساب","https://wa.me/201223910536"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11136"]] }
+,
+  { gov: "dakahlia", title: "مبيعات وماركتنج — Three Pillars (المنصورة)", company: "Three Pillars، المنصورة، الدقهلية", field: "sales", fieldLabel: "مبيعات وماركتنج",
+    city: "Mansoura", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21229"],
+    facts: [["المكان","المنصورة، الدقهلية (شغل من الموقع)"], ["الوظائف","Senior Sales، Senior Sales لمتحدثي السعودي، Senior Tele-Sales، Senior Media Buyer، Senior Social Media Specialist، Mid-Level Graphic Designer"], ["الشغل","5 أيام عمل في الأسبوع + يومين إجازة، دوام كامل"], ["واتساب","01028609536 — أو ابعت السيرة الذاتية على hr.threepillars1@gmail.com"], ["English","Three Pillars in Mansoura, Dakahlia is hiring senior sales, senior tele-sales, senior media buyer, senior social media specialist and mid-level graphic designer roles. On-site full-time, 5 working days a week with 2 days off. Send your CV to hr.threepillars1@gmail.com or WhatsApp 01028609536."]],
+    postedAt: "2026-12-17", expires: "2026-12-31",
+    posted: "نزلت يوم الخميس 17 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201028609536",
+    routes: [["كلمهم على واتساب","https://wa.me/201028609536"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21229"]] }
 
 ];
 
