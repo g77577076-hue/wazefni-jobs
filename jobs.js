@@ -299,6 +299,14 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الأربعاء 16 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201028840059",
     routes: [["كلمهم على واتساب","https://wa.me/201028840059"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23702"]] }
+,
+  { gov: "giza", title: "Telesales Representative — شركة Diamond", company: "شركة Diamond، ميدان الرماية، الهرم، الجيزة", field: "sales", fieldLabel: "مبيعات",
+    city: "Haram", source: ["Telegram: ELHR — الفرفوش رزق", "https://t.me/ELHR_ElFarfosh_Rizk/7200"],
+    facts: [["المكان","ميدان الرماية – الهرم – الجيزة"], ["الراتب (حسب الإعلان)","من 7,000 لـ 8,000 جنيه حسب الخبرة + حوافز وعمولات 2.5% مرتبطة بالتارجت"], ["المواعيد","من 9 ص لـ 5 م، والجمعة إجازة"], ["الشروط","للإناث فقط، خريجات مؤهل عالي، ومهارات تواصل وإقناع"], ["واتساب","01116888650 — ابعت السيرة الذاتية على واتساب واكتب المسمى الوظيفي في الرسالة"], ["English","Telesales representative (female applicants only) at Diamond, Remaya Square, Haram, Giza. Salary 7,000 to 8,000 EGP depending on experience plus incentives and 2.5% target-based commission. 9am to 5pm, Friday off. University graduates with strong communication and persuasion skills. Send your CV on WhatsApp to 01116888650 with the job title in the message."]],
+    postedAt: "2026-12-17", expires: "2026-12-31",
+    posted: "نزلت يوم الخميس 17 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201116888650",
+    routes: [["كلمهم على واتساب","https://wa.me/201116888650"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7200"]] }
 
 ];
 
