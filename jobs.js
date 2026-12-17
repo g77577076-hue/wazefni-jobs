@@ -307,6 +307,14 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الخميس 17 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201116888650",
     routes: [["كلمهم على واتساب","https://wa.me/201116888650"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7200"]] }
+,
+  { gov: "cairo", title: "مشرف تشطيبات — Turn Key للتشطيبات والأثاث", company: "Turn Key للتشطيبات والأثاث، كوبري القبة، القاهرة", field: "engineering", fieldLabel: "هندسة وتشطيبات",
+    city: "Cairo", source: ["Telegram: وظائف مصر (jobsmasr)", "https://t.me/jobsmasr/11136"],
+    facts: [["المكان","مقر الشركة: كوبري القبة – القاهرة، ومواقع العمل في كل أنحاء القاهرة"], ["الخبرة","3 سنين على الأقل في مجال التشطيبات"], ["المهام","متابعة والإشراف على أعمال التشطيب في المواقع، والالتزام وإدارة العمل"], ["واتساب","01223910536 — ابعت السيرة الذاتية على واتساب"], ["English","Finishing supervisor at Turn Key for finishing and furniture, company office in Kobri El Qobba, Cairo, with sites across Cairo. At least 3 years of finishing experience, supervising finishing works on site, committed and able to manage the work. Send your CV on WhatsApp to 01223910536."]],
+    postedAt: "2026-12-17", expires: "2026-12-31",
+    posted: "نزلت يوم الخميس 17 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201223910536",
+    routes: [["كلمهم على واتساب","https://wa.me/201223910536"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11136"]] }
 
 ];
 
