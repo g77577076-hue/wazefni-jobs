@@ -316,8 +316,22 @@ window.WZ_JOBS = [
     postedAt: "2026-12-17", expires: "2026-12-31",
     posted: "نزلت يوم الخميس 17 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201016431377",
-    routes: [["كلمهم على واتساب","https://wa.me/201016431377"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7204"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201016431377"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7204"]] },
 
+  { gov: "cairo", title: "موظف فرع ومدير فرع — BIM ماركت (زهراء مدينة نصر)", company: "سلسلة BIM ماركت، زهراء مدينة نصر، القاهرة", field: "sales", fieldLabel: "مبيعات وإدارة فروع",
+    city: "Cairo", source: ["Telegram: وظايف مصر (jobsforegyptian)", "https://t.me/jobsforegyptian/23705"],
+    facts: [["المكان","زهراء مدينة نصر، القاهرة — والتوظيف لكل فروع السلسلة"], ["الوظائف","موظف فرع (ذكور وإناث)، مساعد مسؤول فرع (بخبرة)، مدير فرع (بخبرة)"], ["الشروط","مؤهل عالي أو فوق متوسط أو متوسط، غير متاح للطلبة، تفرغ للعمل، موقف محدد من التجنيد، والسن لحد 32 سنة"], ["المميزات","تأمينات اجتماعية وطبية، مرتبات مجزية، حوافز على المبيعات، ترقيات سريعة، وشيفت ثابت"], ["الانترفيو","الاثنين 21 ديسمبر والثلاثاء 22 ديسمبر 2026، من 3 العصر — سوبر ماركت BIM، 23 شارع مهدي عرفه، الحي العاشر، أمام مسجد نور الاسلام وأمام موقف الحى العاشر"], ["واتساب","01033704027 أو 01096938853 — للاستفسار عن العنوان أو إرسال السيرة الذاتية"], ["English","Branch staff, assistant branch manager and branch manager jobs at BIM Market chain, Zahraa Nasr City, Cairo. High school, above-average or university graduates; not open to students; full-time availability; military status must be settled; maximum age 32. Social and medical insurance, competitive pay, sales incentives, fast promotion and a fixed shift. Interviews on Monday 21 and Tuesday 22 December 2026 from 3 PM at the BIM supermarket, 23 Mahdi Arafa St., 10th district, Nasr City, Cairo. Send your CV or ask for directions on WhatsApp 01033704027 or 01096938853."]],
+    postedAt: "2026-12-12", expires: "2026-12-26",
+    posted: "نزلت يوم السبت 12 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201033704027",
+    routes: [["كلمهم على واتساب","https://wa.me/201033704027"], ["واتساب تاني","https://wa.me/201096938853"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23705"]] },
+  { gov: "cairo", title: "3 مسؤولي سلامة وصحة مهنية (HSE Officers) — شركة نورث بوينت", company: "شركة نورث بوينت (North Point)، القاهرة", field: "engineering", fieldLabel: "هندسة وسلامة مهنية",
+    city: "Cairo", source: ["Telegram: وظايف مصر (jobsmasr)", "https://t.me/jobsmasr/11143"],
+    facts: [["المكان","مواقع الشركة داخل محافظة القاهرة"], ["المطلوب","خبرة من سنة لـ 3 سنين كمسؤول HSE، شهادة OSHA General Industry، شهادة OSHA Construction Industry، إسعافات أولية من الهلال الأحمر المصري، وشهادة مكافحة حريق من الحماية المدنية، وموقف محدد من التجنيد"], ["المهام","تقييم المخاطر في مواقع العمل واقتراح الحلول، فحص المعدات والمواد، متابعة تركيب وفك السقالات، إعداد تقييمات المخاطر، وتنفيذ تدريبات ميدانية وتوعية لفرق العمل"], ["يفضّل","معرفة بنظام تصاريح العمل (Permit to Work) وإعداد التقارير اليومية وتقارير الفحص"], ["الراتب","مش مذكور في الإعلان"], ["واتساب","01023004675 — أو إيميل vivianebesher@gmail.com"], ["English","Three HSE Officer positions at North Point company, working on the company's project sites inside Cairo governorate. 1-3 years of HSE experience required, plus OSHA General Industry, OSHA Construction Industry, Egyptian Red Crescent first aid and Civil Protection fire-fighting certificates, and settled military status. Duties include site risk assessment, equipment and material inspection, scaffolding installation and removal follow-up, risk assessments and field training for work teams. Permit to Work knowledge and daily reporting preferred. Salary not stated. Apply on WhatsApp 01023004675 or by email to vivianebesher@gmail.com."]],
+    postedAt: "2026-12-15", expires: "2026-12-29",
+    posted: "نزلت يوم الثلاثاء 15 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201023004675",
+    routes: [["كلمهم على واتساب","https://wa.me/201023004675"], ["ابعت إيميل","mailto:vivianebesher@gmail.com"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11143"]] },
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
