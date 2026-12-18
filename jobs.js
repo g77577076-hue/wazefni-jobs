@@ -339,6 +339,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الجمعة 18 ديسمبر 2026 على قناة Telegram عامة",
     cta: "احجز مقابلة", href: "https://forms.gle/4tFUES3qRRzfvs9X9",
     routes: [["احجز مقابلة","https://forms.gle/4tFUES3qRRzfvs9X9"], ["كلمهم على واتساب","https://wa.me/201276155550"], ["اللوكيشن على الخريطة","https://maps.app.goo.gl/DobD5q9NdjBuh7BeA?g_st=ic"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11145"]] },
+  { gov: "qalyubia", title: "Social Media Specialist و Media Buyer — شركة المقصود للمولدات الكهربائية", company: "شركة المقصود للمولدات الكهربائية، العبور، المنطقة الصناعية", field: "sales", fieldLabel: "مبيعات وماركتنج",
+    city: "Obour", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7208"],
+    facts: [["المكان","العبور، المنطقة الصناعية — الحضور من مقر العمل"], ["الوظائف","Social Media Specialist: إدارة صفحات التواصل وخطة محتوى شهرية، كتابة ونشر المحتوى والتفاعل مع الجمهور، وتصوير Reels وStories بمقر الشركة ومواقع العمل. Media Buyer: إدارة الحملات الممولة على فيسبوك وإنستجرام، تحليل النتائج وتحسين كفاءة الإنفاق، وتقارير أداء دورية"], ["المطلوب","خبرة سابقة في التخصص المطلوب، إبداع وقدرة على العمل ضمن فريق، انتظام في الحضور بمقر العمل، ويُفضل وجود نماذج أعمال سابقة (Portfolio)"], ["الراتب","مش مذكور في الإعلان"], ["واتساب","01142504289 — ابعت الـ CV ونماذج الأعمال واكتب المسمى الوظيفي"], ["English","Digital marketing jobs at Al-Maqsoud Electric Generators company, Obour industrial zone. Social Media Specialist: managing social pages and monthly content plans, writing and publishing content, engaging with the audience, and shooting Reels and Stories at the company office and work sites. Media Buyer: running paid campaigns on Facebook and Instagram, analysing results and improving ad spend efficiency, and preparing periodic performance reports. Previous experience in the specialism required, teamwork and creativity, regular attendance on site, and a portfolio preferred. Salary not stated. Send your CV and work samples with the job title on WhatsApp to 01142504289."]],
+    postedAt: "2026-12-18", expires: "2027-01-01",
+    posted: "نزلت يوم الجمعة 18 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201142504289",
+    routes: [["كلمهم على واتساب","https://wa.me/201142504289"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7208"]] },
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
