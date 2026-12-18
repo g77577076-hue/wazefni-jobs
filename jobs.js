@@ -332,6 +332,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الثلاثاء 15 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201023004675",
     routes: [["كلمهم على واتساب","https://wa.me/201023004675"], ["ابعت إيميل","mailto:vivianebesher@gmail.com"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11143"]] },
+  { gov: "cairo", level: "fresh", title: "Account Manager — مصنع Glass Valley (يوم توظيف مفتوح)", company: "مصنع Glass Valley، التجمع الخامس، القاهرة", field: "sales", fieldLabel: "مبيعات",
+    city: "Cairo", source: ["Telegram: وظايف مصر (jobsmasr)", "https://t.me/jobsmasr/11145"],
+    facts: [["المكان","التجمع الخامس، فيلا 46، امتداد غرب الجولف، خلف توكيل مرسيدس"], ["الراتب (حسب الإعلان)","10,000 جنيه ثابت شهريًا + عمولات + بدل انتقال وبنزين"], ["المطلوب","شباب فقط من 19 لـ 30 سنة، سكان القاهرة والجيزة، مؤهل عالي أو متوسط أو فوق متوسط، ولا يشترط خبرة سابقة"], ["يوم التوظيف","السبت 19 ديسمبر، من 2 لـ 4 العصر — مقابلات في نفس اليوم"], ["التقديم","احجز المقابلة من الفورم، وللاستفسار 01276155550"], ["English","Account Manager at Glass Valley factory, Fifth Settlement, Cairo. Open hiring day on Saturday 19 December from 2 to 4 PM. Fixed salary of 10,000 EGP per month plus commissions and a transport and fuel allowance. Men only, aged 19 to 30, residents of Cairo or Giza, high school, above-average or university graduates, no previous experience required. Book your interview through the application form, or call 01276155550 for inquiries."]],
+    postedAt: "2026-12-18", expires: "2026-12-31",
+    posted: "نزلت يوم الجمعة 18 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "احجز مقابلة", href: "https://forms.gle/4tFUES3qRRzfvs9X9",
+    routes: [["احجز مقابلة","https://forms.gle/4tFUES3qRRzfvs9X9"], ["كلمهم على واتساب","https://wa.me/201276155550"], ["اللوكيشن على الخريطة","https://maps.app.goo.gl/DobD5q9NdjBuh7BeA?g_st=ic"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11145"]] },
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
