@@ -346,6 +346,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم السبت 19 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201207778404",
     routes: [["كلمهم على واتساب","https://wa.me/201207778404"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11151"]] },
+  { gov: "remote", title: "معلمات قرآن كريم للأطفال (أونلاين) — أكاديمية تلاوة", company: "أكاديمية تلاوة، شغل أونلاين", field: "admin", fieldLabel: "تعليم وتدريس",
+    city: "Remote", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21258"],
+    facts: [["المكان","شغل أونلاين بالكامل (Remote) — الحلقة بكاميرا مفتوحة"], ["الوظيفة","معلمة قرآن كريم للأطفال والمراهقين من 6 لـ 15 سنة — للمعلمات فقط"], ["الشروط","إجازة في القرآن الكريم، إتقان أحكام التجويد نظريًا وعمليًا، خبرة في التعامل مع الأطفال، لابتوب وإنترنت مستقر (شرط أساسي)، ومعرفة بالقاعدة النورانية ومنهج نور البيان ميزة"], ["الراتب","يبدأ من 80 جنيه للساعة، والمواعيد لحد 8 مساءً"], ["التقديم","واتساب فقط: تسجيل حصة فعلية أو تجريبية مع طالب، تسجيل صوتي لتلاوة أول وجه من سورة مريم، وPDF فيه شهادة المؤهل وشهادة الإجازة وأي شهادات تدريبية"], ["English","Online Quran teacher for children and teenagers aged 6 to 15 at Tilawa Academy, fully remote and for female teachers only. Starting at 80 EGP per hour, sessions until 8 PM. Requires an ijaza in the Quran, theoretical and practical mastery of tajweed, experience with children, a laptop and stable internet, and knowledge of Al-Qaida Al-Nourania and Noor Al-Bayan is a plus. Apply on WhatsApp 01025746189 with a recorded real or trial lesson, a voice recording reciting the first page of Surah Maryam, and a PDF with your degree, ijaza and training certificates."]],
+    postedAt: "2026-12-19", expires: "2027-01-02",
+    posted: "نزلت يوم السبت 19 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201025746189",
+    routes: [["كلمهم على واتساب","https://wa.me/201025746189"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21258"]] },
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
