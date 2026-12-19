@@ -325,6 +325,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم السبت 19 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201150744073",
     routes: [["كلمهم على واتساب","https://wa.me/201150744073"], ["واتساب تاني","https://wa.me/201144314900"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7210"]] },
+  { gov: "cairo", title: "كول سنتر أكونت عربي (Chat & Calls) — Raya CX", company: "Raya CX، برج التطبيقيين، العباسية، القاهرة", field: "sales", fieldLabel: "خدمة عملاء ومبيعات",
+    city: "Cairo", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7212"],
+    facts: [["المكان","العباسية، برج التطبيقيين، الدور 12 — شركة راية، اسأل على HR صباح خليل"], ["الراتب (حسب الإعلان)","9,000 جنيه"], ["المطلوب","ولاد خريجين مؤهل عالي فقط، والأكونت عربي chat & calls"], ["الشغل","شيفتات متغيرة ويومين إجازة، وتأمين طبي واجتماعي إجباري"], ["الانترفيو","الأحد 20 ديسمبر الساعة 12 — وانترفيو السبت 19 ديسمبر كان من 1 لـ 3 العصر"], ["واتساب","01097418409"], ["English","Arabic account call center agent (chat and calls) at Raya CX, Abbasia, Cairo. 9,000 EGP salary, rotating shifts with two days off, mandatory medical and social insurance. Male university graduates only. Interviews on Sunday 20 December at 12 PM at Raya, 12th floor, Al-Tatbikien tower, Abbasia, and ask for HR Sabah Khalil. WhatsApp 01097418409."]],
+    postedAt: "2026-12-19", expires: "2027-01-02",
+    posted: "نزلت يوم السبت 19 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201097418409",
+    routes: [["كلمهم على واتساب","https://wa.me/201097418409"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7212"]] },
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
