@@ -353,6 +353,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم السبت 19 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201025746189",
     routes: [["كلمهم على واتساب","https://wa.me/201025746189"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21258"]] },
+  { gov: "giza", level: "fresh", title: "Junior Content & Marketing Assistant — شركة ME", company: "شركة ME، المهندسين، الجيزة", field: "sales", fieldLabel: "مبيعات وماركتنج",
+    city: "Giza", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21260"],
+    facts: [["المكان","من مقر الشركة في المهندسين، الجيزة (On-site)"], ["الوظيفة","Junior Content & Marketing Assistant — بنت تنضم لفريق الماركتنج"], ["المهام","مونتاج الفيديوهات بـ CapCut حتى لو مستوى بسيط، أساسيات الماركتنج، مساعدة في كتابة الكونتنت والسكريبتات، أفكار جديدة لمحتوى السوشيال، والمشاركة والظهور أمام الكاميرا"], ["المطلوب","مش شرط تكون محترفة أو عندها خبرة كبيرة، تكون كريتيف وعندها استعداد للتعلم، مرتاحة في الظهور أمام الكاميرا، وملتزمة بمواعيد الشغل"], ["الراتب","مش مذكور في الإعلان"], ["واتساب","01031873747 — ابعتيلهم بياناتك وأي شغل سابق"], ["English","Junior Content and Marketing Assistant at ME company, working on site from the office in Mohandessin, Giza. Editing videos with CapCut even at a basic level, marketing basics, helping write content and scripts, contributing social media ideas, and appearing on camera in company videos. No need to be a professional or highly experienced; being creative, willing to learn, comfortable on camera and reliable with working hours is what matters. Salary not stated. Send your details and previous work on WhatsApp 01031873747."]],
+    postedAt: "2026-12-19", expires: "2027-01-02",
+    posted: "نزلت يوم السبت 19 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201031873747",
+    routes: [["كلمهم على واتساب","https://wa.me/201031873747"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21260"]] },
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
