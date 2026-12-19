@@ -332,6 +332,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم السبت 19 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201097418409",
     routes: [["كلمهم على واتساب","https://wa.me/201097418409"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7212"]] },
+  { gov: "cairo", title: "مدير حسابات و Media Buyer ومونتير ريلز — Notification Agency", company: "Notification Agency، ألف مسكن، القاهرة", field: "sales", fieldLabel: "مبيعات وماركتنج",
+    city: "Cairo", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21254"],
+    facts: [["المكان","ألف مسكن، القاهرة — دوام كامل"], ["الوظائف","مدير حسابات عملاء (Account Manager)، متخصص إعلانات ممولة (Media Buyer)، مونتير وصانع ريلز (Video Editor & Reels)، ومودريتور وخدمة عملاء (Social Media Moderator)"], ["المطلوب","مش مذكور تفاصيل شروط في الإعلان — التفاصيل في الفورم أو على واتساب"], ["الراتب","مش مذكور في الإعلان"], ["واتساب","01500016250 — أو قدّم من الفورم"], ["English","Openings at Notification Agency, Alif Masken, Cairo, full time: Account Manager, Media Buyer, Video Editor and Reels creator, and Social Media Moderator. Requirements and salary are not stated in the ad. Apply through the application form or ask on WhatsApp 01500016250."]],
+    postedAt: "2026-12-19", expires: "2027-01-02",
+    posted: "نزلت يوم السبت 19 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201500016250",
+    routes: [["كلمهم على واتساب","https://wa.me/201500016250"], ["قدّم من الفورم","https://forms.gle/WCCpM6P7agG4xf4Q8"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21254"]] },
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
