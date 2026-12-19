@@ -339,6 +339,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم السبت 19 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201500016250",
     routes: [["كلمهم على واتساب","https://wa.me/201500016250"], ["قدّم من الفورم","https://forms.gle/WCCpM6P7agG4xf4Q8"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21254"]] },
+  { gov: "cairo", level: "fresh", title: "مهندس جودة أغذية — كشرى التحرير", company: "كشرى التحرير، القاهرة والجيزة", field: "factory", fieldLabel: "جودة وإنتاج",
+    city: "Cairo", source: ["Telegram: وظايف مصر (jobsmasr)", "https://t.me/jobsmasr/11151"],
+    facts: [["المكان","القاهرة أو الجيزة — الإعلان بيفضل سكان القاهرة والجيزة، واسأل على الفرع من الواتساب"], ["الوظيفة","مهندس جودة أغذية"], ["الشروط","بكالوريوس زراعة، حديث التخرج، ذكور فقط، ويفضل من سكان القاهرة والجيزة"], ["المميزات","مرتب أساسي، بدل مواصلات، حافز شهري، تأمين طبي واجتماعي، وجبات يومية، وفرصة للترقي"], ["واتساب","01207778404"], ["English","Food quality engineer at Koshary El Tahrir, Cairo or Giza. Bachelor of Agriculture, fresh graduate, male candidates only, Cairo or Giza residents preferred. Basic salary plus transport allowance, a monthly incentive, medical and social insurance, daily meals and promotion opportunities. The ad does not name the exact branch, so ask on WhatsApp 01207778404."]],
+    postedAt: "2026-12-19", expires: "2027-01-02",
+    posted: "نزلت يوم السبت 19 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201207778404",
+    routes: [["كلمهم على واتساب","https://wa.me/201207778404"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11151"]] },
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
