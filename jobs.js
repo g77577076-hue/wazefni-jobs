@@ -366,6 +366,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الأحد 20 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201144450604",
     routes: [["كلمهم على واتساب","https://wa.me/201144450604"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11159"]] },
+  { gov: "cairo", title: "موظفة استقبال (Receptionist) — شركة WIFI TOTALLY NETWORKING", company: "WIFI TOTALLY NETWORKING، مدينة نصر، القاهرة", field: "admin", fieldLabel: "إداري وسكرتارية",
+    city: "Cairo", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21267"],
+    facts: [["المكان","المقر الرئيسي للشركة، مدينة نصر، القاهرة"], ["المطلوب","أنثى من 27 لـ 35 سنة، بخبرة سابقة في الاستقبال أو Front Office، إجادة Word وExcel والتعامل مع الإيميلات والسوشيال ميديا، وإجادة الإنجليزية، وحسنة المظهر وشخصية لبقة"], ["الراتب","حسب الخبرة والكفاءة"], ["واتساب","01007900570 — ابعت السيرة الذاتية مع صورة شخصية"], ["English","Female receptionist at WIFI TOTALLY NETWORKING head office in Nasr City, Cairo. Age 27 to 35, with previous reception or front office experience, good command of Microsoft Word and Excel, email and social media handling, and English. Well presented with a confident, polite personality. Salary according to experience. Send your CV with a personal photo on WhatsApp 01007900570."]],
+    postedAt: "2026-12-20", expires: "2027-01-03",
+    posted: "نزلت يوم الأحد 20 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201007900570",
+    routes: [["كلمهم على واتساب","https://wa.me/201007900570"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21267"]] },
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
