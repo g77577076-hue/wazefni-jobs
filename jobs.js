@@ -373,6 +373,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الأحد 20 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201007900570",
     routes: [["كلمهم على واتساب","https://wa.me/201007900570"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21267"]] },
+  { gov: "giza", title: "Sales مبيعات أجهزة منزلية — شركة NEW ALFA", company: "NEW ALFA للأجهزة المنزلية، 6 أكتوبر، الجيزة", field: "sales", fieldLabel: "مبيعات",
+    city: "Giza", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7221"],
+    facts: [["المكان","6 أكتوبر، الجيزة"], ["الشغل","من 2 العصر لـ 10 بالليل، 6 أيام في الأسبوع ويوم راحة"], ["الدخل (حسب الإعلان)","يصل إلى 10,000 جنيه شهريًا + تأمينات اجتماعية"], ["الشروط","شباب فقط من 20 لـ 35 سنة، دبلوم فني أو مؤهل أعلى، خبرة سابقة في المبيعات، حسن المظهر واللباقة ومهارات إقناع"], ["واتساب","01025223215 — ابعت الاسم والسن والمؤهل ومكان السكن وسنوات الخبرة"], ["English","Home appliances sales role at NEW ALFA, 6th of October City, Giza. Working from 2 PM to 10 PM, six days a week with one day off. Income up to 10,000 EGP per month plus social insurance. Men aged 20 to 35, technical diploma or higher, with previous sales experience, good presentation and persuasion skills. Send your name, age, qualification, address and years of experience on WhatsApp 01025223215."]],
+    postedAt: "2026-12-20", expires: "2027-01-03",
+    posted: "نزلت يوم الأحد 20 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201025223215",
+    routes: [["كلمهم على واتساب","https://wa.me/201025223215"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7221"]] },
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
