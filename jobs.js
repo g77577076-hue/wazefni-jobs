@@ -352,6 +352,20 @@ window.WZ_JOBS = [
     posted: "نزلت يوم السبت 19 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201031873747",
     routes: [["كلمهم على واتساب","https://wa.me/201031873747"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21260"]] },
+  { gov: "remote", title: "معلمات قرآن كريم وتحسين الخط (أونلاين) — أكاديمية ترتيل", company: "أكاديمية ترتيل، شغل أونلاين", field: "admin", fieldLabel: "تعليم وتدريس",
+    city: "Remote", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21263"],
+    facts: [["المكان","شغل أونلاين بالكامل (Remote) — الحلقة بكاميرا مفتوحة"], ["الوظيفة","معلمة قرآن كريم وتحسين خط — للمعلمات فقط"], ["الشروط","إجازة في القرآن الكريم، إتقان أحكام التجويد نظريًا وعمليًا، خبرة في التعامل مع الأطفال، جهاز مناسب وإنترنت مستقر، تفرغ جزئي من 1 ظهرًا لـ 8 مساءً، والقاعدة النورانية ونور البيان ميزة"], ["الراتب","يبدأ من 60 جنيه للساعة"], ["واتساب","01114377672 — ابعت الشهادات والمستندات المطلوبة"], ["English","Online Quran and handwriting teacher at Tarteel Academy, fully remote and for female teachers only. Starting at 60 EGP per hour, part-time availability from 1 PM to 8 PM, camera on during the lesson. Requires an ijaza in the Quran, tajweed mastery, experience with children, a suitable device and stable internet. Apply on WhatsApp 01114377672."]],
+    postedAt: "2026-12-20", expires: "2027-01-03",
+    posted: "نزلت يوم الأحد 20 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201114377672",
+    routes: [["كلمهم على واتساب","https://wa.me/201114377672"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21263"]] },
+  { gov: "cairo", title: "محاسب — شركة بروفيشنال جروب للخدمات الإدارية واللوجستية", company: "بروفيشنال جروب للخدمات الإدارية واللوجستية، زهراء المعادي، القاهرة", field: "accounting", fieldLabel: "محاسبة ومالية",
+    city: "Cairo", source: ["Telegram: وظايف مصر (jobsmasr)", "https://t.me/jobsmasr/11159"],
+    facts: [["المكان","زهراء المعادي، القاهرة"], ["المطلوب","بكالوريوس تجارة شعبة محاسبة، خبرة من 3 لـ 5 سنين في مجال الحسابات، إجادة Excel والبرامج المحاسبية، وخبرة في القيود اليومية والتسويات البنكية ومراجعة الحسابات"], ["المواعيد","من الأحد للخميس"], ["الراتب","يتحدد بعد المقابلة الشخصية"], ["واتساب","01144450604 — ابعت السيرة الذاتية واكتب المسمى الوظيفي «محاسب»"], ["English","Accountant at Professional Group for administrative and logistics services, Zahraa Maadi, Cairo. Bachelor of Commerce, accounting major, with 3 to 5 years of accounting experience, Excel and accounting software skills, and experience with daily entries, bank reconciliations and account reviews. Sunday to Thursday working days. Salary determined after the interview. Send your CV on WhatsApp 01144450604 with the job title Accountant."]],
+    postedAt: "2026-12-20", expires: "2027-01-03",
+    posted: "نزلت يوم الأحد 20 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201144450604",
+    routes: [["كلمهم على واتساب","https://wa.me/201144450604"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11159"]] },
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
