@@ -380,6 +380,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الأحد 20 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201025223215",
     routes: [["كلمهم على واتساب","https://wa.me/201025223215"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7221"]] },
+  { gov: "gharbia", title: "Media Buyer — Dokkan Agency (طنطا)", company: "Dokkan Agency، طنطا، الغربية", field: "sales", fieldLabel: "مبيعات وماركتنج",
+    city: "Tanta", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21271"],
+    facts: [["المكان","طنطا، الغربية — شغل من المكتب (On-site)"], ["المواعيد","دوام كامل من 11 صباحًا لـ 7 مساءً"], ["المهام","تخطيط وإطلاق وإدارة الحملات الإعلانية الممولة لعلامات التجارة الإلكترونية على Meta وTikTok وGoogle Ads، إدارة ميزانيات الإعلانات وتحسين الإنفاق، ومتابعة نتائج الحملات"], ["الراتب","مش مذكور في الإعلان"], ["واتساب","01520246317 — ابعت السيرة الذاتية"], ["English","Media Buyer at Dokkan Agency, Tanta, Gharbia, full-time on site from 11 AM to 7 PM. Planning, launching and managing paid campaigns for e-commerce brands on Meta, TikTok and Google Ads, managing advertising budgets and optimising spend, and monitoring campaign performance. Salary not stated. Send your CV on WhatsApp 01520246317."]],
+    postedAt: "2026-12-20", expires: "2027-01-03",
+    posted: "نزلت يوم الأحد 20 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201520246317",
+    routes: [["كلمهم على واتساب","https://wa.me/201520246317"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21271"]] },
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
