@@ -505,7 +505,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-21", expires: "2026-12-31",
     posted: "نزلت يوم الاثنين 21 ديسمبر 2026 على قناة Telegram عامة",
     cta: "قدّم من موقع المؤسسة", href: "https://careers.cef-eg.org/#job=pos_da1355dd3b",
-    routes: [["قدّم من موقع المؤسسة","https://careers.cef-eg.org/#job=pos_da1355dd3b"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21268"]] }
+    routes: [["قدّم من موقع المؤسسة","https://careers.cef-eg.org/#job=pos_da1355dd3b"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21268"]] },
+  { gov: "cairo", title: "Graphic Designer", company: "Triple Vision Agency، القاهرة الجديدة", field: "sales", fieldLabel: "تصميم وماركتنج",
+    city: "Cairo", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21284"],
+    facts: [["المكان","القاهرة الجديدة"], ["الشروط","حس إبداعي وأفكار جديدة، ودقة في التفاصيل والألوان، وإجادة Adobe Photoshop وIllustrator، والقدرة على الشغل تحت الديدلاين، وبورتفوليو بأعمال سابقة"], ["الراتب","مش مذكور في الإعلان"], ["واتساب","01070216270 — ابعت البورتفوليو"], ["English","Graphic Designer at Triple Vision Agency, New Cairo. A creative mindset with fresh ideas, a good eye for detail and colour, proficiency in Adobe Photoshop and Illustrator, the ability to work to deadlines, and a portfolio of previous work. Salary not stated. Send your portfolio on WhatsApp 01070216270."]],
+    postedAt: "2026-12-21", expires: "2027-01-04",
+    posted: "نزلت يوم الاثنين 21 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201070216270",
+    routes: [["كلمهم على واتساب","https://wa.me/201070216270"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21284"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
