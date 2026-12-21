@@ -512,7 +512,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-21", expires: "2027-01-04",
     posted: "نزلت يوم الاثنين 21 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201070216270",
-    routes: [["كلمهم على واتساب","https://wa.me/201070216270"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21284"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201070216270"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21284"]] },
+  { gov: "cairo", title: "Personal Assistant لرئيس مجلس الإدارة (إناث)", company: "شركة تيماس مقاولات، التجمع الخامس", field: "admin", fieldLabel: "إداري وسكرتارية",
+    city: "Cairo", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21286"],
+    facts: [["المكان","التجمع الخامس — القاهرة الجديدة"], ["الوظيفة","Personal Assistant لرئيس مجلس الإدارة — للإناث، شغل مباشر مع رئيس المجلس"], ["المتطلبات","مظهر احترافي ولباقة، شخصية ذكية وحسنة التصرف، مهارات تواصل قوية، إجادة تنظيم المواعيد والاجتماعات ومتابعة المهام اليومية، الالتزام والسرية التامة، وإجادة Microsoft Office والإنجليزية"], ["الراتب","مش مذكور في الإعلان"], ["واتساب","01036883065 — ابعت الـ CV"], ["English","Personal Assistant to the Chairman at Temas Contracting, 5th Settlement, New Cairo. Female applicants, working directly with the chairman. Professional appearance and manner, strong communication skills, excellent diary and meeting management, discretion and confidentiality, Microsoft Office and English. Salary not stated. Send your CV on WhatsApp 01036883065."]],
+    postedAt: "2026-12-21", expires: "2027-01-04",
+    posted: "نزلت يوم الاثنين 21 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201036883065",
+    routes: [["كلمهم على واتساب","https://wa.me/201036883065"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21286"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
