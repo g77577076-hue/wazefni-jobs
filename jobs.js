@@ -380,6 +380,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الاثنين 21 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201022208283",
     routes: [["كلمهم على واتساب","https://wa.me/201022208283"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11167"]] },
+  { gov: "cairo", title: "Data Analyst – Sales Analysis", company: "Milano Food Industries، التجمع الثالث، القاهرة الجديدة", field: "admin", fieldLabel: "تحليل بيانات وإدارة",
+    city: "Cairo", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21280"],
+    facts: [["المكان","المنطقة الصناعية الثالثة، التجمع الثالث، القاهرة الجديدة — والإعلان بيقول ساكنين القاهرة فقط"], ["المطلوب","خبرة سابقة كـ Sales Analyst، وإجادة Excel وخصوصًا Pivot Tables وVLOOKUP/XLOOKUP، وإعداد تقارير المبيعات وتحليل الـ KPIs، وخبرة في عمل الـ Dashboards، ودقة واهتمام بالتفاصيل"], ["أفضلية","خبرة سابقة في قطاع الـ FMCG"], ["الراتب","مش مذكور في الإعلان"], ["واتساب","01112443413 أو 01120230023 أو 01112920028 — ابعت الـ CV على أي رقم منهم"], ["English","Data Analyst for Sales Analysis at Milano Food Industries, 3rd Industrial Area, 3rd Settlement, New Cairo. Cairo residents only. Previous experience as a sales analyst is required, with strong Excel skills (Pivot Tables, VLOOKUP and XLOOKUP), preparing sales reports and analysing KPIs, building dashboards, and attention to detail. FMCG experience is preferred. Salary not stated. Send your CV on WhatsApp to 01112443413, 01120230023 or 01112920028."]],
+    postedAt: "2026-12-21", expires: "2027-01-04",
+    posted: "نزلت يوم الاثنين 21 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201112443413",
+    routes: [["واتساب 01112443413","https://wa.me/201112443413"], ["واتساب 01120230023","https://wa.me/201120230023"], ["واتساب 01112920028","https://wa.me/201112920028"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21280"]] },
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
