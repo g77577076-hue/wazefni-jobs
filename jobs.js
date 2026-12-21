@@ -519,7 +519,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-21", expires: "2027-01-04",
     posted: "نزلت يوم الاثنين 21 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201036883065",
-    routes: [["كلمهم على واتساب","https://wa.me/201036883065"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21286"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201036883065"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21286"]] },
+  { gov: "giza", title: "فنيين كهرباء وميكانيكا وإنتاج", company: "الشركة المتحدة للتبغ (United Tobacco Company – UTC)، 6 أكتوبر", field: "factory", fieldLabel: "مصانع وإنتاج",
+    city: "Giza", source: ["Telegram: Jobsmasr", "https://t.me/jobsmasr/11171"],
+    facts: [["المكان","مدينة السادس من أكتوبر — المنطقة الصناعية السادسة"], ["الوظائف","فنيين كهرباء، فني ميكانيكا، وفني إنتاج"], ["الشروط","مؤهل متوسط أو فوق متوسط (ويفضل خريجي المعاهد الفنية الصناعية ودون بوسكو ومبارك كول)، وخبرة في التخصص ويفضل في المصانع وخطوط الإنتاج، وإجادة اكتشاف الأعطال وقراءة الرسومات الفنية، ويفضل إجادة الإنجليزي"], ["نظام العمل","4 أيام عمل (12 ساعة) ويومين إجازة، وبدل مناوبة شهري وحافز إنتاج، وإضافي يومي 4 ساعات لفني الإنتاج"], ["المزايا","تأمين طبي شامل للفرد و3 من أفراد الأسرة، تأمين على الحياة، منح مالية في المناسبات ودخول المدارس، مزايا عينية في رمضان والأعياد، ووجبات وانتقالات"], ["واتساب","01120353004 — ابعت الـ CV وحدد الوظيفة المتقدم إليها"], ["English","United Tobacco Company (UTC) is hiring electrical, mechanical and production technicians for its factory in the 6th of October industrial zone. Intermediate or above-intermediate qualification, preferably industrial technical institutes, with experience in the specialisation and preferably in factories and production lines. Four 12-hour shifts with two days off, shift allowance and production bonus. Medical insurance covering the employee and three family members, life insurance, occasion and school grants, meals and transport. Send your CV on WhatsApp 01120353004 stating the role."]],
+    postedAt: "2026-12-21", expires: "2027-01-04",
+    posted: "نزلت يوم الاثنين 21 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201120353004",
+    routes: [["كلمهم على واتساب","https://wa.me/201120353004"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11171"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
