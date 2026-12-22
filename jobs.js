@@ -521,7 +521,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-22", expires: "2027-01-05",
     posted: "نزلت يوم الثلاثاء 22 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201020049996",
-    routes: [["كلمهم على واتساب","https://wa.me/201020049996"], ["ابعت على الإيميل","mailto:rawan.serri@antal.com"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21290"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201020049996"], ["ابعت على الإيميل","mailto:rawan.serri@antal.com"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21290"]] },
+  { gov: "cairo", title: "Media Buying & Performance Marketing Manager", company: "Lasirena Group للتطوير العقاري، القاهرة", field: "sales", fieldLabel: "ماركتنج وإعلانات رقمية",
+    city: "Cairo", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21294"],
+    facts: [["المكان","القاهرة — مجال التطوير العقاري"], ["الوظيفة","قيادة استراتيجيات الإعلان الرقمي وإدارة ميزانيات كبيرة وجذب leads مؤهلة لمشاريع عقارية متعددة"], ["الشروط","خبرة 5 سنين أو أكثر في Media Buying وPerformance Marketing، وخبرة في قيادة فريق، وخبرة قوية في السوق العقاري المصري، وإجادة Meta Ads وGoogle Ads وTikTok Ads، وتخطيط ميديا وإدارة ميزانيات وتحسين الـ leads، وإجادة GA4 وGTM وMeta Pixel وConversion API، ومهارات تحليل وتقارير"], ["أفضلية","خبرة سابقة مع مطورين عقاريين وخصوصًا المشاريع الساحلية، وخبرة وكالات، ومعرفة CRM"], ["ملاحظة","مطلوب يكون جاهز يعرض حملات سابقة والميزانيات اللي أدارها ونتائج قابلة للقياس"], ["واتساب","01091555116 — أو إيميل alaa.gamal@lasirenagroup.com"], ["English","Lasirena Group, a real estate developer in Cairo, is hiring a Media Buying and Performance Marketing Manager to lead digital advertising strategies, manage large budgets and drive qualified leads across property projects. Five or more years in media buying and performance marketing, team leadership, strong experience in the Egyptian real estate market, hands-on Meta, Google and TikTok Ads, media planning and budget management, and GA4, GTM, Meta Pixel and Conversion API. WhatsApp 01091555116 or email alaa.gamal@lasirenagroup.com."]],
+    postedAt: "2026-12-22", expires: "2027-01-05",
+    posted: "نزلت يوم الثلاثاء 22 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201091555116",
+    routes: [["كلمهم على واتساب","https://wa.me/201091555116"], ["ابعت على الإيميل","mailto:alaa.gamal@lasirenagroup.com"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21294"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
