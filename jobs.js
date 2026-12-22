@@ -514,7 +514,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-21", expires: "2027-01-04",
     posted: "نزلت يوم الاثنين 21 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201120353004",
-    routes: [["كلمهم على واتساب","https://wa.me/201120353004"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11171"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201120353004"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11171"]] },
+  { gov: "cairo", title: "Data Engineering وData Analytics — 20 وظيفة (Mid وSenior)", company: "Henkel — ميفيدا، القاهرة الجديدة", field: "admin", fieldLabel: "تحليل بيانات وإدارة",
+    city: "Cairo", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21290"],
+    facts: [["المكان","ميفيدا، القاهرة الجديدة — Hybrid"], ["الوظائف","Mid-Level Data Engineer، Senior Data Engineer، Junior Data Analytics Engineer، Senior Data Analytics Engineer — 4 وظايف لكل تخصص (20 وظيفة إجمالًا)"], ["الأدوات المطلوبة","Python (تطبيقات modular وdebugging ونشر end-to-end وAPIs)، SQL، ETL/ELT، Databricks، PySpark، Kafka، DLT، Git، CI/CD، وجودة وحكم البيانات — وللتحليلات: Power BI وLakehouse وAzure وMicrosoft Fabric"], ["الشروط","بكالوريوس علوم حاسب أو هندسة بيانات أو نظم معلومات أو تحليل بيانات أو مجال قريب، وإنجليزي قوي في العرض والكتابة"], ["المزايا","راتب تنافسي، بدل مواصلات، شغل مع فرق Henkel التقنية الزائرة من الخارج، وفرص سفر طويلة المدى للمتميزين"], ["التقديم","إيميل rawan.serri@antal.com أو واتساب 01020049996 — اكتب اسم الوظيفة المتقدم عليها"], ["English","Henkel is hiring 20 data roles at Mivida, New Cairo (hybrid): mid-level and senior data engineers, and junior and senior data analytics engineers, four openings each. Python, SQL, ETL/ELT, Databricks, PySpark, Kafka, DLT, Git and CI/CD, plus Power BI, Lakehouse, Azure and Microsoft Fabric for analytics. Degree in computer science, data engineering, information systems or analytics, with strong English. Competitive salary, transport allowance and long-term travel opportunities. Send your CV and the job title to rawan.serri@antal.com or WhatsApp 01020049996."]],
+    postedAt: "2026-12-22", expires: "2027-01-05",
+    posted: "نزلت يوم الثلاثاء 22 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201020049996",
+    routes: [["كلمهم على واتساب","https://wa.me/201020049996"], ["ابعت على الإيميل","mailto:rawan.serri@antal.com"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21290"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
