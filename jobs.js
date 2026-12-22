@@ -528,7 +528,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-22", expires: "2027-01-05",
     posted: "نزلت يوم الثلاثاء 22 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201091555116",
-    routes: [["كلمهم على واتساب","https://wa.me/201091555116"], ["ابعت على الإيميل","mailto:alaa.gamal@lasirenagroup.com"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21294"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201091555116"], ["ابعت على الإيميل","mailto:alaa.gamal@lasirenagroup.com"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21294"]] },
+  { gov: "cairo", title: "Media Buyer وSocial Media Content Creator", company: "CARE Pharmacies، المنيل، القاهرة", field: "sales", fieldLabel: "ماركتنج وإعلانات رقمية",
+    city: "Cairo", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21300"],
+    facts: [["المكان","المنيل — القاهرة"], ["الوظائف","1) Media Buyer: بكالوريوس تجارة أو تسويق أو إدارة أعمال، وخبرة 2-4 سنين في الميديا بايينج، وأفضلية لتجربة Retail أو E-commerce أو Healthcare، وإجادة Meta Ads Manager وTikTok Ads وGoogle Ads، وإدارة ميزانيات شهرية وحملات لفروع، ومعرفة Pixel وConversion Tracking وAudience Setup، واختبارات A/B، وExcel وتقارير أداء. 2) Social Media Content Creator: تصوير وتحرير ريلز وشورت فيديو، وإجادة CapCut أو Premiere، وأساسيات تصميم على Canva أو Photoshop، وكتابة بوستات عربي، وبورتفوليو إلزامي"], ["ملاحظة","لازم تكتب اسم الوظيفة في عنوان الإيميل أو رسالة الواتساب، ومتقدم Content Creator لازم يبعت البورتفوليو"], ["واتساب","01103441562 — أو إيميل Bassant.yasser@care-pharmacies.com"], ["English","CARE Pharmacies in Al Manial, Cairo is hiring a Media Buyer and a Social Media Content Creator. Media Buyer: commerce, marketing or business degree, two to four years of media buying, retail, e-commerce or healthcare preferred, hands-on Meta Ads Manager, TikTok Ads and Google Ads, monthly budgets and branch campaigns, Pixel and conversion tracking, A/B testing and Excel reporting. Content Creator: shooting and editing Reels, CapCut or Premiere, Canva or Photoshop basics, Arabic copywriting and a portfolio. WhatsApp 01103441562 or email Bassant.yasser@care-pharmacies.com."]],
+    postedAt: "2026-12-22", expires: "2027-01-05",
+    posted: "نزلت يوم الثلاثاء 22 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201103441562",
+    routes: [["كلمهم على واتساب","https://wa.me/201103441562"], ["ابعت على الإيميل","mailto:Bassant.yasser@care-pharmacies.com"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21300"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
