@@ -542,7 +542,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-22", expires: "2027-01-05",
     posted: "نزلت يوم الثلاثاء 22 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201067884423",
-    routes: [["كلمهم على واتساب","https://wa.me/201067884423"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7236"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201067884423"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7236"]] },
+  { gov: "giza", title: "مبيعات داخلية — 3 فروع", company: "أشياء لخدمات المحمول", field: "sales", fieldLabel: "مبيعات",
+    city: "Giza", source: ["Telegram: ELHR_ElFarfosh_Rizk", "https://t.me/ELHR_ElFarfosh_Rizk/7237"],
+    facts: [["المكان","إمبابة (الجيزة) — شبرا مصر — الخصوص (القليوبية)"], ["الوظيفة","مبيعات داخلية بفروع أشياء لخدمات المحمول"], ["الشروط","شباب وبنات من سن 22 لـ 35 سنة، يُفضّل وجود خبرة في المبيعات، مع التفرغ التام للعمل"], ["المميزات","مرتب يبدأ من 8,000 جنيه + تأمينات اجتماعية"], ["واتساب","01220233997 — للتقديم وتحديد موعد المقابلة"], ["English","Ashyaa for Mobile Services is hiring indoor sales staff for its branches in Imbaba (Giza), Shubra Misr and El Khusus (Qalyubia). Men and women aged 22 to 35, previous sales experience preferred, full availability. Pay starts from 8,000 EGP with social insurance. Call or WhatsApp 01220233997 to apply and book an interview."]],
+    postedAt: "2026-12-22", expires: "2027-01-05",
+    posted: "نزلت يوم الثلاثاء 22 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201220233997",
+    routes: [["كلمهم على واتساب","https://wa.me/201220233997"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7237"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
