@@ -535,7 +535,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-22", expires: "2027-01-05",
     posted: "نزلت يوم الثلاثاء 22 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201103441562",
-    routes: [["كلمهم على واتساب","https://wa.me/201103441562"], ["ابعت على الإيميل","mailto:Bassant.yasser@care-pharmacies.com"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21300"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201103441562"], ["ابعت على الإيميل","mailto:Bassant.yasser@care-pharmacies.com"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21300"]] },
+  { gov: "cairo", title: "كاشير وباريستا ومناديب توصيل وعمال نظافة", company: "شركة بن الفيومي — فرع شيراتون", field: "hospitality", fieldLabel: "مطاعم وفنادق",
+    city: "Cairo", source: ["Telegram: ELHR_ElFarfosh_Rizk", "https://t.me/ELHR_ElFarfosh_Rizk/7236"],
+    facts: [["المكان","شيراتون — القاهرة (فرع جديد)"], ["الوظائف","3 كاشير (بكالوريوس تجارة) — 10 أعضاء فريق/باريستا (لا يشترط الخبرة) — مناديب توصيل (يمتلك موتوسيكل ورخصة سارية) — 3 عمال نظافة"], ["الشروط","ذكور فقط، مؤهل تعليمي مناسب، موقف الخدمة العسكرية واضح، تفرغ تام للعمل، الحد الأقصى للسن 35 سنة"], ["المميزات","رواتب تبدأ من 8500 جنيه + عمولات بيع شهرية + بدلات الأعياد والإجازات الرسمية + سلف مالية ومنح"], ["واتساب","01067884423"], ["English","Ben El Feyoumi (Fiomy Coffee) is opening a new branch in Sheraton, Cairo and hiring 3 cashiers (commerce graduates), 10 team members and baristas (no experience needed), delivery riders with their own motorcycle and valid license, and 3 cleaners. Men only, age up to 35, clear military service status and full availability. Pay starts from 8,500 EGP plus monthly sales commission, holiday allowances, advances and grants. Apply on WhatsApp 01067884423."]],
+    postedAt: "2026-12-22", expires: "2027-01-05",
+    posted: "نزلت يوم الثلاثاء 22 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201067884423",
+    routes: [["كلمهم على واتساب","https://wa.me/201067884423"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7236"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
