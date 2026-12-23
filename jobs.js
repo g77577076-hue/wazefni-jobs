@@ -563,7 +563,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-23", expires: "2027-01-06",
     posted: "نزلت يوم الأربعاء 23 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201154152371",
-    routes: [["كلمهم على واتساب","https://wa.me/201154152371"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23713"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201154152371"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23713"]] },
+  { gov: "cairo", title: "عامل نظافة — فرع المعادي", company: "Pickio Office", field: "admin", fieldLabel: "خدمات معاونة ونظافة",
+    city: "Cairo", source: ["Telegram: ELHR_ElFarfosh_Rizk", "https://t.me/ELHR_ElFarfosh_Rizk/7242"],
+    facts: [["المكان","المعادي — القاهرة"], ["الشروط","ذكور فقط، السن لا يزيد عن 30 سنة"], ["المواعيد","9 ساعات يوميًا، من 1 ظهرًا لـ10 مساءً، والجمعة إجازة أسبوعية"], ["الراتب","8,000 جنيه شهريًا"], ["واتساب","01111701102"], ["English","Pickio Office is hiring a cleaner for its Maadi branch in Cairo. Men only, age up to 30. Nine-hour day from 1 pm to 10 pm with Friday off. Pay is 8,000 EGP per month. Apply on WhatsApp 01111701102."]],
+    postedAt: "2026-12-23", expires: "2027-01-06",
+    posted: "نزلت يوم الأربعاء 23 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201111701102",
+    routes: [["كلمهم على واتساب","https://wa.me/201111701102"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7242"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
