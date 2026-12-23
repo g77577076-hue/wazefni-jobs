@@ -535,7 +535,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-23", expires: "2027-01-06",
     posted: "نزلت يوم الأربعاء 23 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201280732094",
-    routes: [["كلمهم على واتساب","https://wa.me/201280732094"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7240"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201280732094"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7240"]] },
+  { gov: "cairo", title: "محاسب فرع", company: "هيرميس (Hermes)", field: "accounting", fieldLabel: "محاسبة ومالية",
+    city: "Cairo", source: ["Telegram: jobsmasr", "https://t.me/jobsmasr/11181"],
+    facts: [["المكان","مدينة نصر — القاهرة"], ["الوظيفة","محاسب فرع لبراند أثاث مكتبي (التعيين عن طريق هيرميس)"], ["الشروط","ذكور فقط، مؤهل عالي محاسبة أو ما يعادله، خبرة من سنة إلى 3 سنين، ويُفضّل خبرة في مجال Retail"], ["المهام","مراجعة المبيعات والنقدية مع تقارير POS، وإجادة Excel وبرامج الحسابات"], ["المواعيد","شيفت 8 ساعات ويوم إجازة متغير"], ["واتساب","01134011206 — ابعت الـCV واكتب في أول الرسالة: محاسب فرع"], ["English","Hermes is hiring a branch accountant for an office furniture brand, based in Nasr City, Cairo. Men only, accounting degree or equivalent, one to three years of experience, retail background preferred. Duties include reviewing sales and cash with POS reports, and strong Excel and accounting software skills. Eight-hour shift with one variable day off. Send your CV on WhatsApp 01134011206 and write the job title at the start of the message."]],
+    postedAt: "2026-12-23", expires: "2027-01-06",
+    posted: "نزلت يوم الأربعاء 23 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201134011206",
+    routes: [["كلمهم على واتساب","https://wa.me/201134011206"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11181"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
