@@ -570,7 +570,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-23", expires: "2027-01-06",
     posted: "نزلت يوم الأربعاء 23 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201111701102",
-    routes: [["كلمهم على واتساب","https://wa.me/201111701102"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7242"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201111701102"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7242"]] },
+  { gov: "giza", title: "Graphic Designer وVideo Editor (Mid-Level)", company: "ركائز (Rakayiz)", field: "sales", fieldLabel: "ماركتنج وإعلانات رقمية",
+    city: "Giza", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21314"],
+    facts: [["المكان","6 أكتوبر — الجيزة (من مقر الشركة، مش ريموتلي)"], ["الوظائف","1) Graphic Designer: تصميمات سوشيال ميديا، الالتزام بهوية كل براند، وتحويل الفكرة لتصميم واضح ومرتب. 2) Video Editor: Premiere Pro وAfter Effects، فيديوهات Personal Branding والريلز، وضبط الإيقاع والكابشن والموشن"], ["الشروط","الاتنين Mid-Level، ولازم شغل سابق يتشاف (بورتفوليو)"], ["واتساب","01095090242 — ابعت البورتفوليو"], ["لينك","أعمال الشركة: https://www.instagram.com/rakayizmedia/"], ["English","Rakayiz is hiring a mid-level Graphic Designer and a mid-level Video Editor to work from its office in 6th of October, Giza, on site. The designer needs social media design experience, brand identity work and clear layout skills. The editor needs Premiere Pro and After Effects, personal branding and Reels experience, and good control of pacing, captions and motion. Send your portfolio on WhatsApp 01095090242."]],
+    postedAt: "2026-12-23", expires: "2027-01-06",
+    posted: "نزلت يوم الأربعاء 23 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "ابعت البورتفوليو واتساب", href: "https://wa.me/201095090242",
+    routes: [["ابعت البورتفوليو واتساب","https://wa.me/201095090242"], ["صفحة الشركة","https://www.instagram.com/rakayizmedia/"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21314"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
