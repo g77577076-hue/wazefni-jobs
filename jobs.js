@@ -542,7 +542,28 @@ window.WZ_JOBS = [
     postedAt: "2026-12-23", expires: "2027-01-06",
     posted: "نزلت يوم الأربعاء 23 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201134011206",
-    routes: [["كلمهم على واتساب","https://wa.me/201134011206"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11181"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201134011206"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11181"]] },
+  { gov: "alex", title: "مهندسين وفنيين ومراقبين — مشاريع الإسكندرية", company: "شركة الإسكندرية للمقاولات وخدمات الصيانة", field: "engineering", fieldLabel: "هندسة",
+    city: "Alexandria", source: ["Telegram: jobsforegyptian", "https://t.me/jobsforegyptian/23713"],
+    facts: [["المكان","الهانوفيل — الإسكندرية (مواقع مشاريع الشركة)"], ["الوظائف","مهندس ميكانيكا (خبرة 3 سنين+) — مهندس كهرباء (3 سنين+) — أخصائي/فني سلامة وصحة مهنية — فني ميكانيكا صيانة وتشغيل أوناش علوية — فني كهرباء كنترول وباور للأوناش الكهربائية — مراقب كاميرات أمنية (مؤهل عالي)"], ["المميزات","المرتبات بتتحدد حسب الخبرة الفنية والمؤهل بعد المقابلة الشخصية"], ["العنوان","الإدارة: الهانوفيل — أبراج زهراء العجمي، فوق فتح الله ماركت"], ["واتساب","01222525672 — 01002037971"], ["English","Alexandria Contracting and Maintenance Services is hiring for its project sites in Alexandria: mechanical and electrical engineers with at least three years of experience, safety and health specialists or technicians, mechanical technicians for overhead cranes, electrical control and power technicians for electric cranes, and security camera monitors with a university degree. Pay is set after the interview based on experience. Send your CV on WhatsApp 01222525672 or 01002037971."]],
+    postedAt: "2026-12-23", expires: "2027-01-06",
+    posted: "نزلت يوم الأربعاء 23 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201222525672",
+    routes: [["كلمهم على واتساب","https://wa.me/201222525672"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23713"]] },
+  { gov: "giza", title: "محاسب عام", company: "الشركة الهندسية لتشكيل المعادن", field: "accounting", fieldLabel: "محاسبة ومالية",
+    city: "Giza", source: ["Telegram: jobsforegyptian", "https://t.me/jobsforegyptian/23717"],
+    facts: [["المكان","أبو رواش — الجيزة (شارع عادل والي، الكيلو 26، أمام مدرسة البرنلس)"], ["الوظيفة","محاسب عام بمقر الشركة"], ["المهام","تسجيل القيود اليومية ومراجعة الفواتير، متابعة حسابات العملاء والموردين والأرصدة، مراجعة حركة الخزينة والتسويات البنكية"], ["الشروط","بكالوريوس تجارة، ذكور فقط، خبرة من سنة إلى 3 سنين، إجادة Excel والبرامج المحاسبية، يُفضّل خبرة في شركة صناعية، إنهاء الخدمة العسكرية أو إعفاء"], ["المميزات","8 صباحًا لـ4 عصرًا مع ساعة راحة، الجمعة إجازة، تأمين اجتماعي وطبي، أتوبيسات الشركة، الراتب يتحدد في المقابلة"], ["المقابلات","من السبت للخميس، 10 صباحًا لـ2 ظهرًا"], ["تليفون","01273636896 — 01026001572"], ["English","The Engineering Company for Metal Forming is hiring a general accountant at its Abu Rawash office in Giza. Commerce graduates, men only, one to three years of experience, strong Excel and accounting software, industrial experience preferred, military service completed or exempt. Duties cover daily entries, invoice review, customer and supplier accounts, cash movement and bank reconciliations. Work is 8 am to 4 pm with Friday off, social and medical insurance and company buses. Interviews Saturday to Thursday, 10 am to 2 pm. Call 01273636896 or 01026001572."]],
+    postedAt: "2026-12-23", expires: "2027-01-06",
+    posted: "نزلت يوم الأربعاء 23 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على تليفون", href: "tel:01273636896",
+    routes: [["اتصل: 01273636896","tel:01273636896"], ["اتصل: 01026001572","tel:01026001572"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23717"]] },
+  { title: "Sales Promoter — إكسسوارات PHILIPS", company: "PHILIPS (إكسسوارات الموبايل)", field: "sales", fieldLabel: "مبيعات",
+    city: "Cairo", source: ["Telegram: jobsforegyptian", "https://t.me/jobsforegyptian/23713"],
+    facts: [["المكان","القاهرة والجيزة والإسكندرية — والتعيين في أقرب فرع لمحل سكنك"], ["الوظيفة","Sales Promoter indoor لإكسسوارات موبايل PHILIPS"], ["الشروط","يفضّل خبرة في السيلز، شخصية قوية وقدرة على التواصل والإقناع"], ["المميزات","مرتب يبدأ من 7,500 ثابت + KPI + عمولة + تأمين طبي واجتماعي + فرص ترقي"], ["المواعيد","من 2 الظهر لـ10 بالليل، 6 أيام في الأسبوع"], ["واتساب","01154152371"], ["English","Philips mobile accessories is hiring indoor sales promoters in Cairo, Giza and Alexandria, placed at the branch nearest your home. Sales experience preferred, with a strong personality and good persuasion skills. Pay starts from 7,500 EGP fixed plus KPI, commission, medical and social insurance and promotion opportunities. Shift is 2 pm to 10 pm, six days a week. Apply on WhatsApp 01154152371."]],
+    postedAt: "2026-12-23", expires: "2027-01-06",
+    posted: "نزلت يوم الأربعاء 23 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201154152371",
+    routes: [["كلمهم على واتساب","https://wa.me/201154152371"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23713"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
