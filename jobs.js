@@ -528,7 +528,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-22", expires: "2027-01-05",
     posted: "نزلت يوم الثلاثاء 22 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201220233997",
-    routes: [["كلمهم على واتساب","https://wa.me/201220233997"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7237"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201220233997"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7237"]] },
+  { gov: "cairo", title: "خدمة عملاء (Call Center) — أكونت عربي", company: "شركة العربي للأجهزة الكهربائية", field: "admin", fieldLabel: "خدمة عملاء ومراكز اتصال",
+    city: "Cairo", source: ["Telegram: ELHR_ElFarfosh_Rizk", "https://t.me/ELHR_ElFarfosh_Rizk/7240"],
+    facts: [["المكان","العباسية — القاهرة (والعمل من المنزل بعد 3 شهور)"], ["الوظيفة","خدمة عملاء Call Center أكونت عربي"], ["الشروط","خريجين مؤهلات عليا، شباب فقط، السن بحد أقصى 30 سنة"], ["المواعيد","شيفتات متغيرة، آخر شيفت ينتهي 9 مساءً، ويومان إجازة أسبوعيًا"], ["المميزات","راتب 8,500 جنيه (6,000 ثابت + 2,500 متغير حسب الأداء) + تدريب مدفوع 3 أسابيع + تأمين طبي واجتماعي"], ["واتساب","01280732094"], ["English","Al Araby for Electrical Appliances is hiring Arabic-account call center agents at its Abbassia office in Cairo, with work from home after three months. University graduates, men only, age up to 30. Variable shifts ending by 9 pm, two days off a week. Pay is 8,500 EGP (6,000 fixed plus 2,500 performance), with three weeks of paid training plus medical and social insurance. Apply on WhatsApp 01280732094."]],
+    postedAt: "2026-12-23", expires: "2027-01-06",
+    posted: "نزلت يوم الأربعاء 23 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201280732094",
+    routes: [["كلمهم على واتساب","https://wa.me/201280732094"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7240"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
