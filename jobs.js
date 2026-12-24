@@ -619,7 +619,21 @@ window.WZ_JOBS = [
     postedAt: "2026-12-24", expires: "2027-01-07",
     posted: "نزلت يوم الخميس 24 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201128237332",
-    routes: [["كلمهم على واتساب","https://wa.me/201128237332"], ["موقع الشركة","https://ecoperformancemarketing.com"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21321"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201128237332"], ["موقع الشركة","https://ecoperformancemarketing.com"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21321"]] },
+  { gov: "qalyubia", title: "مندوبات مبيعات (إناث)", company: "مصنع دومانسي آيس كريم", field: "sales", fieldLabel: "مبيعات",
+    city: "Qalyubia", source: ["Telegram: jobsforegyptian", "https://t.me/jobsforegyptian/23723"],
+    facts: [["المكان","مدينة العبور — جمعية أحمد عرابي (ويُفضّل من سكان العبور والمناطق القريبة)"], ["الوظيفة","مندوبات مبيعات: خط تليفون تابع للشركة لكل مندوبة، متابعة واستقبال طلبات العملاء في المحافظات المسجلة على خطوط الشركة، وتنشيط المبيعات وتسجيل الطلبات"], ["الشروط","مؤهل عالي أو متوسط، إجادة استخدام الهاتف وتطبيقات التواصل، مهارات تواصل وإقناع، تفرغ تام (يوجد تدريب)، ولا يشترط خبرة سابقة"], ["المميزات","راتب مجزٍ يتحدد في المقابلة، تأمين اجتماعي وطبي، وتوفير خط وتليفون من الشركة"], ["المقابلات","من 10 صباحًا لـ2 ظهرًا، كل الأيام ما عدا الخميس والجمعة"], ["واتساب","01030750276 — ابعت الـCV واكتب (مندوبة مبيعات)"], ["English","Domansi Ice Cream Factory is hiring female sales representatives for its Obour City site on Ahmed Orabi Street, with residence in Obour or nearby preferred. Each representative gets a company phone line, follows up orders from clients in assigned governorates, and activates sales and records orders. High school or university qualification, good phone and messaging skills, full availability, training provided, and no prior experience required. Pay is set at the interview with social and medical insurance and a company line and phone. Interviews are 10 am to 2 pm except Thursday and Friday. Send your CV on WhatsApp 01030750276."]],
+    postedAt: "2026-12-24", expires: "2027-01-07",
+    posted: "نزلت يوم الخميس 24 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201030750276",
+    routes: [["كلمهم على واتساب","https://wa.me/201030750276"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23723"]] },
+  { gov: "cairo", title: "Account Manager وSEO Specialist", company: "Eco Performance Marketing", field: "sales", fieldLabel: "ماركتنج وإعلانات رقمية",
+    city: "Cairo", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21323"],
+    facts: [["المكان","القاهرة — مقر الشركة"], ["الوظيفة 1","Account Manager: خبرة 3 سنين على الأقل في إدارة حسابات العملاء، فهم للحملات والمنصات الإعلانية، خبرة في السوق السعودي، ومهارات تحسين معدلات التحويل (CRO) على سلة وزد وشوبيفاي"], ["الوظيفة 2","SEO Specialist: خبرة من 3 لـ5 سنين في SEO، خبرة عملية في السوق المصري والسعودي، وإجادة Technical وOn-Page وOff-Page SEO وتحليل المواقع وتحسين الترتيب"], ["واتساب","011282373332"], ["الموقع","ecoperformancemarketing.com"], ["English","Eco Performance Marketing is hiring an account manager with at least three years managing client accounts, solid knowledge of ad platforms and campaigns, Saudi market experience, and CRO skills on Salla, Zid and Shopify, plus an SEO specialist with three to five years in search optimisation, Egyptian and Saudi market experience, and hands-on technical, on-page and off-page SEO. The office is in Cairo. Apply on WhatsApp 011282373332."]],
+    postedAt: "2026-12-24", expires: "2027-01-07",
+    posted: "نزلت يوم الخميس 24 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201128237332",
+    routes: [["كلمهم على واتساب","https://wa.me/201128237332"], ["موقع الشركة","https://ecoperformancemarketing.com"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21323"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
