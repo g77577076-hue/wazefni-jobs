@@ -577,7 +577,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-23", expires: "2027-01-07",
     posted: "نزلت يوم الأربعاء 23 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201143116618",
-    routes: [["كلمهم على واتساب","https://wa.me/201143116618"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23716"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201143116618"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23716"]] },
+  { gov: "cairo", title: "سكرتير/ة تنفيذي/ة وعامل/ة نظافة وبوفيه", company: "Changan Trading LLC (Haitutong)", field: "admin", fieldLabel: "إداري وسكرتارية",
+    city: "Cairo", source: ["Telegram: jobsforegyptian", "https://t.me/jobsforegyptian/23713"],
+    facts: [["المكان","مدينة نصر — القاهرة (أمام الحديقة الدولية)"], ["الوظيفة 1","سكرتير/ة تنفيذي/ة: استقبال العملاء والشركاء وتنظيم المقابلات، تنظيم جدول المدير ومرافقته، مراسلات عربي وإنجليزي، زيارات عملاء وتسليم مستندات، أرشفة ومعاملات حكومية، ودعم الموارد البشرية"], ["شروط السكرتارية","مؤهل جامعي، العربية لغة أم مع إجادة الإنجليزية، خبرة سنة على الأقل في السكرتارية أو الإدارة أو الاستقبال، إجادة Excel وGoogle Sheets، والاستعداد للخروج لزيارات عملاء"], ["الوظيفة 2","عامل/ة نظافة وبوفيه: تنظيف المكتب والحمامات والمطبخ، تقديم الشاي والقهوة للعملاء، ويُفضّل السكن في مدينة نصر أو قريب منها"], ["المواعيد","الأحد للخميس 10 صباحًا لـ6 مساءً، السبت 12 لـ6، والجمعة إجازة"], ["المميزات","مكتب جديد وفريق عمل صيني وفرصة لتعلّم اللغة الصينية، وفترة اختبار من شهر لـ3 شهور"], ["واتساب","01555188966 — ابعت الوظيفة والراتب المتوقع ومنطقة السكن (والـCV لوظيفة السكرتارية)"], ["English","Changan Trading LLC (Haitutong), a Chinese services firm with a new office in Nasr City facing the International Park, is hiring an executive secretary and an office cleaner and buffet attendant. The secretary handles client reception, the manager's schedule, Arabic and English correspondence, client visits, filing and government paperwork, with a university degree, fluent Arabic and good English, one year of experience and strong Excel and Google Sheets. The cleaner handles office, bathroom and kitchen cleaning and serving tea and coffee, with residence near Nasr City preferred. Hours are Sunday to Thursday 10 am to 6 pm, Saturday noon to 6 pm, Friday off. Send a WhatsApp message to 01555188966 with the role, expected salary and your area."]],
+    postedAt: "2026-12-23", expires: "2027-01-07",
+    posted: "نزلت يوم الأربعاء 23 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201555188966",
+    routes: [["كلمهم على واتساب","https://wa.me/201555188966"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23713"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
