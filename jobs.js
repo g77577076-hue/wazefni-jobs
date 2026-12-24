@@ -563,7 +563,21 @@ window.WZ_JOBS = [
     postedAt: "2026-12-23", expires: "2027-01-06",
     posted: "نزلت يوم الأربعاء 23 ديسمبر 2026 على قناة Telegram عامة",
     cta: "ابعت البورتفوليو واتساب", href: "https://wa.me/201095090242",
-    routes: [["ابعت البورتفوليو واتساب","https://wa.me/201095090242"], ["صفحة الشركة","https://www.instagram.com/rakayizmedia/"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21314"]] }
+    routes: [["ابعت البورتفوليو واتساب","https://wa.me/201095090242"], ["صفحة الشركة","https://www.instagram.com/rakayizmedia/"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21314"]] },
+  { gov: "alex", title: "شيفات ثلاجة وعمال أرضية ورص بضائع", company: "سوبر ماركت المدينة", field: "sales", fieldLabel: "بيع تجزئة وسوبر ماركت",
+    city: "Alexandria", source: ["Telegram: jobsforegyptian", "https://t.me/jobsforegyptian/23715"],
+    facts: [["المكان","المندرة — الإسكندرية (شارع جمال عبد الناصر)"], ["الوظائف","شيفات ثلاجة لقسم الألبان والمبردات (فترة مسائية) — عمال أرضية ورص بضائع (فترات صباحية ومسائية)"], ["المواعيد","شيفتات 8 أو 10 ساعات يوميًا، التفاصيل تتحدد في المقابلة"], ["الشروط","تفرغ تام، جدية والتزام بمواعيد العمل، ويُفضّل خبرة سابقة في السوبر ماركت"], ["واتساب","01012247541"], ["English","Al Madina Supermarket in Mandara, Alexandria is hiring chiller section staff for dairy and cold items on the evening shift, and floor workers and stockers for morning and evening shifts. Shifts are eight or ten hours a day, confirmed at the interview. Full availability required, supermarket experience preferred. Apply on WhatsApp 01012247541."]],
+    postedAt: "2026-12-23", expires: "2027-01-07",
+    posted: "نزلت يوم الأربعاء 23 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201012247541",
+    routes: [["كلمهم على واتساب","https://wa.me/201012247541"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23715"]] },
+  { title: "مهندس مدني موقع — إنشاء محطات كهرباء", company: "الغندور", field: "engineering", fieldLabel: "هندسة",
+    city: "Cairo", source: ["Telegram: jobsforegyptian", "https://t.me/jobsforegyptian/23716"],
+    facts: [["المكان","طريق السويس"], ["الشروط","مدني فقط (مش كهرباء)، بكالوريوس هندسة مدنية، خبرة لا تقل عن سنتين، وخبرة سابقة في إنشاء محطات الكهرباء شرط أساسي"], ["المهام","التنفيذ والإشراف ومتابعة الأعمال بالموقع"], ["المميزات","سكن متوفر ومواصلات متوفرة"], ["واتساب","01143116618 — ابعت الـCV واكتب: مهندس مدني – إنشاء محطات كهرباء – الغندور"], ["English","El Ghandour is hiring a site civil engineer for power station construction on the Suez Road. Civil engineers only, civil engineering degree, at least two years of experience, and prior power station construction experience is a must. The role covers execution, supervision and following up site work. Housing and transport are provided. Send your CV on WhatsApp 01143116618 with the job title in your message."]],
+    postedAt: "2026-12-23", expires: "2027-01-07",
+    posted: "نزلت يوم الأربعاء 23 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201143116618",
+    routes: [["كلمهم على واتساب","https://wa.me/201143116618"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23716"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
