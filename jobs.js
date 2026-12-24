@@ -612,7 +612,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-24", expires: "2027-01-07",
     posted: "نزلت يوم الخميس 24 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على تليفون", href: "tel:01005011198",
-    routes: [["اتصل: 01005011198","tel:01005011198"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23721"]] }
+    routes: [["اتصل: 01005011198","tel:01005011198"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23721"]] },
+  { gov: "cairo", title: "Sales Manager — تسويق رقمي", company: "Eco Performance Marketing", field: "sales", fieldLabel: "مبيعات وماركتنج",
+    city: "Cairo", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21321"],
+    facts: [["المكان","القاهرة — مقر الشركة"], ["الشروط","خبرة من 3 لـ5 سنين في التسويق الرقمي وإدارة الحملات الإعلانية، خبرة في السوق المصري والسعودي، مهارات قيادية وإدارة فريق مبيعات"], ["المهام","جذب العملاء والتفاوض وإغلاق العقود التسويقية، وضع وتنفيذ خطط لتحقيق التارجت، متابعة أداء الفريق وتطويره، وبيع خدمات التسويق الرقمي"], ["واتساب","01128237332 — ابعت الـCV واكتب (Sales Manager) في عنوان الرسالة"], ["الموقع","ecoperformancemarketing.com"], ["English","Eco Performance Marketing is hiring a sales manager with three to five years in digital marketing and campaign management, experience in the Egyptian and Saudi markets, and team leadership skills. The role covers winning clients, negotiating and closing marketing contracts, building plans to hit targets, and managing and developing the sales team. The office is in Cairo. Send your CV on WhatsApp 01128237332 with Sales Manager in the subject."]],
+    postedAt: "2026-12-24", expires: "2027-01-07",
+    posted: "نزلت يوم الخميس 24 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/201128237332",
+    routes: [["كلمهم على واتساب","https://wa.me/201128237332"], ["موقع الشركة","https://ecoperformancemarketing.com"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21321"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
