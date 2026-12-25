@@ -633,7 +633,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-24", expires: "2027-01-07",
     posted: "نزلت يوم الخميس 24 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/201128237332",
-    routes: [["كلمهم على واتساب","https://wa.me/201128237332"], ["موقع الشركة","https://ecoperformancemarketing.com"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21323"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/201128237332"], ["موقع الشركة","https://ecoperformancemarketing.com"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21323"]] },
+  { gov: "cairo", title: "يوم مفتوح للتوظيف — بنك حكومي (عن طريق راية)", company: "شركة راية (Raya)", field: "admin", fieldLabel: "خدمة عملاء ومراكز اتصال",
+    city: "Cairo", source: ["Telegram: ELHR_ElFarfosh_Rizk", "https://t.me/ELHR_ElFarfosh_Rizk/7246"],
+    facts: [["المكان","داخل فروع البنك — المعادي، التجمع، مدينة نصر، الشروق"], ["اليوم المفتوح","الأحد والاثنين 27 و28 ديسمبر 2026، من 1 ظهرًا لـ4 عصرًا"], ["العنوان","مبنى راية الجديد، شارع وادي النيل، دقائق من محطة مترو المعادي، جنب شركة فيديكس (اسأل على HR Shrouk Mostafa)"], ["الراتب","14,400 جنيه Gross + Bonuses + Annual Profit Share + فرص للتوظيف الدائم"], ["الشروط","خريجين مؤهل عالي، السن بحد أقصى 29 سنة، وموقف واضح من التجنيد"], ["واتساب","01208998844 — ابعت كلمة bank + اسمك + رقم الموبايل لتأكيد الحضور"], ["English","Raya is running an open hiring day for Egypt's largest government bank, on Sunday and Monday 27 and 28 December from 1 pm to 4 pm, at the new Raya building on Wadi El Nil Street, minutes from Maadi metro beside FedEx. Work is inside bank branches in Maadi, Tagamoa, Nasr City and Shorouk. Pay is 14,400 EGP gross plus bonuses, annual profit share and permanent hiring opportunities. Applicants must be university graduates, 29 or younger, with a clear military service status. To confirm attendance, send the word bank with your name and mobile number on WhatsApp 01208998844."]],
+    postedAt: "2026-12-25", expires: "2026-12-28",
+    posted: "نزلت يوم الجمعة 25 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "أكد حضورك واتساب", href: "https://wa.me/201208998844",
+    routes: [["أكد حضورك واتساب","https://wa.me/201208998844"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7246"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
