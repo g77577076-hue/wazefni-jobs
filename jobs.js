@@ -668,7 +668,28 @@ window.WZ_JOBS = [
     postedAt: "2026-12-25", expires: "2026-12-27",
     posted: "نزلت يوم الجمعة 25 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم واتساب", href: "https://wa.me/201040671164",
-    routes: [["كلمهم واتساب","https://wa.me/201040671164"], ["سجّل قبل الحضور","https://forms.gle/YXregKqt6aBu5Upn8"], ["اللوكيشن على الخريطة","https://maps.app.goo.gl/UNnpqA9MzrerZoWA8"], ["الإعلان الأصلي على Telegram","https://t.me/jobs233/4740"]] }
+    routes: [["كلمهم واتساب","https://wa.me/201040671164"], ["سجّل قبل الحضور","https://forms.gle/YXregKqt6aBu5Upn8"], ["اللوكيشن على الخريطة","https://maps.app.goo.gl/UNnpqA9MzrerZoWA8"], ["الإعلان الأصلي على Telegram","https://t.me/jobs233/4740"]] },
+  { gov: "cairo", level: "fresh", title: "موظف مبيعات في مجال الذهب (EL FADY GOLD)", company: "EL FADY GOLD — فرع الرحاب", field: "sales", fieldLabel: "مبيعات",
+    city: "Cairo", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7248"],
+    facts: [["المكان","فرع الرحاب"], ["المطلوب","مش شرط مؤهل دراسي — الأهم لباقة الكلام والتعامل مع العملاء بذوق وفهم احتياجاتهم والجدية والالتزام"], ["الخبرة","يفضّل خبرة سابقة في المبيعات وخصوصًا مجال الذهب، لكن الخبرة مش شرط للتقديم"], ["واتساب","01009020226"], ["English","EL FADY GOLD is hiring a sales employee for its gold business at the Rehab branch. No degree is required; what matters is speaking well with customers, understanding their needs, and being serious and committed. Previous sales experience, especially in gold, is preferred but not required. Call or WhatsApp 01009020226 for details."]],
+    postedAt: "2026-12-25", expires: "2027-01-08",
+    posted: "نزلت يوم الجمعة 25 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم واتساب", href: "https://wa.me/201009020226",
+    routes: [["كلمهم واتساب","https://wa.me/201009020226"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7248"]] },
+  { gov: "cairo", level: "fresh", title: "سيلز وماركتنج (Borsa Recipe)", company: "Borsa Recipe — كورنيش حدائق حلوان", field: "sales", fieldLabel: "مبيعات وتسويق",
+    city: "Cairo", source: ["Telegram: jobsmasr", "https://t.me/jobsmasr/11201"],
+    facts: [["المكان","كورنيش حدائق حلوان (المعادي) — والأفضلية لسكان المعادي وحدائق حلوان وحلوان"], ["الوظائف","4 سيلز + 5 ماركتنج (موديريتور) — شركة استشارات مالية في البورصة بتشتغل على السوق السعودي والأمريكي"], ["المرتب (حسب الإعلان)","بيتحدد في الإنترفيو، ومع الكوميشن بيوصل 30,000 جنيه"], ["المواعيد","الشتوي: 8 الصبح لـ 3 العصر، الصيفي: 9 الصبح لـ 5 العصر (توقيت السوق السعودي)"], ["الشروط","خريجين أو طلبة سنة رابعة، مش شرط خبرة، والسن لحد 33 سنة"], ["واتساب","01061872882"], ["English","Borsa Recipe, a financial consultancy working on the Saudi and US stock markets, is hiring 4 sales staff and 5 marketing moderators to work from its office on the Corniche in Hadayek Helwan, with preference for residents of Maadi, Hadayek Helwan and Helwan. Graduates and fourth-year students are welcome with no experience required, up to age 33. Salary is set at the interview and can reach 30,000 EGP with commission. Winter hours are 8 am to 3 pm and summer hours 9 am to 5 pm, following the Saudi market. Send a WhatsApp to 01061872882."]],
+    postedAt: "2026-12-25", expires: "2027-01-08",
+    posted: "نزلت يوم الجمعة 25 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم واتساب", href: "https://wa.me/201061872882",
+    routes: [["كلمهم واتساب","https://wa.me/201061872882"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11201"]] },
+  { title: "مندوبي مبيعات خارجية (Stryve)", company: "شركة Stryve (استرايف)", field: "sales", fieldLabel: "مبيعات ميدانية",
+    city: "Egypt", source: ["Telegram: jobsmasr", "https://t.me/jobsmasr/11202"],
+    facts: [["المكان","الأقصر – الغردقة – أسوان (لكل محافظة مندوب)"], ["الشروط","خبرة في المبيعات الميدانية وتحقيق التارجت، ويفضّل خبرة في الاتصالات أو السلع الاستهلاكية أو المدفوعات الرقمية والتكنولوجيا المالية"], ["التقديم","واتساب أو إيميل مع كتابة «مبيعات خارجية – اسم المحافظة» في عنوان الرسالة"], ["واتساب","01500680608"], ["الإيميل","ahmed.gamal@getstryve.app"], ["English","Stryve is hiring outdoor sales representatives for Luxor, Hurghada and Aswan. Applicants need field sales experience and a record of hitting targets, preferably in telecom, consumer goods, digital payments or fintech. Apply by WhatsApp 01500680608 or email ahmed.gamal@getstryve.app, writing outdoor sales and the governorate name in the subject."]],
+    postedAt: "2026-12-25", expires: "2027-01-08",
+    posted: "نزلت يوم الجمعة 25 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم واتساب", href: "https://wa.me/201500680608",
+    routes: [["كلمهم واتساب","https://wa.me/201500680608"], ["إيميل التقديم","mailto:ahmed.gamal@getstryve.app"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11202"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
