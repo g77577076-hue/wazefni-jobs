@@ -647,7 +647,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-25", expires: "2027-01-08",
     posted: "نزلت يوم الجمعة 25 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم على واتساب", href: "https://wa.me/96594992020",
-    routes: [["كلمهم على واتساب","https://wa.me/96594992020"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21328"]] }
+    routes: [["كلمهم على واتساب","https://wa.me/96594992020"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21328"]] },
+  { gov: "cairo", level: "fresh", title: "خدمة عملاء (Human Raising Academy)", company: "Human Raising Academy، مدينة نصر", field: "sales", fieldLabel: "خدمة عملاء",
+    city: "Cairo", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21330"],
+    facts: [["المكان","المقر الرئيسي – مدينة نصر، مكرم عبيد"], ["المواعيد","من 11 صباحًا لـ 7 مساءً"], ["المطلوب","مؤهل عالي وحديث التخرج، مهارات تواصل ولباقة، إجادة استخدام الكمبيوتر، والالتزام والعمل ضمن فريق"], ["التقديم","ابعت الـCV بصيغة PDF على واتساب الـHR مع كتابة «خدمة عملاء»"], ["واتساب","01289683309"], ["English","Human Raising Academy is hiring a customer service employee at its head office in Nasr City, Makram Ebeid, Cairo. Working hours are 11 am to 7 pm. Applicants must be university graduates, preferably fresh graduates, with good communication skills, computer literacy and the ability to work in a team. Send your CV as a PDF on WhatsApp 012 89683309 with the words customer service."]],
+    postedAt: "2026-12-25", expires: "2027-01-08",
+    posted: "نزلت يوم الجمعة 25 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "ابعت الـCV واتساب", href: "https://wa.me/201289683309",
+    routes: [["ابعت الـCV واتساب","https://wa.me/201289683309"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21330"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
