@@ -689,7 +689,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-25", expires: "2027-01-08",
     posted: "نزلت يوم الجمعة 25 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم واتساب", href: "https://wa.me/201500680608",
-    routes: [["كلمهم واتساب","https://wa.me/201500680608"], ["إيميل التقديم","mailto:ahmed.gamal@getstryve.app"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11202"]] }
+    routes: [["كلمهم واتساب","https://wa.me/201500680608"], ["إيميل التقديم","mailto:ahmed.gamal@getstryve.app"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11202"]] },
+  { gov: "cairo", title: "خدمة عملاء وسوشيال ميديا (Smartkoshk)", company: "Smartkoshk، مدينة نصر", field: "sales", fieldLabel: "خدمة عملاء",
+    city: "Cairo", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7249"],
+    facts: [["المكان","المقر: مدينة نصر، القاهرة — 8 ساعات عمل يوميًا، 6 أيام في الأسبوع"], ["الراتب (حسب الإعلان)","من 7,000 لـ 8,500 جنيه حسب الخبرة"], ["الشروط","إناث فقط، السن من 22 لـ 40 سنة، من سكان القاهرة، خريجات مؤهل عالي"], ["الخبرة","سنة على الأقل في العمل على مواقع التجارة الإلكترونية، ويفضّل خبرة في منصة Shopify، والقدرة على التعامل مع شركات الشحن ومتابعة الطلبات"], ["واتساب","01099446288"], ["English","Smartkoshk in Nasr City, Cairo is hiring women only for customer service and social media, aged 22 to 40, Cairo residents and university graduates. Pay is 7,000 to 8,500 EGP depending on experience, working 8 hours a day, six days a week. Applicants need at least one year of experience with e-commerce websites, preferably Shopify, and the ability to deal with shipping companies and follow up on orders. Send your CV on WhatsApp 01099446288."]],
+    postedAt: "2026-12-25", expires: "2027-01-08",
+    posted: "نزلت يوم الجمعة 25 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "ابعت الـCV واتساب", href: "https://wa.me/201099446288",
+    routes: [["ابعت الـCV واتساب","https://wa.me/201099446288"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7249"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
