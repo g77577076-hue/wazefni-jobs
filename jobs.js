@@ -654,7 +654,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-25", expires: "2027-01-08",
     posted: "نزلت يوم الجمعة 25 ديسمبر 2026 على قناة Telegram عامة",
     cta: "ابعت الـCV واتساب", href: "https://wa.me/201289683309",
-    routes: [["ابعت الـCV واتساب","https://wa.me/201289683309"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21330"]] }
+    routes: [["ابعت الـCV واتساب","https://wa.me/201289683309"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21330"]] },
+  { level: "fresh", title: "Indoor Sales في فروع Vodafone (كل المحافظات)", company: "Vodafone — فروع فودافون", field: "sales", fieldLabel: "مبيعات",
+    city: "Egypt", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7247"],
+    facts: [["المكان","فروع فودافون في القاهرة، الجيزة، الإسكندرية، بورسعيد، الإسماعيلية، المنوفية، البحيرة، القليوبية، الشرقية، الدقهلية، الغربية، الفيوم، أسيوط، المنيا، سوهاج والوادي الجديد — اختار أقرب فرع ليك"], ["الراتب (حسب الإعلان)","8,900 جنيه صافي + كوميشن"], ["المواعيد","8 ساعات شغل ويومين إجازة بشيفتات متغيرة، وتدريب مدفوع 4 أيام وخط VPN"], ["الشروط","خريجين مؤهل عالي، حتى 33 سنة، وموقف محدد من التجنيد، وبدون خبرة بشرط معرفة أساسيات السيلز"], ["التقديم","واتساب: اسمك رباعي + الفرع المناسب + رقم للتواصل"], ["واتساب","01066679787"], ["English","Vodafone branches are hiring indoor sales staff with a net salary of 8,900 EGP plus commission, 8-hour variable shifts with two days off, four days of paid training and a VPN line. Applicants must be university graduates aged up to 33 with a defined military status; no experience is needed but basic sales knowledge is required. Branches are available in Cairo, Giza, Alexandria, Port Said, Ismailia, Menoufia, Beheira, Qalyubia, Sharqia, Dakahlia, Gharbia, Fayoum, Assiut, Minya, Sohag and New Valley, and you pick the nearest branch. Apply on WhatsApp 01066679787 with your full name, the branch you want and a contact number."]],
+    postedAt: "2026-12-25", expires: "2027-01-08",
+    posted: "نزلت يوم الجمعة 25 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "ابعت بياناتك واتساب", href: "https://wa.me/201066679787",
+    routes: [["ابعت بياناتك واتساب","https://wa.me/201066679787"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7247"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
