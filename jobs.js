@@ -640,7 +640,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-25", expires: "2026-12-28",
     posted: "نزلت يوم الجمعة 25 ديسمبر 2026 على قناة Telegram عامة",
     cta: "أكد حضورك واتساب", href: "https://wa.me/201208998844",
-    routes: [["أكد حضورك واتساب","https://wa.me/201208998844"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7246"]] }
+    routes: [["أكد حضورك واتساب","https://wa.me/201208998844"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7246"]] },
+  { gov: "remote", title: "Social Media Manager (عن بُعد)", company: "Flora Co. Kuwait — براند ورد فاخر", field: "sales", fieldLabel: "ماركتنج وإعلانات رقمية",
+    city: "Remote", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21328"],
+    facts: [["المكان","عن بُعد من مصر — الشركة براند ورد فاخر في الكويت"], ["الوظيفة","إدارة السوشيال ميديا: بناء الهوية البصرية وأسلوب المحتوى، إعداد خطط المحتوى الشهرية والحملات، توجيه فرق التصوير والتصميم والمونتاج، ومتابعة الأداء والتقارير الشهرية"], ["الشروط","ذوق بصري عالي وحس فني، خبرة في إدارة حسابات سوشيال ميديا (يفضّل براندات فاخرة أو خليجية)، إجادة العربية واللهجة الخليجية ميزة، وأعمال سابقة وروابط حسابات تمت إدارتها"], ["التقديم","واتساب +965 9499 2020: الـCV + روابط الحسابات + فكرة إبداعية واحدة تميّز البراند"], ["English","Flora Co. Kuwait, a luxury flower brand, is hiring a social media manager to work remotely from Egypt full time. The role covers building the visual identity and content style, monthly content plans and campaigns, directing photo, design and editing teams, and monthly performance reporting. It needs strong visual taste, experience running social accounts preferably for luxury or Gulf brands, fluent Arabic with Gulf dialect a plus, and past work with links to accounts you managed. Apply on WhatsApp +965 9499 2020 with your CV, account links and one creative idea for the brand."]],
+    postedAt: "2026-12-25", expires: "2027-01-08",
+    posted: "نزلت يوم الجمعة 25 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم على واتساب", href: "https://wa.me/96594992020",
+    routes: [["كلمهم على واتساب","https://wa.me/96594992020"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21328"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
