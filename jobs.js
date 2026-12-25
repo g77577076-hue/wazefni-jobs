@@ -661,7 +661,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-25", expires: "2027-01-08",
     posted: "نزلت يوم الجمعة 25 ديسمبر 2026 على قناة Telegram عامة",
     cta: "ابعت بياناتك واتساب", href: "https://wa.me/201066679787",
-    routes: [["ابعت بياناتك واتساب","https://wa.me/201066679787"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7247"]] }
+    routes: [["ابعت بياناتك واتساب","https://wa.me/201066679787"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7247"]] },
+  { gov: "giza", level: "fresh", title: "مبيعات وكول سنتر وعلاقات عامة (جوميرة للسياحة)", company: "شركة جوميرة للسياحة، المهندسين", field: "sales", fieldLabel: "مبيعات وخدمة عملاء",
+    city: "Giza", source: ["Telegram: Jobs233", "https://t.me/jobs233/4740"],
+    facts: [["المكان","المهندسين – ميدان لبنان، عمارة 3، شارع 26 يوليو، أمام سوبر ماركت الهواري، الدور الثالث"], ["الراتب (حسب الإعلان)","لحد 10,000 جنيه شهريًا"], ["المواعيد","5 لـ 6 ساعات عمل يوميًا"], ["المطلوب","طلاب وخريجين ودبلوم، بدون خبرة وبدون لغة"], ["المقابلات","السبت والأحد 26 و27 ديسمبر من 2 لـ 5 المغرب، والتسجيل من الفورم مطلوب قبل الحضور"], ["تليفون/واتساب","01040671164 — 01103137584"], ["English","Gomira Tourism in Mohandessin, Giza is hiring for sales, call center and public relations with pay up to 10,000 EGP a month. Students, graduates and diploma holders are welcome with no experience and no language needed, working 5 to 6 hours a day. Interviews are on Saturday and Sunday 26 and 27 December from 2 to 5 pm at the company office on 26 July Street, Lebanon Square, and you must register through the form before attending. Call or WhatsApp 01040671164 or 01103137584."]],
+    postedAt: "2026-12-25", expires: "2026-12-27",
+    posted: "نزلت يوم الجمعة 25 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم واتساب", href: "https://wa.me/201040671164",
+    routes: [["كلمهم واتساب","https://wa.me/201040671164"], ["سجّل قبل الحضور","https://forms.gle/YXregKqt6aBu5Upn8"], ["اللوكيشن على الخريطة","https://maps.app.goo.gl/UNnpqA9MzrerZoWA8"], ["الإعلان الأصلي على Telegram","https://t.me/jobs233/4740"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
