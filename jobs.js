@@ -668,7 +668,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-26", expires: "2027-01-09",
     posted: "نزلت يوم السبت 26 ديسمبر 2026 على قناة Telegram عامة",
     cta: "ابعت بياناتك واتساب", href: "https://wa.me/201156940010",
-    routes: [["ابعت بياناتك واتساب","https://wa.me/201156940010"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7250"]] }
+    routes: [["ابعت بياناتك واتساب","https://wa.me/201156940010"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7250"]] },
+  { gov: "cairo", title: "Telesales — مسؤول مبيعات عبر الهاتف (يونونايزون)", company: "شركة يونونايزون لخدمات رجال الأعمال", field: "sales", fieldLabel: "مبيعات عبر الهاتف",
+    city: "Cairo", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7251"],
+    facts: [["المكان","فروع القاهرة: رمسيس، حدائق القبة، التجمع الخامس"], ["الراتب (حسب الإعلان)","6,000 جنيه أساسي + 2,000 KPIs على الأداء + عمولات"], ["المواعيد","من السبت للخميس، 10 صباحًا لـ 6 مساءً، والجمعة إجازة أسبوعية"], ["المزايا","تأمين طبي واجتماعي من الشهر الثالث"], ["الشروط","السن من 21 لـ 30 سنة، لباقة وإقناع عبر الهاتف، جدية والتزام بتحقيق التارجت، وخبرة المبيعات ميزة إضافية"], ["واتساب","01038045005"], ["English","UniUnion Business Services is hiring telesales sales representatives for its Cairo branches in Ramses, Hadayek El Kobba and the Fifth Settlement. Full-time pay is 6,000 EGP basic plus 2,000 EGP in KPIs on performance and commissions, working Saturday to Thursday from 10 am to 6 pm with Friday off, and medical and social insurance from the third month. Applicants must be 21 to 30, persuasive on the phone and committed to hitting targets; sales experience is a plus. Send your CV on WhatsApp 01038045005 or through the interview form."]],
+    postedAt: "2026-12-26", expires: "2027-01-09",
+    posted: "نزلت يوم السبت 26 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "ابعت الـCV واتساب", href: "https://wa.me/201038045005",
+    routes: [["ابعت الـCV واتساب","https://wa.me/201038045005"], ["سجّل للمقابلة","https://forms.gle/3nTrNw14R7fzNaza9"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7251"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
