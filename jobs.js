@@ -661,7 +661,14 @@ window.WZ_JOBS = [
     postedAt: "2026-12-25", expires: "2027-01-08",
     posted: "نزلت يوم الجمعة 25 ديسمبر 2026 على قناة Telegram عامة",
     cta: "ابعت الـCV واتساب", href: "https://wa.me/201099446288",
-    routes: [["ابعت الـCV واتساب","https://wa.me/201099446288"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7249"]] }
+    routes: [["ابعت الـCV واتساب","https://wa.me/201099446288"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7249"]] },
+  { gov: "cairo", level: "fresh", title: "تسويق ميداني لمدة 7 أيام (Shop Forsa)", company: "منصة شوب فرصة (Shop Forsa)", field: "sales", fieldLabel: "تسويق ميداني",
+    city: "Cairo", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7250"],
+    facts: [["المكان","مدينة نصر، القاهرة"], ["المدة","7 أيام فقط من تاريخ بدء العمل أو بدء التوزيع، بمواعيد مرنة"], ["المهام","زيارة المحلات التجارية في مدينة نصر، توزيع إعلانات شوب فرصة المطبوعة، شرح فكرة المنصة لأصحاب المحلات، وتشجيع التجار على التسجيل ومساعدتهم في الخطوات"], ["المقابل","أجر يومي بالاتفاق"], ["الشروط","طلبة جامعات، حسن المظهر ولبق ومقنع، جدية والتزام — مش شرط خبرة"], ["واتساب","01156940010 (ابعت الاسم والسن والكلية والجامعة ومنطقة السكن)"], ["English","Shop Forsa is hiring university students for field marketing in Nasr City, Cairo, for seven days only from the start of work, with flexible hours. The work is visiting shops, handing out Shop Forsa printed ads, explaining the platform to shop owners and helping traders register. Pay is a daily wage by agreement. Applicants should be presentable, persuasive and committed, with no experience required. Send your name, age, college and university, and area of residence on WhatsApp 01156940010."]],
+    postedAt: "2026-12-26", expires: "2027-01-09",
+    posted: "نزلت يوم السبت 26 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "ابعت بياناتك واتساب", href: "https://wa.me/201156940010",
+    routes: [["ابعت بياناتك واتساب","https://wa.me/201156940010"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7250"]] }
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
