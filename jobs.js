@@ -675,7 +675,22 @@ window.WZ_JOBS = [
     postedAt: "2026-12-26", expires: "2027-01-09",
     posted: "نزلت يوم السبت 26 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم واتساب", href: "https://wa.me/201273825851",
-    routes: [["كلمهم واتساب","https://wa.me/201273825851"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23725"]] }
+    routes: [["كلمهم واتساب","https://wa.me/201273825851"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23725"]] },
+  { gov: "cairo", level: "fresh", title: "كول سنتر أكونت عربي (Chat & Calls) — يوم مفتوح في راية", company: "شركة راية (Raya) — برج التطبيقيين، العباسية", field: "admin", fieldLabel: "خدمة عملاء ومراكز اتصال",
+    city: "Cairo", source: ["Telegram: ELHR_ElFarfosh_Rizk", "https://t.me/ELHR_ElFarfosh_Rizk/7253"],
+    facts: [["المكان","العباسية، برج التطبيقيين، الدور 12 — شركة راية، اسأل على HR هاجر إيهاب"], ["اليوم المفتوح","الاتنين والتلات 28 و29 ديسمبر 2026، من 11 صباحًا لـ2 الظهر — تعالي بالبطاقة على طول"], ["الراتب (حسب الإعلان)","9,000 جنيه"], ["الشغل","أكونت عربي Chat & Calls لمجال البنوك، شيفتات متغيرة ويومين إجازة"], ["الشروط","بدون خبرة أو لغة، للطلبة فرقة رابعة والخريجين — ولاد فقط، والخريجين لازم يكون عندهم موقف محدد من التجنيد"], ["واتساب","01027779545 (HR Hagar Ehab)"], ["English","Raya CX is holding open hiring days on Monday and Tuesday 28 and 29 December 2026, from 11 am to 2 pm, at Raya, Al-Tatbikien tower, 12th floor, Abbasia, Cairo. The role is an Arabic account call center agent (chat and calls) in the banking field, with a 9,000 EGP salary and rotating shifts with two days off. No experience or English is required, and it is open to fourth-year students and graduates. Males only, and graduates need a clear military service status. Walk in with your national ID and ask for HR Hagar Ehab. WhatsApp 01027779545."]],
+    postedAt: "2026-12-27", expires: "2026-12-29",
+    posted: "نزلت يوم الأحد 27 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم واتساب", href: "https://wa.me/201027779545",
+    routes: [["كلمهم واتساب","https://wa.me/201027779545"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7253"]] },
+  { gov: "matrouh", title: "مسئول سوشيال ميديا ومدير صفحة — شركة العرّاب للمقاولات", company: "شركة العرّاب للمقاولات العامة والتوريدات", field: "sales", fieldLabel: "ماركتنج وإعلانات رقمية",
+    city: "Ras El Hekma", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21354"],
+    facts: [["المكان","رأس الحكمة"], ["الوظيفة","مسئول سوشيال ميديا / مدير صفحة — إدارة صفحة الشركة وصفحة المدير"], ["المهام","نشر محتوى يومي عن أعمال الشركة والمقاولات، الترويج للصفحات وزيادة التفاعل والمتابعين، الرد على رسائل وتعليقات العملاء، وعمل إعلانات ممولة واستهداف العملاء"], ["الشروط","خبرة لا تقل عن 4 سنوات في إدارة صفحات فيسبوك، خبرة في الإعلانات الممولة، وقدرة على كتابة محتوى احترافي"], ["واتساب","01016367421 (واتساب أو اتصال)"], ["English","Al-Arrab for General Contracting and Supplies is hiring a social media officer and page manager in Ras El Hekma. The job covers running the company Facebook page and the manager's page, posting daily content about the company's contracting and supply work, promoting the pages and growing engagement and followers, replying to customer messages and comments, and running paid ad campaigns with audience targeting. Applicants need at least four years of experience managing Facebook pages, paid ads experience, and the ability to write professional, engaging content. Apply by WhatsApp or phone on 01016367421."]],
+    postedAt: "2026-12-27", expires: "2027-01-10",
+    posted: "نزلت يوم الأحد 27 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم واتساب", href: "https://wa.me/201016367421",
+    routes: [["كلمهم واتساب","https://wa.me/201016367421"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21354"]] },
+
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
