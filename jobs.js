@@ -697,6 +697,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الأحد 27 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم واتساب", href: "https://wa.me/966536841005",
     routes: [["كلمهم واتساب","https://wa.me/966536841005"], ["إيميل التقديم","mailto:bikemobilewash@gmail.com"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21355"]] },
+  { gov: "cairo", title: "Bilingual Customer Service (إسباني/فرنسي/برتغالي) — TTEC", company: "TTEC", field: "admin", fieldLabel: "خدمة عملاء ومراكز اتصال",
+    city: "Cairo", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21358"],
+    facts: [["المكان","المعادي، القاهرة — الشغل من مقر الشركة"], ["الوظائف والمرتب (حسب الإعلان)","إسباني + إنجليزي لحد 28,000 جنيه، فرنسي + إنجليزي لحد 28,000 جنيه، وبرتغالي + إنجليزي لحد 42,000 جنيه"], ["الشروط","مستوى إنجليزي B1+ أو B2+، خبرة خدمة عملاء 6 شهور على الأقل (إلزامي)، خريجين بنين وبنات، والبنين لازم موقف تجنيد واضح"], ["واتساب","01030571189"], ["English","TTEC is hiring bilingual customer service agents in Maadi, Cairo: Spanish plus English and French plus English up to 28,000 EGP, and Portuguese plus English up to 42,000 EGP, with pay depending on the language and account. Requirements are an English level of B1+ or B2+, at least six months of customer service experience (mandatory), graduates only, men and women, and men must have a clear military service status. Send a message on WhatsApp 01030571189."]],
+    postedAt: "2026-12-27", expires: "2027-01-10",
+    posted: "نزلت يوم الأحد 27 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم واتساب", href: "https://wa.me/201030571189",
+    routes: [["كلمهم واتساب","https://wa.me/201030571189"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21358"]] },
 
 ];
 
