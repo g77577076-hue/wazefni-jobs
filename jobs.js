@@ -690,6 +690,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الأحد 27 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم واتساب", href: "https://wa.me/201016367421",
     routes: [["كلمهم واتساب","https://wa.me/201016367421"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21354"]] },
+  { gov: "remote", title: "خدمة عملاء وحجوزات عن بُعد (واتساب) — منصة بايك", company: "بايك (Bike) — منصة غسيل سيارات متنقل، القصيم، السعودية", field: "sales", fieldLabel: "خدمة عملاء",
+    city: "Remote", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21355"],
+    facts: [["المكان","عن بُعد من مصر — الشركة في القصيم بالسعودية، والشغل كله على واتساب"], ["الوظيفة","خدمة عملاء وحجوزات — الرد على العملاء على واتساب بلهجة سعودية"], ["المهام","إقناع العميلة المترددة وتحويلها لاشتراك مدفوع، استقبال الحجوزات وتأكيدها، توزيع الطلبات على الكباتن ومتابعة التنفيذ، وتقرير يومي"], ["المرتب (حسب الإعلان)","500–900 ريال شهريًا حسب الخبرة، وسقف نهائي"], ["الشروط","إقامة في مصر وتفرغ تام بدون عمل موازي، تغطية صباح ومساء بتوقيت السعودية، خبرة خدمة عملاء أو مبيعات واتساب، إنترنت ثابت وجهاز مناسب — والوظيفة للبنات فقط"], ["للتقديم","واتساب +966536841005 أو إيميل bikemobilewash@gmail.com — ابعت خبرتك، آخر وظيفة وتاريخ تركها، تأكيد تفرغك، أوقات تغطيتك، والراتب المطلوب بالريال"], ["English","Bike, a mobile car wash platform in Qassim, Saudi Arabia, is hiring a remote female customer service and bookings agent to work from Egypt. The job is replying to customers on WhatsApp in a Saudi dialect, convincing hesitant customers to move to a paid subscription, taking and confirming bookings, assigning orders to captains and following up delivery, plus a daily report. Pay is 500 to 900 SAR a month depending on experience, with a final cap. Applicants must live in Egypt, be fully available with no other job, cover morning and evening shifts on Saudi time, have customer service or WhatsApp sales experience, and have stable internet and a suitable device. Send your experience, last job and leaving date, confirmation of availability, coverage hours and expected salary in SAR on WhatsApp +966536841005 or bikemobilewash@gmail.com."]],
+    postedAt: "2026-12-27", expires: "2027-01-10",
+    posted: "نزلت يوم الأحد 27 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم واتساب", href: "https://wa.me/966536841005",
+    routes: [["كلمهم واتساب","https://wa.me/966536841005"], ["إيميل التقديم","mailto:bikemobilewash@gmail.com"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21355"]] },
 
 ];
 
