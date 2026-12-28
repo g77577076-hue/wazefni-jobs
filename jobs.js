@@ -746,6 +746,14 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الاثنين 28 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم واتساب", href: "https://wa.me/201118877201",
     routes: [["كلمهم واتساب","https://wa.me/201118877201"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7258"]] },
+  { gov: "cairo", level: "fresh", title: "Call Center وSales لحساب فندقي — LTS (شيراتون)", company: "LTS", field: "admin", fieldLabel: "خدمة عملاء ومراكز اتصال",
+    city: "Cairo", source: ["Telegram: ELHR_ElFarfosh_Rizk", "https://t.me/ELHR_ElFarfosh_Rizk/7261"],
+    facts: [["المكان","شيراتون — القاهرة"], ["الوظيفة الأولى","Call Center: مرتب 14,000 جنيه أول 4 شهور وبعدها 18,000، بدون خبرة، شيفت ثابت، ويومين إجازة، وتأمين طبي واجتماعي، ومواصلات من البيت للشغل للبنات"], ["الوظيفة التانية","Sales: أساسي 16,000 جنيه + كوميشن يصل لـ12,000 صافي، بشرط خبرة مبيعات 3 شهور على الأقل، شيفت ليلي، ويومين إجازة متغيرين"], ["الشروط","إنجليزي B2 أو B2+، ومتاح للخريجين والطلبة واللي سايبين الدراسة وسنة الجاب"], ["واتساب","01011172917 — ابعت رسالة وحدد الوظيفة اللي تهمك"], ["English","LTS is hiring for a hotel account in Sheraton, Cairo, for call center and sales roles. English at B2 or B2+ level. Call center pays 14,000 EGP for the first four months and 18,000 after, with no experience required, a fixed shift, two days off, medical and social insurance, door-to-door transport for women, and fast promotion. Sales pays a 16,000 EGP basic plus commission up to 12,000 EGP net, needs at least three months of sales experience, and runs an overnight shift with two rotational days off. The jobs are open to graduates, undergraduates, dropouts and gap-year students. Send a message on WhatsApp 01011172917 and say which role you want."]],
+    postedAt: "2026-12-28", expires: "2027-01-11",
+    posted: "نزلت يوم الاثنين 28 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم واتساب", href: "https://wa.me/201011172917",
+    routes: [["كلمهم واتساب","https://wa.me/201011172917"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7261"]] },
+
 ];
 
 // ليبل التاريخ بيتحسب أوتوماتيك من أحدث وظيفة منشورة (postedAt) — مش يدوي، عشان مايتأخرش عن المحتوى
