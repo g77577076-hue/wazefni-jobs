@@ -787,6 +787,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الثلاثاء 29 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم واتساب", href: "https://wa.me/201271999446",
     routes: [["كلمهم واتساب","https://wa.me/201271999446"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7275"]] },
+  { gov: "cairo", level: "fresh", title: "برنامج تدريب حديثي التخرج EVOLVE 2027 — البنك المركزي المصري", company: "البنك المركزي المصري (Central Bank of Egypt)", field: "accounting", fieldLabel: "بنوك وتدريب حديثي التخرج",
+    city: "Cairo", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21378"],
+    facts: [["المكان","القاهرة — البنك المركزي المصري"], ["البرنامج","EVOLVE 2027 — برنامج تدريب لحديثي التخرج"], ["الشروط","متاح لخريجي دفعات 2025 و2026، ولجميع التخصصات"], ["آخر موعد","الاثنين 4 يناير 2027"], ["التقديم","من لينك التقديم الرسمي بتاع البنك المركزي على نظام Taleo"], ["English","The Central Bank of Egypt has opened applications for its EVOLVE 2027 graduate training programme. It is open to graduates of the 2025 and 2026 classes from all specialisations, and is aimed at fresh graduates. The deadline is Monday 4 January 2027. Apply through the Central Bank of Egypt's official careers page on Taleo."]],
+    postedAt: "2026-12-29", expires: "2027-01-04",
+    posted: "نزلت يوم الثلاثاء 29 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "قدّم على لينك البنك", href: "https://cbe.taleo.net/careersection/cbe_ex/jobsearch.ftl?lang=en",
+    routes: [["قدّم على لينك البنك المركزي","https://cbe.taleo.net/careersection/cbe_ex/jobsearch.ftl?lang=en"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21378"]] },
 
 ];
 
