@@ -760,6 +760,20 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الاثنين 28 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم واتساب", href: "https://wa.me/201111392331",
     routes: [["كلمهم واتساب","https://wa.me/201111392331"], ["واتساب تاني","https://wa.me/201141901360"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23735"]] },
+  { title: "عمال بوفيه — شركة أحمد السلاب (6 أكتوبر والتجمع)", company: "شركة أحمد السلاب", field: "hospitality", fieldLabel: "مطاعم وخدمات",
+    city: "Egypt", source: ["Telegram: jobs233", "https://t.me/jobs233/4741"],
+    facts: [["المكان","فرع 6 أكتوبر وفرع التجمع الأول"], ["الراتب (حسب الإعلان)","من 8,000 لـ9,000 جنيه"], ["المواعيد","من 10 صباحًا لـ10 مساءً، أو من 9 صباحًا لـ9 مساءً"], ["المميزات","تأمين طبي واجتماعي، منح موسمية، وحوافز سنوية"], ["الشروط","موقف نهائي من التجنيد، والحد الأقصى للسن 40 سنة"], ["واتساب","01030557753 — ابعت كلمة (عامل بوفيه)"], ["English","Ahmed El Sallab is hiring buffet workers for its 6 October and First Settlement (Tagamoa) branches. Pay is 8,000 to 9,000 EGP, with shifts from 10 am to 10 pm or from 9 am to 9 pm. Benefits are medical and social insurance, seasonal grants and annual incentives. Applicants must have a final military service status and be 40 or under. Send the words buffet worker on WhatsApp 01030557753."]],
+    postedAt: "2026-12-29", expires: "2027-01-12",
+    posted: "نزلت يوم الثلاثاء 29 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم واتساب", href: "https://wa.me/201030557753",
+    routes: [["كلمهم واتساب","https://wa.me/201030557753"], ["الإعلان الأصلي على Telegram","https://t.me/jobs233/4741"]] },
+  { gov: "sharqia", title: "مسؤولو ومدراء مبيعات — 3M Vision Security (الزقازيق)", company: "شركة 3M Vision Security", field: "sales", fieldLabel: "مبيعات",
+    city: "Zagazig", source: ["Telegram: jobsforegyptian", "https://t.me/jobsforegyptian/23737"],
+    facts: [["المكان","الزقازيق، شارع صلاح سالم، أمام بنك CIB"], ["الوظائف","مسؤولة مبيعات من مقر الشركة، مدير مبيعات، ومسؤول مبيعات خارجي"], ["الشروط","خبرة فعلية في المبيعات أو في نفس المجال، الجدية والالتزام، والقدرة على العمل ضمن فريق، مع التفرغ التام"], ["واتساب","01062801211"], ["English","3M Vision Security in Zagazig is hiring an in-office sales officer, a sales manager and a field sales officer at Salah Salem Street, opposite CIB bank. Applicants need real sales experience, preferably in the same field, seriousness and commitment, the ability to work in a team, and full availability for the job. Apply on WhatsApp 01062801211."]],
+    postedAt: "2026-12-29", expires: "2027-01-12",
+    posted: "نزلت يوم الثلاثاء 29 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم واتساب", href: "https://wa.me/201062801211",
+    routes: [["كلمهم واتساب","https://wa.me/201062801211"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23737"]] },
 
 ];
 
