@@ -774,6 +774,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الثلاثاء 29 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم واتساب", href: "https://wa.me/201062801211",
     routes: [["كلمهم واتساب","https://wa.me/201062801211"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23737"]] },
+  { gov: "giza", title: "سائق باص — شركة أحمد السلاب (صفط اللبن)", company: "شركة أحمد السلاب", field: "admin", fieldLabel: "خدمات ونقل",
+    city: "Giza", source: ["Telegram: jobs233", "https://t.me/jobs233/4742"],
+    facts: [["المكان","استلام وتسليم الباص من منطقة صفط اللبن، والعمل توصيل موظفي الشركة"], ["الشروط","رخصة قيادة مهنية درجة تانية، وخبرة في قيادة الباصات وتوصيل الموظفين"], ["الراتب (حسب الإعلان)","12,000 جنيه شهريًا"], ["المواعيد","10 ساعات عمل يوميًا، وإجازة يوم واحد أسبوعيًا"], ["المميزات","تأمين طبي واجتماعي على حساب الشركة، وحوافز سنوية"], ["ملاحظة","مفيش سكن للمغتربين"], ["واتساب","01033314043 — واتساب فقط"], ["English","Ahmed El Sallab is hiring a bus driver to transport the company's employees. Applicants need a second-degree professional driving licence and experience driving buses and transporting staff. The bus is collected and handed over in Saft El Laban. Pay is 12,000 EGP a month for ten working hours a day with one day off a week, with medical and social insurance paid by the company and annual incentives. No housing is provided for people from outside the area. Apply by WhatsApp only on 01033314043."]],
+    postedAt: "2026-12-29", expires: "2027-01-12",
+    posted: "نزلت يوم الثلاثاء 29 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم واتساب", href: "https://wa.me/201033314043",
+    routes: [["كلمهم واتساب","https://wa.me/201033314043"], ["الإعلان الأصلي على Telegram","https://t.me/jobs233/4742"]] },
 
 ];
 
