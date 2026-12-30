@@ -717,6 +717,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الثلاثاء 29 ديسمبر 2026 على قناة Telegram عامة",
     cta: "قدّم على لينك البنك", href: "https://cbe.taleo.net/careersection/cbe_ex/jobsearch.ftl?lang=en",
     routes: [["قدّم على لينك البنك المركزي","https://cbe.taleo.net/careersection/cbe_ex/jobsearch.ftl?lang=en"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21378"]] },
+  { gov: "cairo", title: "مدير موقع (Site Manager) — شركة إنرشيا، موقع البنك العربي الأفريقي، التجمع الخامس", company: "شركة إنرشيا (Inertia) — موقع البنك العربي الأفريقي، التجمع الخامس", field: "admin", fieldLabel: "إدارة وتشغيل مواقع",
+    city: "Cairo", source: ["Telegram: الفرفوش للتوظيف (ELHR_ElFarfosh_Rizk)", "https://t.me/ELHR_ElFarfosh_Rizk/7278"],
+    facts: [["المكان","مقر البنك العربي الأفريقي — التجمع الخامس، القاهرة"], ["الوظيفة","مدير موقع في مجال Soft Services: قيادة فريق الموقع، متابعة جودة الخدمات ومؤشرات الأداء، وإدارة التشغيل اليومي والتنسيق مع إدارة البنك"], ["الشروط","خبرة في إدارة المواقع أو تشغيل الـ Soft Services، إجادة Excel والتقارير، ومهارات قوية في القيادة والتواصل — ويفضل خبرة سابقة بالبنوك"], ["التعيين","تعيين مباشر على شركة إنرشيا + راتب ثابت وتأمينات"], ["التقديم","ابعت الـ CV على واتساب 01017909090 واكتب في الرسالة «مدير موقع – بنك التجمع الخامس»"], ["واتساب","01017909090"], ["English","Inertia is hiring a Site Manager for the Arab African International Bank premises in the Fifth Settlement, Cairo, in soft services. The role leads the site team, follows up service quality and performance indicators, runs day-to-day operations and coordinates with the bank's management. Applicants need experience managing sites or running soft services, good Excel and reporting skills, and strong leadership and communication, with previous bank experience preferred. It is a direct hire on Inertia with a fixed salary and social insurance. Send your CV on WhatsApp 01017909090 with Site Manager – Fifth Settlement Bank in the message."]],
+    postedAt: "2026-12-30", expires: "2027-01-13",
+    posted: "نزلت يوم الأربعاء 30 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم واتساب", href: "https://wa.me/201017909090",
+    routes: [["كلمهم واتساب","https://wa.me/201017909090"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7278"]] },
 
 ];
 
