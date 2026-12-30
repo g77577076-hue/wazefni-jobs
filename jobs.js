@@ -781,6 +781,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الأربعاء 30 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم واتساب", href: "https://wa.me/201005011198",
     routes: [["كلمهم واتساب","https://wa.me/201005011198"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23741"]] },
+  { gov: "giza", title: "مبيعات داخلية (Sales Indoor) — مجموعة أحمد السلاب، أكتوبر والمعادي", company: "مجموعة أحمد السلاب", field: "sales", fieldLabel: "مبيعات داخلية ومعارض",
+    city: "Giza", source: ["Telegram: Jobs233", "https://t.me/jobs233/4743"],
+    facts: [["المكان","أكتوبر أو المعادي"], ["الوظيفة","Sales Indoor — مبيعات داخلية"], ["الشروط","خريجين مؤهل عالي (ولاد وبنات)، وخبرة في المبيعات"], ["الراتب (حسب الإعلان)","راتب ثابت من 7,700 لـ 9,000 جنيه + كوميشن يوصل لـ 15,000"], ["المميزات","تأمين طبي واجتماعي ومنح موسمية"], ["المواعيد","9 ساعات عمل متغيرة، ويوم إجازة في الأسبوع متغير"], ["التقديم","ابعت كلمة «سيلز اكتوبر» على واتساب 01030557753"], ["واتساب","01030557753"], ["English","Ahmed El Sallab Group is hiring indoor sales staff for its October and Maadi locations. Applicants must be graduates with a higher qualification, men or women, with sales experience. Pay is a fixed 7,700 to 9,000 EGP plus commission reaching 15,000, with medical and social insurance and seasonal grants. Work is nine variable hours a week with one variable day off. Send the word Selz October on WhatsApp 01030557753."]],
+    postedAt: "2026-12-30", expires: "2027-01-13",
+    posted: "نزلت يوم الأربعاء 30 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم واتساب", href: "https://wa.me/201030557753",
+    routes: [["كلمهم واتساب","https://wa.me/201030557753"], ["الإعلان الأصلي على Telegram","https://t.me/jobs233/4743"]] },
 
 ];
 
