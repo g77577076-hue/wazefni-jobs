@@ -788,6 +788,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الأربعاء 30 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم واتساب", href: "https://wa.me/201030557753",
     routes: [["كلمهم واتساب","https://wa.me/201030557753"], ["الإعلان الأصلي على Telegram","https://t.me/jobs233/4743"]] },
+  { title: "دعم فني وFTTH وGSM — WE (المصرية للاتصالات)، مدينة نصر والدقي والإسكندرية", company: "WE — المصرية للاتصالات (Telecom Egypt)", field: "admin", fieldLabel: "خدمة عملاء ومراكز اتصال",
+    city: "Egypt", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21386"],
+    facts: [["المكان","مدينة نصر، الدقي، والإسكندرية"], ["الأكونتات المتاحة","Technical Support، وFTTH (فايبر)، وGSM Post Paid"], ["الراتب (حسب الإعلان)","7,400 جنيه صافي، وتوصل لـ 8,500 مع البونص، وبدل للشيفتات الليلية"], ["المميزات","تدريب مدفوع من أول يوم، إنترفيو وتدريب أونلاين، تأمين طبي واجتماعي، يومين إجازة في الأسبوع، و9 ساعات عمل منها ساعة بريك — والتقديم مجاني 100% بدون أي رسوم"], ["الشروط","خريجين مؤهل عالي أو معهد 4 سنين، السن بحد أقصى 35 سنة، مستوى إنجليزي جيد، وموقف واضح من التجنيد للذكور"], ["التقديم","سجّل بياناتك من الفورم، وللاستفسار واتساب 01550451089 — HR محمد جمال"], ["واتساب","01550451089"], ["English","WE, Telecom Egypt, is hiring for technical support, FTTH fiber and GSM post-paid accounts at its Nasr City, Dokki and Alexandria sites. Pay is 7,400 EGP net, up to 8,500 with bonuses, plus an overnight shift allowance. Benefits include paid training from day one, online interviews and training, medical and social insurance, two days off a week, and nine working hours including a one-hour break. Applying is completely free. Applicants must be graduates of higher education or a four-year institute, aged 35 or under, with a good English level, and male applicants need a clear military service status. Register through the form, or WhatsApp 01550451089, HR Mohamed Gamal."]],
+    postedAt: "2026-12-30", expires: "2027-01-13",
+    posted: "نزلت يوم الأربعاء 30 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "سجّل في الفورم", href: "https://forms.gle/zGuyrGUZZZRRGE3y8",
+    routes: [["سجّل في الفورم","https://forms.gle/zGuyrGUZZZRRGE3y8"], ["كلمهم واتساب","https://wa.me/201550451089"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21386"]] },
 
 ];
 
