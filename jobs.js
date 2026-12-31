@@ -753,6 +753,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الخميس 31 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم واتساب", href: "https://wa.me/201118877201",
     routes: [["كلمهم واتساب","https://wa.me/201118877201"], ["الإعلان الأصلي على Telegram","https://t.me/ELHR_ElFarfosh_Rizk/7283"]] },
+  { gov: "cairo", title: "مديرة العلاقات العامة (PR Manager) — شركة VANTAGE، التجمع الخامس", company: "شركة VANTAGE", field: "admin", fieldLabel: "إدارة وعلاقات عامة",
+    city: "Cairo", source: ["Telegram: وظائف مصر (jobsforegyptian)", "https://t.me/jobsforegyptian/23743"],
+    facts: [["المكان","القاهرة — التجمع الخامس"], ["الوظيفة","مديرة العلاقات العامة (Public Relations Manager)"], ["الراتب (حسب الإعلان)","راتب شهري ثابت 20,000 جنيه + بدل يومي ثابت 1,200 جنيه + حوافز ومكافآت شهرية 23%"], ["المواعيد","من 10 صباحًا لـ 5 مساءً، 5 أيام عمل في الأسبوع، والإجازة الجمعة والسبت"], ["التقديم","استقبال طلبات الترشح حصريًا على واتساب الرقم الرسمي 01132187030"], ["واتساب","01132187030"], ["English","VANTAGE in the Fifth Settlement, Cairo is hiring a Public Relations Manager. The package is a fixed 20,000 EGP monthly salary plus a fixed 1,200 EGP daily allowance and 23 percent monthly incentives. Working hours are 10 AM to 5 PM, five days a week, with Fridays and Saturdays off. Applications are received exclusively on the official WhatsApp number 01132187030."]],
+    postedAt: "2026-12-31", expires: "2027-01-14",
+    posted: "نزلت يوم الخميس 31 ديسمبر 2026 على قناة Telegram عامة",
+    cta: "كلمهم واتساب", href: "https://wa.me/201132187030",
+    routes: [["كلمهم واتساب","https://wa.me/201132187030"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23743"]] },
 
 ];
 
