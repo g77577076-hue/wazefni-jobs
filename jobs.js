@@ -809,6 +809,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الجمعة 1 يناير 2027 على قناة Telegram عامة (نشرة وزارة العمل — عدد يناير 2027)",
     cta: "كلمهم واتساب", href: "https://wa.me/201065979569",
     routes: [["كلمهم واتساب","https://wa.me/201065979569"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23788"]] },
+  { gov: "qena", title: "25 مهندس موقع ومكتب فني — الشركة الهاشمية للمقاولات، يوم توظيف بنقابة المهندسين بقنا", company: "الشركة الهاشمية للمقاولات والأعمال المتكاملة", field: "engineering", fieldLabel: "هندسة ومقاولات",
+    city: "Qena", source: ["Telegram: وظائف مصر (jobsmasr)", "https://t.me/jobsmasr/11226"],
+    facts: [["المكان","مشروعات الشركة في قنا الجديدة وطيبة الجديدة — ومكان المقابلات: مقر نقابة المهندسين الفرعية بقنا"], ["الوظائف","25 مهندسًا: مهندسو موقع ومهندسو مكتب فني، تخصصات مدنية ومعمارية وكهربائية"], ["الشروط","خبرة من 3 لـ 7 سنوات، مع توفير سكن وانتقالات"], ["المقابلات","السبت 9 يناير 2027 الساعة 6 مساءً في مقر نقابة المهندسين الفرعية بقنا"], ["التقديم","ابعت السيرة الذاتية وشهادات الخبرة على واتساب فقط 01114549598، وهات نسخة مطبوعة يوم المقابلة"], ["واتساب","01114549598"], ["English","Al Hashimiya for Contracting and Integrated Works, with the Qena Engineers Syndicate employment committee, is hiring 25 engineers for its projects in New Qena and New Tiba. Roles are site engineers and technical office engineers in civil, architectural and electrical disciplines, requiring three to seven years of experience, with housing and transport provided. Interviews are on Saturday 9 January 2027 at 6 PM at the Qena Engineers Syndicate. Send your CV and experience certificates on WhatsApp only to 01114549598, and bring a printed copy on the interview day."]],
+    postedAt: "2027-01-01", expires: "2027-01-09",
+    posted: "نزلت يوم الجمعة 1 يناير 2027 على قناة Telegram عامة",
+    cta: "كلمهم واتساب", href: "https://wa.me/201114549598",
+    routes: [["كلمهم واتساب","https://wa.me/201114549598"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11226"]] },
 
 ];
 
