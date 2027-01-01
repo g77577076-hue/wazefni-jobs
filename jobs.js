@@ -816,6 +816,20 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الجمعة 1 يناير 2027 على قناة Telegram عامة",
     cta: "كلمهم واتساب", href: "https://wa.me/201114549598",
     routes: [["كلمهم واتساب","https://wa.me/201114549598"], ["الإعلان الأصلي على Telegram","https://t.me/jobsmasr/11226"]] },
+  { gov: "cairo", title: "كاشير ومنسق ممرات وشيفات وأفراد أمن — لولو هايبر ماركت، التجمع الأول", company: "لولو هايبر ماركت، التجمع الأول — القاهرة", field: "sales", fieldLabel: "بيع تجزئة وسوبر ماركت",
+    city: "Cairo", source: ["Telegram: وظائف مصر (jobsforegyptian)", "https://t.me/jobsforegyptian/23768"],
+    facts: [["المكان","التجمع الأول — بجوار أكاديمية الشرطة"], ["الوظائف","كاشير (30)، منسق ممرات (30)، جزار (20)، بائع خضار وفاكهة (20)، شيف أجبان (20)، فرد أمن (20)، سمالك (10)، مسؤول استلامات (5)، شيف مشويات (5)، شيف بقالي (5)، شيف عصائر (5)، شيف سلطات (5)، شيف فول وطعمية (5)، خباز أفرنجي (5)، شيف حلواني غربي (5)، خباز بلدي (5)"], ["الشروط","مؤهل عالي أو متوسط، وخبرة 3 سنوات في المجال"], ["ملاحظة","يُراعى تطبيق الحد الأدنى للأجور ويزيد حسب الخبرة"], ["التقديم","01102026306 — اتصال أو واتساب"], ["واتساب","01102026306"], ["English","Lulu Hypermarket at the First Settlement, next to the Police Academy in Cairo, is hiring at scale: 30 cashiers, 30 aisle coordinators, 20 butchers, 20 fruit and vegetable sellers, 20 cheese chefs, 20 security guards, 10 fishmongers, 5 receiving officers, and chefs for grills, groceries, juices, salads, foul and falafel, plus 5 European bakers, 5 western pastry chefs and 5 baladi bakers. Applicants need a higher or intermediate qualification and three years of experience in the field. The minimum wage applies and pay rises with experience. Call or WhatsApp 01102026306."]],
+    postedAt: "2027-01-01", expires: "2027-01-15",
+    posted: "نزلت يوم الجمعة 1 يناير 2027 على قناة Telegram عامة (نشرة وزارة العمل — عدد يناير 2027)",
+    cta: "كلمهم واتساب", href: "https://wa.me/201102026306",
+    routes: [["كلمهم واتساب","https://wa.me/201102026306"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23768"]] },
+  { gov: "dakahlia", title: "مندوبي بيع وخدمة عملاء — غاليكو للصناعات البلاستيكية، السنبلاوين", company: "غاليكو للصناعات البلاستيكية، السنبلاوين — الدقهلية", field: "sales", fieldLabel: "مبيعات وخدمة عملاء",
+    city: "Dakahlia", source: ["Telegram: وظائف مصر (jobsforegyptian)", "https://t.me/jobsforegyptian/23778"],
+    facts: [["المكان","السنبلاوين — محافظة الدقهلية"], ["الوظائف","مندوب بيع (15) + مندوب خدمة عملاء (15)"], ["الشروط","مؤهل متوسط، والسن من 20 لـ 35 سنة"], ["ملاحظة","يُراعى تطبيق الحد الأدنى للأجور ويزيد حسب الخبرة"], ["التقديم","01002135085 — اتصال أو واتساب"], ["واتساب","01002135085"], ["English","Galico for Plastic Industries in Senbellawein, Dakahlia is hiring 15 sales representatives and 15 customer service representatives. Applicants need an intermediate qualification and must be aged 20 to 35. The minimum wage applies and pay rises with experience. Call or WhatsApp 01002135085."]],
+    postedAt: "2027-01-01", expires: "2027-01-15",
+    posted: "نزلت يوم الجمعة 1 يناير 2027 على قناة Telegram عامة (نشرة وزارة العمل — عدد يناير 2027)",
+    cta: "كلمهم واتساب", href: "https://wa.me/201002135085",
+    routes: [["كلمهم واتساب","https://wa.me/201002135085"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23778"]] },
 
 ];
 
