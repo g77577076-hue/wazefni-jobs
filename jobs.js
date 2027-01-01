@@ -830,6 +830,20 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الجمعة 1 يناير 2027 على قناة Telegram عامة (نشرة وزارة العمل — عدد يناير 2027)",
     cta: "كلمهم واتساب", href: "https://wa.me/201002135085",
     routes: [["كلمهم واتساب","https://wa.me/201002135085"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23778"]] },
+  { gov: "gharbia", title: "سائقين رخصة أولى — النور جروب، كفر الزيات", company: "النور جروب — كفر الزيات، الغربية", field: "admin", fieldLabel: "خدمات ونقل",
+    city: "Gharbia", source: ["Telegram: وظائف مصر (jobsforegyptian)", "https://t.me/jobsforegyptian/23788"],
+    facts: [["المكان","كفر الزيات — أمام مجمع المدارس، محافظة الغربية"], ["الوظيفة","سائق (10) برخصة أولى"], ["الشروط","مؤهل عالي أو متوسط، ورخصة قيادة أولى"], ["الراتب (حسب الإعلان)","12,000 جنيه"], ["التقديم","01095558872 — اتصال أو واتساب"], ["واتساب","01095558872"], ["English","Al Nour Group in Kafr El Zayat, Gharbia is hiring ten drivers with a first-degree licence, in front of the schools complex. Applicants need a higher or intermediate qualification. Pay is 12,000 EGP. Call or WhatsApp 01095558872."]],
+    postedAt: "2027-01-01", expires: "2027-01-15",
+    posted: "نزلت يوم الجمعة 1 يناير 2027 على قناة Telegram عامة (نشرة وزارة العمل — عدد يناير 2027)",
+    cta: "كلمهم واتساب", href: "https://wa.me/201095558872",
+    routes: [["كلمهم واتساب","https://wa.me/201095558872"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23788"]] },
+  { gov: "giza", title: "مضيفي استقبال ومطاعم وطباخين وفنيي تبريد — مايند لإدارة المطاعم السياحية، المهندسين", company: "مايند لإدارة المطاعم السياحية، المهندسين", field: "hospitality", fieldLabel: "فنادق ومطاعم",
+    city: "Giza", source: ["Telegram: وظائف مصر (jobsforegyptian)", "https://t.me/jobsforegyptian/23768"],
+    facts: [["المكان","28 شارع الإسراء — المهندسين، الجيزة"], ["الوظائف","مضيف استقبال (25)، مضيف مطعم (60)، طباخ أول (10)، طباخ ثاني (20)، مساعد رئيس قسم (10)، فني تبريد وتكييف (10)، فرد أمن (10)"], ["الشروط","مؤهل عالي أو متوسط، خبرة من 2 لـ 5 سنوات في المجال، والسن من 20 لـ 25 سنة"], ["ملاحظة","يُراعى تطبيق الحد الأدنى للأجور ويزيد حسب الخبرة"], ["التقديم","01030342010 — اتصال أو واتساب"], ["واتساب","01030342010"], ["English","Mind for Tourism Restaurant Management in Mohandessin, Giza is hiring 25 reception hosts, 60 restaurant hosts, 10 first chefs, 20 second chefs, 10 assistant section heads, 10 refrigeration and air conditioning technicians and 10 security guards. Applicants need a higher or intermediate qualification, two to five years of experience and must be aged 20 to 25. The minimum wage applies and pay rises with experience. Call or WhatsApp 01030342010."]],
+    postedAt: "2027-01-01", expires: "2027-01-15",
+    posted: "نزلت يوم الجمعة 1 يناير 2027 على قناة Telegram عامة (نشرة وزارة العمل — عدد يناير 2027)",
+    cta: "كلمهم واتساب", href: "https://wa.me/201030342010",
+    routes: [["كلمهم واتساب","https://wa.me/201030342010"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23768"]] },
 
 ];
 
