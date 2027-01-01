@@ -753,6 +753,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الخميس 31 ديسمبر 2026 على قناة Telegram عامة",
     cta: "كلمهم واتساب", href: "https://wa.me/201132187030",
     routes: [["كلمهم واتساب","https://wa.me/201132187030"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23743"]] },
+  { gov: "cairo", title: "النشرة القومية للتشغيل — وزارة العمل: 6,198 فرصة عمل (عدد يناير 2027)", company: "وزارة العمل — النشرة القومية للتشغيل", field: "admin", fieldLabel: "فرص عمل حكومية — كل التخصصات",
+    city: "Cairo", source: ["Telegram: وظائف مصر (jobsforegyptian)", "https://t.me/jobsforegyptian/23808"],
+    facts: [["المكان","مقر الوزارة: 3 شارع يوسف عباس، مدينة نصر، القاهرة — أو مديريات العمل في المحافظات"], ["العدد","6,198 فرصة عمل في العدد 42 — إصدار يناير 2027، في تخصصات ومؤهلات مختلفة"], ["التقديم","أونلاين من موقع الوزارة manpower.gov.eg، أو بالتقديم المباشر في مقر الوزارة أو مديرية العمل التابعة لمحافظتك"], ["ملاحظة","نشرة رسمية مجانية ومفيش أي رسوم على المتقدم"], ["الموقع الرسمي","https://www.manpower.gov.eg"], ["English","The Egyptian Ministry of Labour has published issue 42 of its National Employment Bulletin for January 2027, listing 6,198 job opportunities across different fields and qualification levels. Apply online at www.manpower.gov.eg, or in person at the ministry headquarters, 3 Youssef Abbas Street, Nasr City, Cairo, or at the labour directorate in your governorate. The bulletin is official and free, with no fees for applicants."]],
+    postedAt: "2027-01-01", expires: "2027-01-15",
+    posted: "نزلت يوم الجمعة 1 يناير 2027 على قناة Telegram عامة",
+    cta: "قدّم من موقع الوزارة", href: "https://www.manpower.gov.eg",
+    routes: [["قدّم من موقع الوزارة","https://www.manpower.gov.eg"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23808"]] },
 
 ];
 
