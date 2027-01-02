@@ -935,6 +935,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الجمعة 1 يناير 2027 على قناة Telegram عامة (نشرة وزارة العمل — عدد يناير 2027)",
     cta: "كلمهم واتساب", href: "https://wa.me/201090200090",
     routes: [["كلمهم واتساب","https://wa.me/201090200090"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23778"], ["واتساب الرقم الثاني","https://wa.me/201204572091"]] },
+  { gov: "suez", title: "مهندسين وفنيين ومشغلي إنتاج — شركة إي سي سي لتصنيع أوعية الضغط العالي، العين السخنة", company: "شركة إي سي سي لتصنيع أوعية الضغط العالي", field: "engineering", fieldLabel: "هندسة وصيانة",
+    city: "Suez", source: ["Telegram: وظائف مصر (jobsforegyptian)", "https://t.me/jobsforegyptian/23778"],
+    facts: [["المكان","العين السخنة — محافظة السويس"], ["الوظائف","مهندس إنتاج (3) + مهندس ميكانيكا (2) + مهندس بترول (1) + مهندس جودة (3) + مهندس كهرباء (4) + مشغل إنتاج (10) + مشغل ماكينات CNC (10) + فني تركيب وتجميع (2) + فني لحام (2) + فني كهرباء (2)"], ["الشروط","مؤهل عالي أو متوسط حسب المهنة، وخبرة من 1 لـ 3 سنوات في المجال، والسن من 18 لـ 30 سنة"], ["ملاحظة","يُراعى تطبيق الحد الأدنى للأجور ويزيد حسب الخبرة"], ["التقديم","01065979569 — اتصال أو واتساب"], ["واتساب","01065979569"], ["English","ICC for the manufacture of high-pressure vessels in Ain Sokhna, Suez, is hiring three production engineers, two mechanical engineers, a petroleum engineer, three quality engineers, four electrical engineers, ten production operators, ten CNC machine operators, two assembly technicians, two welding technicians and two electrical technicians. Qualifications are higher or intermediate depending on the role, with 1 to 3 years of experience and ages 18 to 30. Pay follows the minimum wage plus experience. Call or WhatsApp 01065979569."]],
+    postedAt: "2027-01-02", expires: "2027-01-16",
+    posted: "نزلت يوم الجمعة 1 يناير 2027 على قناة Telegram عامة (نشرة وزارة العمل — عدد يناير 2027)",
+    cta: "كلمهم واتساب", href: "https://wa.me/201065979569",
+    routes: [["كلمهم واتساب","https://wa.me/201065979569"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23778"]] },
 
 ];
 
