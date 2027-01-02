@@ -142,6 +142,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم السبت 2 يناير 2027 على قناة Freejobs5",
     cta: "قدّم على لينك البنك", href: "https://cibeg.taleo.net/careersection/cib_ex/jobdetail.ftl?job=26000398&tz=GMT%2B02%3A00&tzname=Africa%2FCairo",
     routes: [["قدّم على صفحة الوظيفة في CIB","https://cibeg.taleo.net/careersection/cib_ex/jobdetail.ftl?job=26000398&tz=GMT%2B02%3A00&tzname=Africa%2FCairo"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21406"]] },
+  { gov: "cairo", title: "Marketing Specialist — Clarisolv، القاهرة الجديدة", company: "Clarisolv", field: "sales", fieldLabel: "تسويق ومبيعات",
+    city: "Cairo", source: ["Telegram: Freejobs5", "https://t.me/Freejobs5/21408"],
+    facts: [["المكان","القاهرة الجديدة — العمل من مقر الشركة (On-site)"], ["الوظيفة","Marketing Specialist — تسويق رقمي وإدارة حملات وتخطيط محتوى"], ["الشروط","خبرة من 1 لـ 2 سنة في التسويق، فهم جيد للتسويق الرقمي والسوشيال ميديا، خبرة في تخطيط المحتوى وبحث السوق، ومهارات تواصل وتنظيم"], ["التقديم","واتساب 01127081977 أو إيميل: amira.ibrahim@clarisolv.com / hr@clarisolv.com"], ["واتساب","01127081977"], ["English","Clarisolv is hiring a Marketing Specialist in New Cairo, working on-site full time. Applicants need 1 to 2 years of marketing experience, a good understanding of digital marketing and social media platforms, knowledge of marketing strategies and campaign execution, experience in content planning and market research, and strong communication and organisational skills. Send your CV on WhatsApp 01127081977 or by email to amira.ibrahim@clarisolv.com or hr@clarisolv.com."]],
+    postedAt: "2027-01-02", expires: "2027-01-16",
+    posted: "نزلت يوم السبت 2 يناير 2027 على قناة Freejobs5",
+    cta: "كلمهم واتساب", href: "https://wa.me/201127081977",
+    routes: [["كلمهم واتساب","https://wa.me/201127081977"], ["ابعت الـ CV على الإيميل","mailto:hr@clarisolv.com"], ["الإعلان الأصلي على Telegram","https://t.me/Freejobs5/21408"]] },
 
 ];
 
