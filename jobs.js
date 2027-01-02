@@ -809,6 +809,20 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الجمعة 1 يناير 2027 على قناة Telegram عامة (نشرة وزارة العمل — عدد يناير 2027)",
     cta: "كلمهم واتساب", href: "https://wa.me/201030342010",
     routes: [["كلمهم واتساب","https://wa.me/201030342010"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23768"]] },
+  { gov: "damietta", title: "أخصائي تسويق وعاملة إنتاج — فاتيلو لصناعة الألبان، دمياط الجديدة", company: "فاتيلو لصناعة الألبان", field: "factory", fieldLabel: "مصانع وتسويق",
+    city: "Damietta", source: ["Telegram: وظائف مصر (jobsforegyptian)", "https://t.me/jobsforegyptian/23768"],
+    facts: [["المكان","المنطقة الصناعية — دمياط الجديدة"], ["الوظائف","أخصائي تسويق (2) براتب 10,000 جنيه + عاملة إنتاج (15) براتب 7,000 جنيه"], ["الشروط","مؤهل عالي أو متوسط حسب المهنة المطلوبة، والسن حتى 35 سنة"], ["التقديم","01066687351 — اتصال أو واتساب"], ["واتساب","01066687351"], ["English","Fatilo for the dairy industry in the New Damietta industrial zone is hiring two marketing specialists at 10,000 EGP and fifteen female production workers at 7,000 EGP. Qualifications are higher or intermediate depending on the role, and applicants must be 35 or under. Call or WhatsApp 01066687351."]],
+    postedAt: "2027-01-02", expires: "2027-01-16",
+    posted: "نزلت يوم الجمعة 1 يناير 2027 على قناة Telegram عامة (نشرة وزارة العمل — عدد يناير 2027)",
+    cta: "كلمهم واتساب", href: "https://wa.me/201066687351",
+    routes: [["كلمهم واتساب","https://wa.me/201066687351"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23768"]] },
+  { gov: "minya", title: "رئيس فريق وأخصائي تمويل — بدايتي، ديرمواس، المنيا", company: "بدايتي — ديرمواس، المنيا", field: "sales", fieldLabel: "تمويل ومبيعات",
+    city: "Minya", source: ["Telegram: وظائف مصر (jobsforegyptian)", "https://t.me/jobsforegyptian/23778"],
+    facts: [["المكان","ديرمواس — خلف بنك مصر، محافظة المنيا"], ["الوظائف","رئيس فريق (2) + أخصائي تمويل (5) — من الجنسين"], ["الشروط","مؤهل عالي أو متوسط حسب المهنة، والسن من 20 لـ 35 سنة"], ["الراتب (حسب الإعلان)","من 7,500 لـ 9,000 جنيه"], ["التقديم","01282138542 — اتصال أو واتساب"], ["واتساب","01282138542"], ["English","Bedayty in Deir Mawas, Minya, behind Banque Misr, is hiring two team leaders and five financing specialists, open to men and women. Qualifications are higher or intermediate depending on the role, ages 20 to 35, and pay ranges from 7,500 to 9,000 EGP. Call or WhatsApp 01282138542."]],
+    postedAt: "2027-01-02", expires: "2027-01-16",
+    posted: "نزلت يوم الجمعة 1 يناير 2027 على قناة Telegram عامة (نشرة وزارة العمل — عدد يناير 2027)",
+    cta: "كلمهم واتساب", href: "https://wa.me/201282138542",
+    routes: [["كلمهم واتساب","https://wa.me/201282138542"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23778"]] },
 
 ];
 
