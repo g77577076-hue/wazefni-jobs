@@ -942,6 +942,13 @@ window.WZ_JOBS = [
     posted: "نزلت يوم الجمعة 1 يناير 2027 على قناة Telegram عامة (نشرة وزارة العمل — عدد يناير 2027)",
     cta: "كلمهم واتساب", href: "https://wa.me/201065979569",
     routes: [["كلمهم واتساب","https://wa.me/201065979569"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23778"]] },
+  { gov: "luxor", title: "مشرف إشراف داخلي وفني غلايات — فندق شتايجر، الأقصر", company: "فندق شتايجر — الأقصر", field: "hospitality", fieldLabel: "فنادق ومطاعم",
+    city: "Luxor", source: ["Telegram: وظائف مصر (jobsforegyptian)", "https://t.me/jobsforegyptian/23768"],
+    facts: [["المكان","شارع سيد خالد عبد الوليد — محافظة الأقصر"], ["الوظائف","مشرف إشراف داخلي (2) + فني غلايات (2)"], ["الشروط","مؤهل متوسط، والسن من 20 لـ 35 سنة"], ["الراتب (حسب الإعلان)","من 10,000 لـ 12,000 جنيه"], ["التقديم","01003339320 — اتصال أو واتساب"], ["واتساب","01003339320"], ["English","Steigenberger Hotel in Luxor is hiring two housekeeping supervisors and two boiler technicians. Applicants need an intermediate qualification and must be between 20 and 35. Pay is 10,000 to 12,000 EGP. Call or WhatsApp 01003339320."]],
+    postedAt: "2027-01-02", expires: "2027-01-16",
+    posted: "نزلت يوم الجمعة 1 يناير 2027 على قناة Telegram عامة (نشرة وزارة العمل — عدد يناير 2027)",
+    cta: "كلمهم واتساب", href: "https://wa.me/201003339320",
+    routes: [["كلمهم واتساب","https://wa.me/201003339320"], ["الإعلان الأصلي على Telegram","https://t.me/jobsforegyptian/23768"]] },
 
 ];
 
